@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "name": "Encontro de Duas Línguas",
@@ -28,6 +28,24 @@
       "date": "1 Jun – 11 Dez",
       "desc": "Dividida por cinco décadas (1970/2020), a exposição acompanha a evolução das Ciências da Nutrição e Alimentação no nosso país através de 76 obras – um número que faz a ponte com o ano da criação do curso – entre livros pioneiros, artigos científicos e patentes, selecionadas e produzidas por docentes, antigos docentes e diretores da FCNAUP. Entre as obras, destacam-se publicações de médicos fundadores da FCNAUP (como Emílio Peres, Norberto Teixeira Santos ou Gonçalves Ferreira); as atualizações d",
       "url": "https://www.agenda-porto.pt/evento/exposicao-50-anos-de-pensamento-em-nutricao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "O Século de Frank Gehry",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Exposição",
+      "start": "2026-06-13",
+      "end": "2026-12-30",
+      "date": "13 Jun – 30 Dez",
+      "desc": "Frank Gehry (1929–2025) é universalmente reconhecido como um dos grandes mestres da arquitetura contemporânea. A sua capacidade de transformar circunstâncias comuns em oportunidades de encontro, onde até os espaços intermédios podem ser lidos como um único vocabulário de movimento e emoção, responde ao espírito de cada lugar e ao skyline de cada cidade, inventando simultaneamente algumas das mais profundas mudanças de paradigma dos séculos XX e XXI. Ao longo de oito capítulos temáticos, dezanove",
+      "url": "https://www.agenda-porto.pt/evento/serralves-o-seculo-de-gehry/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -116,6 +134,24 @@
       "date": "19 Set – 13 Dez",
       "desc": "CARGO é um projeto fotográfico desenvolvido no espaço portuário de Algeciras, que aprofunda conceitos relacionados com a necessidade constante de produção, transporte e consumo em que assenta a estrutura da sociedade atual, comprometendo a sua viabilidade e questionando a sua própria sobrevivência. Ao mesmo tempo, o artista intervém nas fotografias, transformando logótipos e inscrições comerciais em novas mensagens de crítica social, carregadas de ironia e sarcasmo. CARGO propõe uma reflexão sob",
       "url": "https://www.agenda-porto.pt/evento/mostra-espanha-2026/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Group Show",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria Fernando Santos",
+      "type": "Exposição",
+      "start": "2026-09-19",
+      "end": "2026-12-30",
+      "date": "19 Set – 30 Dez",
+      "desc": "Pedro Calapez, Avelino Sá, Felicidad Moreno, Francisco Leiro, Gerardo Burmester, Gís Mari, Ilídio Candja Candja, João Louro, José Loureiro, Jorge Galindo, Manuel Rosa, Markus Lupertz, Pedro Cabrita Reis, Pedro Valdez Cardoso, Rubén Rodrigo, Rui Calçada Bastos, Rui Sanchez, Santiago Ydánez, Saint Clair Cemin",
+      "url": "https://www.agenda-porto.pt/evento/group-show-1794311922423/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -249,24 +285,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Estepe, de Lacortei",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Galeria Cor Própria",
-      "type": "Exposição",
-      "start": "2026-11-07",
-      "end": "2026-12-05",
-      "date": "7 Nov – 5 Dez",
-      "desc": "Estepe evoca paisagens de climas secos, em tons de amarelo-ocre, depuradas de adereços desnecessários. No centro das ilustrações, os galgos assumem o papel principal, transmitindo, através das suas poses, olhares e expressões, pistas para uma mensagem visual. A frase em rodapé complementa e dá sentido a cada ilustração, funcionando simultaneamente como punchline final e como ponto de partida para uma narrativa.",
-      "url": "https://www.agenda-porto.pt/evento/estepe-de-lacortei/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
       "name": "Auto da Barca do Inferno, de Gil Vicente",
       "area": "Porto",
       "city": "Porto",
@@ -299,6 +317,25 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Slam Poetry",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Municipal Almeida Garrett",
+      "type": "Teatro",
+      "start": "2026-11-13",
+      "end": "2026-12-21",
+      "date": "13 Nov – 21 Dez",
+      "desc": "As Bibliotecas do Porto promovem, entre novembro e dezembro, uma formação artística na área da criação poética e performativa, dirigida a jovens e adultos, que explora o potencial da poesia no desenvolvimento do espírito crítico, no equilíbrio emocional e na integração social. Ao longo de cinco sessões, sob orientação de Rui de Noronha Ozório, os participantes terão oportunidade de desenvolver uma experiência prática com um profissional da área do espetáculo que culminará numa apresentação públi",
+      "url": "https://www.agenda-porto.pt/evento/slam-poetry-open-call-sessoes-de-criacao-poetica/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
     },
     {
       "name": "A(r)riscar",
@@ -355,6 +392,24 @@
       ]
     },
     {
+      "name": "Fláchebach, de Diogo Gama",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Teodoro W.",
+      "type": "Exposição",
+      "start": "2026-11-20",
+      "end": "2026-12-30",
+      "date": "20 Nov – 30 Dez",
+      "desc": "Teodoro W. apresenta Fláchebach , de Diogo Gama, patente de 20 de novembro a 30 de dezembro. Por ocasião da inauguração de Fláchebach , será lançada uma nova publicação que reúne uma série de respostas à proposta de Diogo Gama.",
+      "url": "https://www.agenda-porto.pt/evento/flachebach/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "This is my Work",
       "area": "Porto",
       "city": "Porto",
@@ -381,6 +436,22 @@
       "date": "29 Nov – 6 Dez",
       "desc": "Na história da China, o pincel (毛笔, máobǐ) ocupa um lugar muito especial, tanto na caligrafia (书法, shūfǎ) como na pintura tradicional chinesa (国画, guóhuà). Embora sejam duas formas de arte distintas, partilham princípios comuns, como o movimento da mão, o ritmo, a harmonia e a expressividade de cada traço. Neste workshop, dividido em duas sessões, os participantes terão a oportunidade de explorar a ligação entre estas duas artes tradicionais chinesas e, no final, criar os seus próprios marcadore",
       "url": "https://www.agenda-porto.pt/evento/a-arte-do-pincel/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Casa do Pai Natal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-11-29",
+      "end": "2026-12-23",
+      "date": "29 Nov – 23 Dez",
+      "desc": "Mais uma vez, o velhinho das barbas brancas instala-se em pleno Mercado de Natal para ouvir os desejos dos mais pequenos para esta época festiva. O Pai Natal abrirá a porta a todos, miúdos e graúdos, para uma palavra especial e um sem número de fotografias.",
+      "url": "https://www.agenda-porto.pt/evento/2912-casa-do-pai-natal/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -419,6 +490,25 @@
       "quality_reasons": []
     },
     {
+      "name": "O Encanto do Natal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Shopping Cidade do Porto",
+      "type": "Família",
+      "start": "2026-12-01",
+      "end": "2026-12-20",
+      "date": "1–20 Dez",
+      "desc": "O Shopping Cidade do Porto recebe «O Encanto do Natal», um programa para crianças e famílias com teatro infantil, oficinas criativas, contos e música ao vivo. A 1 de dezembro, às 16h30, o programa abre com um espetáculo de teatro no piso -1, seguido da chegada do Pai Natal. Ao longo de oito dias de atividades, as crianças podem escrever cartas ao Pai Natal, conhecer os Duendes Malucos e participar na Academia de Elfos, colecionando um carimbo no passaporte de Natal por cada atividade em que part",
+      "url": "https://www.agenda-porto.pt/evento/o-encanto-do-natal/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
       "name": "A Poesia Adora Andar Descalça",
       "area": "Porto",
       "city": "Porto",
@@ -433,6 +523,24 @@
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Balfolk",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Orfeão do Porto",
+      "type": "Dança",
+      "start": "2026-12-02",
+      "end": "2026-12-30",
+      "date": "2–30 Dez",
+      "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
+      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-dez/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
+      ]
     },
     {
       "name": "Banana Split, da Companhia Musgo",
@@ -469,55 +577,18 @@
       "quality_reasons": []
     },
     {
-      "name": "L'amour du risque [Amor ao risco]",
+      "name": "Mercado da Alegria (Batalha)",
       "area": "Porto",
       "city": "Porto",
-      "venue": "TMP — Rivoli",
-      "type": "Dança",
-      "start": "2026-12-03",
-      "end": "2026-12-05",
-      "date": "3–5 Dez",
-      "desc": "L'amour du risque [Amor ao risco ] é um balé para aspiradores robóticos. Um homem aguarda ser servido num jantar à luz das velas, acompanhado por música romântica. Aqui, o serviço é automatizado e gerido por inteligência artificial com capacidades um tanto limitadas. Os robôs movem-se aleatoriamente, entrando e saindo do espaço, criando uma dança hipnótica. Durante a apresentação, o seu comportamento torna-se cada vez mais desordenado, e parecem até ter intenções humanas. Uma questão de equilíbr",
-      "url": "https://www.agenda-porto.pt/evento/tmp-land39amour-du-risque/",
+      "venue": "Praça da Batalha",
+      "type": "Evento",
+      "start": "2026-12-02",
+      "end": "2026-12-26",
+      "date": "2–26 Dez",
+      "desc": "O Mercado da Alegria é um mercado urbano com atividades de venda dinamizadas por um grupo de artesãos. Neste espaço, são comercializados produtos de vestuário, bijuteria, acessórios de moda, e ainda, produtos alimentares frescos e produtos gastronómicos regionais.",
+      "url": "https://www.agenda-porto.pt/evento/mercado-da-alegria-batalha-dez26/",
       "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "dança"
-      ]
-    },
-    {
-      "name": "Roda-Viva (a Menina e o Círculo)",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "TeCA — Teatro Carlos Alberto",
-      "type": "Família",
-      "start": "2026-12-03",
-      "end": "2026-12-05",
-      "date": "3–5 Dez",
-      "desc": "Carolina é uma colecionadora. Enquanto os outros dormem e dão asas à imaginação, ela vai à caça. Anda às voltas, gira e rodopia para guardar o que mundo tem de mais bonito e importante. É uma colecionadora de sonhos. Faz trinta por uma linha para que nada lhe escape: o mar e as florestas, sereias e aranhas, pavões e um cozinheiro esquimó. Num espetáculo que combina circo, dança, desenho e música, percorrem-se caminhos espantosos, em círculos coloridos, nos territórios do sonho e da imaginação, c",
-      "url": "https://www.agenda-porto.pt/evento/teca-roda-viva-a-menina-e-o-circulo/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Bazar Vintage",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "The Alchemist",
-      "type": "Família",
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "date": "4–5 Dez",
-      "desc": "Roupas, livros, móveis, tralha com pinta, vinis perdidos no tempo — vale tudo (desde que fixe). Vamos transformar The Alchemist — o nosso prédio centenário em frente ao Bolhão — num labirinto de boas cenas e boas vibes: Comidas & Bebidas Flash tattoos sem pensar duas vezes por Anikulapo & Susan FineArt Workshops: Cianotipia pelo Codigo Azul& waistline dance class pelo soRAWrity E muito vintage a circular de mão em mão",
-      "url": "https://www.agenda-porto.pt/evento/bazar-vintage-1796204750712/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
+      "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     },
@@ -538,24 +609,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Osmose, de Lía Sabela",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "MACS — Multidisciplinary Art and Craft Space",
-      "type": "Exposição",
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "date": "4–5 Dez",
-      "desc": "Através de corpos abstratos, formas orgânicas e cores vibrantes, Lía Sabela cria composições onde diferentes figuras se encontram, se entrelaçam e coexistem numa dança contínua. Reunindo pinturas de diferentes momentos do seu percurso artístico, novas obras e um painel de azulejos pintados à mão, a exposição convida o público a refletir sobre os encontros, as trocas e as pequenas transformações que moldam a nossa experiência humana partilhada. Lía Sabela é uma artista visual multidisciplinar ven",
-      "url": "https://www.agenda-porto.pt/evento/osmose/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
       "name": "Postais de Natal Pop-Up e 3D",
       "area": "Porto",
       "city": "Porto",
@@ -572,465 +625,32 @@
       "quality_reasons": []
     },
     {
-      "name": "When I Saw the Sea",
+      "name": "Bom(Barda) Natal",
       "area": "Porto",
       "city": "Porto",
-      "venue": "TMP — Campo Alegre",
-      "type": "Teatro",
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "date": "4–5 Dez",
-      "desc": "When I Saw the Sea abre as portas a histórias por contar, mergulhando nos pesadelos do sistema Kafala. Três mulheres dão voz às inúmeras trabalhadoras domésticas migrantes no Líbano, que navegam entre a exploração e a liberdade, a morte e a celebração desafiadora da vida. Sem medo, cantam com os seus corpos uma canção de embalar feita de fogo, amor e justiça. “Entre o mar e uma cidade em chamas, um carvalho agarra-se à terra; à sua sombra, uma raposa dança, e uma rapariga contempla, inabalável,",
-      "url": "https://www.agenda-porto.pt/evento/when-i-saw-the-sea/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "A Arca de Noémia, de Laborinho Lúcio",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "As Bibliotecas Municipais do Porto, em resposta ao convite da «Associação Todos. E Ninguém», recentemente constituída para honrar o legado de Laborinho Lúcio, promovem, em sua homenagem, uma leitura coletiva de excertos do romance póstumo, «A arca de Noémia», agora chegado às livrarias. Este momento simbólico pretende evocar o percurso de um autor cuja obra, pensamento e intervenção pública se pautaram pela defesa de valores éticos e democráticos. A sessão contará com a presença de Raquel Patria",
-      "url": "https://www.agenda-porto.pt/evento/leitura-coletiva-a-arca-de-noemia-romance-postumo-de-laborinho-lucio/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "A Carrinha, de Eloy Calvo",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Batalha Centro de Cinema",
+      "venue": "Quarteirão de Miguel Bombarda",
       "type": "Família",
       "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Oso, de 45 anos recém-divorciado, vive com a sua filha de seis anos numa carrinha em Barcelona, enquanto tenta reconstruir a sua vida. Entre trabalhos ocasionais e uma rotina improvisada sobre rodas, procura estabilidade num quotidiano marcado pela precariedade e pela incerteza. Este frágil equilíbrio é abalado pelo aproximar da data de casamento da sua ex-companheira. Um drama emotivo, que cruza imagem real e animação para refletir sobre a vida à margem, os laços familiares e a procura de segun",
-      "url": "https://www.agenda-porto.pt/evento/a-carrinha-1784288432297/",
+      "end": "2026-12-20",
+      "date": "5–20 Dez",
+      "desc": "O Bom(Barda) Natal regressa ao Quarteirão Bombarda, no Porto, com uma programação que aproxima cultura, comércio independente e comunidade. Lojas, galerias, ateliers, cafés e outros espaços acolhem oficinas para famílias, conversas, música, sessões de escuta e experiências de participação e descoberta cultural. A iniciativa reúne propostas com curadoria da Associação Quarteirão Criativo e programação independente dos espaços aderentes, convidando a percorrer o quarteirão e a conhecer os seus pro",
+      "url": "https://www.agenda-porto.pt/evento/bombarda-natal-2026/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     },
     {
-      "name": "A Nona de Mahler",
+      "name": "Feira da Vandoma",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Casa da Música",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Considerada por muitos músicos a mais notável criação de Mahler, a Nona Sinfonia é uma manifestação do compositor pelo amor de viver em comunhão com a natureza até às portas da morte. Inspirada pela crença na transfiguração divina, foi a última obra que Mahler deixou terminada e é também o monumento de orquestração ímpar que Stefan Blunier escolheu dirigir na sua despedida enquanto maestro titular da Orquestra Sinfónica do Porto Casa da Música.",
-      "url": "https://www.agenda-porto.pt/evento/cdm-a-nona-de-mahler/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Acrílico Livre",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "doBarro",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Nesta oficina vais experimentar a pintura acrílica de forma livre e acessível, mesmo que nunca tenhas pintado antes. Começamos com um esboço simples e uma introdução leve à cor e aos contrastes, apenas como apoio ao processo criativo. A partir daí, cada participante desenvolve a sua pintura em camadas, explorando gesto, composição e mistura de cores ao seu ritmo, sem pressão por resultado. O foco está na experimentação e na construção de uma imagem pessoal. A sessão decorre ao longo de cerca de",
-      "url": "https://www.agenda-porto.pt/evento/acrilico-livre-0512/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Almost Xmas",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Bar of Soap",
-      "type": "Teatro",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Drag Show",
-      "url": "https://www.agenda-porto.pt/evento/almost-xmas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Artishout",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Exposição",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "O Mercado Artishout chega-nos para distribuir criatividade pelo 4º andar a dentro, mas também para dar a oportunidade de exposição a artistas e artesãos, que, individualmente, demonstram a originalidade do seu talento.",
-      "url": "https://www.agenda-porto.pt/evento/261205-mercado-artishout/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Bruno de Seda",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "RCA - Radioclube Agramonte / Espaço Agra",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "apresenta novo disco V por B",
-      "url": "https://www.agenda-porto.pt/evento/rca-bruno-de-seda/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coro 8x4",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Hospital Magalhães Lemos",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Este ano, a programação chega também às freguesias e uniões de freguesia do Porto, com concertos de coros e agrupamentos de música clássica em igrejas, auditórios e hospitais. No dia 5 de dezembro, o grupo 8x4 leva música ao Hospital de Magalhães Lemos.",
-      "url": "https://www.agenda-porto.pt/evento/0512-coro-8x4-1795109219049/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coro 8x4",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Hospital de Santo António",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Este ano, a programação chega também às freguesias e uniões de freguesia do Porto, com concertos de coros e agrupamentos de música clássica em igrejas, auditórios e hospitais. No dia 5 de dezembro, o grupo 8x4 leva música ao Hospital de Santo António.",
-      "url": "https://www.agenda-porto.pt/evento/0512-coro-8x4-1795020158687/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coro 8x4",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Hospital São João",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Este ano, a programação chega também às freguesias e uniões de freguesia do Porto, com concertos de coros e agrupamentos de música clássica em igrejas, auditórios e hospitais. No dia 5 de dezembro, o grupo 8x4 leva música a vários hospitais da cidade.",
-      "url": "https://www.agenda-porto.pt/evento/0512-coro-8x4-1795019584260/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coro 8x4",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Centro Hospitalar Conde de Ferreira",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Este ano, a programação chega também às freguesias e uniões de freguesia do Porto, com concertos de coros e agrupamentos de música clássica em igrejas, auditórios e hospitais. No dia 5 de dezembro, o grupo 8x4 leva música ao Centro Hospitalar Conde Ferreira.",
-      "url": "https://www.agenda-porto.pt/evento/0512-coro-8x4/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Costa Cabral na Rua",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Rua de Costa Cabral",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "No dia 5 de dezembro, durante quatro horas, a Rua de Costa Cabral vai estar sem sem trânsito automóvel e aberta às pessoas, de todas as idades. Das 10h às 14h vai haver música, workshops , pinturas, brincadeira, desporto e muito mais.",
-      "url": "https://www.agenda-porto.pt/evento/costa-cabral-na-rua/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Dan Iro: Neblina",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Asterisco",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Neste concerto, situado entre o ambient e o drone, o foco é na construção de ambientes sonoros densos e progressivos, através da exploração dos sintetizadores modulares, onde a textura tem um papel central. Este será o último concerto do ciclo Neblina , o último trabalho editado de Dan Iro.",
-      "url": "https://www.agenda-porto.pt/evento/dan-iro-neblina/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Drum Circle",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça do Marquês",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Uma orquestra de percussão nasce no momento, a partir do público. Conduzida pela maestrina Tânia Lopes, esta experiência musical participativa transforma desconhecidos de todas as idades num só corpo rítmico, numa criação coletiva em tempo real.",
-      "url": "https://www.agenda-porto.pt/evento/0512-drum-circle-marques/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Drum Circle",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Uma orquestra de percussão nasce no momento, a partir do público. Conduzida pela maestrina Tânia Lopes, esta experiência musical participativa transforma desconhecidos de todas as idades num só corpo rítmico, numa criação coletiva em tempo real.",
-      "url": "https://www.agenda-porto.pt/evento/0512-drum-circle-amor-perdicao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Entre o Luto e a Luta",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "MIRA FORUM",
-      "type": "Exposição",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Nesta apresentação convidam-se os cidadãos a conhecer os resultados do projeto e a participar num debate aberto sobre o processo de transformação urbana em curso em Campanhã. Será inaugurada uma exposição fotográfica e será apresentada a publicação impressa resultante do projeto. Estes dois dispositivos resultam da documentação participativa de lugares que irão desaparecer e dos processos de luto e de luta que os seus habitantes enfrentam. O debate contará com convidados que nos ajudarão a pensa",
-      "url": "https://www.agenda-porto.pt/evento/entre-o-luto-e-a-luta-apreentacao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Entre o Luto e a Luta",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "MIRA — Artes Performativas",
+      "venue": "Praça Vandoma",
       "type": "Evento",
       "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Nesta apresentação convidam-se os cidadãos a conhecer os resultados do projeto e a participar num debate aberto sobre o processo de transformação urbana em curso em Campanhã. Será inaugurada uma exposição fotográfica e será apresentada a publicação impressa resultante do projeto. Estes dois dispositivos resultam da documentação participativa de lugares que irão desaparecer e dos processos de luto e de luta que os seus habitantes enfrentam. O debate contará com convidados que nos ajudarão a pensa",
-      "url": "https://www.agenda-porto.pt/evento/entre-o-luto-e-a-luta-0612/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Equinócios e Solstícios",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Museu Romântico",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Aproximamo-nos do solstício de inverno e do fim do ano civil, no entanto é também por agora, nesta contagem decrescente até ao Natal, que se inicia o ano litúrgico cristão, com o tempo do Advento. Neste recital de canto e piano, o ciclo Equinócios e Solstícios propõe uma viagem por obras do Romantismo alemão evocativas do tempo do Advento, conduzida pela mestria do pianista Nuno Vieira de Almeida e da soprano Sofia Marafona. PROGRAMA Intérpretes ↓ NUNO VIEIRA DE ALMEIDA (piano) SOFIA MARAFONA (s",
-      "url": "https://www.agenda-porto.pt/evento/equinocios-e-solsticios-dez/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Fotografia de Gastronomia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "FUJIFILM House of Photography",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "A primeira iniciativa da Fujifilm House of Photography em dezembro acontece a 5, entre as 15h00 e as 18h00, com uma Mastertalk dedicada à Fotografia de Gastronomia, orientada por Jorge Simão. A sessão propõe uma aproximação a uma área da fotografia onde a imagem assume um papel fundamental na forma como percecionamos os alimentos, explorando o olhar e as particularidades desta linguagem visual.",
-      "url": "https://www.agenda-porto.pt/evento/fotografia-de-gastronomiaorto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Fábrica de Bolachas Gingerbread Man",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Neste Natal, os mais pequenos são convidados a transformar-se em verdadeiros pasteleiros! Nesta oficina criativa e divertida, cada participante terá a oportunidade de decorar bolachas de gengibre (gingerbread), utilizando glacés coloridos e diferentes decorações comestíveis. Entre cores, formas e muita imaginação, as crianças poderão dar vida às suas próprias criações natalícias e descobrir um pouco da magia da pastelaria artesanal. No final, cada pequeno pasteleiro levará para casa as suas bola",
-      "url": "https://www.agenda-porto.pt/evento/0512-fabrica-de-bolachas-gingerbread-man/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Goadato + Nepturg + Goaacen + Ben Ard",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Era uma vez no Porto",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Multiverse Events apresenta Goa Freaks III",
-      "url": "https://www.agenda-porto.pt/evento/multiverse-events-apresenta-goa-freaks-iii/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Grandes Malhas",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Grupo Musical de Miragaia",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Em parceria com a Fonoteca Municipal do Porto, este projeto participativo convida habitantes da cidade a escolher uma música favorita a partir do Arquivo da Fonoteca ou com a qual mantenham uma relação afetiva, biográfica ou identitária relacionada com a cidade e a partilhá-la numa sessão pública de escuta coletiva. Cada participante apresentará a sua escolha, contextualizando-a através de memórias, experiências ou motivos pessoais, num encontro mediado por Armando Sousa. O projeto procura reuni",
-      "url": "https://www.agenda-porto.pt/evento/malha-grandes-malhas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Ilse, A Menina Andarilha",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Neste espetáculo estamos sempre a percorrer caminhos. Entre a aldeia e a cidade, a montanha e a planície, a memória da infância e o desejo de futuro traçamos os lugares que permitem encontrar a Maria Ana e a D. Emília, as vizinhas de Flor Azul, que vivem numa rua estreitinha. Também encontramos Um Artista chamado Duque, o cavalo vindo de Shetland, que trabalha com uma troupe de saltimbancos ou O Bonifácio, o papagaio – cantor do taxista Sr. Vicente. Cruzamo-nos com Dandy, o cão que roía toda a c",
-      "url": "https://www.agenda-porto.pt/evento/ilse-a-menina-andarilha-espetaculo/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Impressões de Bordo #2",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Ateliê António Carneiro",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "A bordo com António Carneiro entre o Porto e o Brasil, e inspirados pelas suas aguarelas, vamos registar impressões de viagem em paisagens à solta, entre cores fluídas e emoções dos nossos sítios mais solares. Entrada gratuita, mediante inscrição através do formulário / 10 participantes",
-      "url": "https://www.agenda-porto.pt/evento/impressoes-de-bordo-2/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Magnésio, de Francisca Bartilotti",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "MIRA Galerias",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Magnésio é o número 27 da coleção Elementário agora em segunda impressão. É um poema escrito como canção de embalar, pensado para ser lido em voz alta, de forma coletiva, e para acrescentar ao debate sobre formas de luta e de cuidado de quem luta. Sem sono, não há sonho e sem sonho não há esperança. Em tempos em que essa luta se torna cada vez mais exigente e desafiante, procura pensar o sono e o sonho como partes fundamentais dos movimentos por mundos melhores. E a ternura. Durante a sessão, as",
-      "url": "https://www.agenda-porto.pt/evento/leitura-coletiva-doe-magnesio/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Malhas com História",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Lopo Xavier",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Uma peça, uma história, uma nova vida. No dia 5 de dezembro, a Lopo Xavier abre as portas para o Malhas com História: um encontro dedicado às peças de tricot e crochet feitas à mão com lãs da nossa retrosaria. Vais encontrar malhas em muito bom estado, cada uma acompanhada pela história de quem a criou. Uma oportunidade para descobrir peças únicas, dar-lhes uma nova vida e continuar a valorizar o trabalho feito à mão. 📅 Sábado, 5 de dezembro, ⏰ Das 15h às 18h 📍 Lopo Xavier, Porto Guarda a data e",
-      "url": "https://www.agenda-porto.pt/evento/malhas-com-historia/",
+      "end": "2026-12-26",
+      "date": "5–26 Dez",
+      "desc": "Criada nos anos 70 por jovens estudantes que vendiam livros e roupas usadas, a Feira da Vandoma é ponto de encontro para quem procura pechinchas e objetos usados: roupas, louças, mobiliário e artigos decorativos, discos, livros, ferramentas, aparelhos elétricos eletrónicos e utensílios domésticos. Acontece todos os sábados.",
+      "url": "https://www.agenda-porto.pt/evento/feira-vandoma-dez26/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
@@ -1049,126 +669,6 @@
       "url": "https://www.agenda-porto.pt/evento/0512-mercado-de-natal-de-serralves/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "MXM/AL – O espetáculo de Natal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Na tarde de 5 de dezembro a MCM ArtCenter vai juntar-se à programação de Natal da Cidade do Porto, com um espetáculo Neste Natal, a MXM/AL sobe ao palco da Câmara Municipal do Porto para celebrar a dança, a criatividade, o talento e o espírito de comunidade através do espetáculo de dança urbana. Um momento especial que dá visibilidade ao trabalho desenvolvido ao longo do ano pelas diferentes turmas da MXM/AL reunindo alunos de várias idades e níveis de experiência, numa viagem pelas diversas lin",
-      "url": "https://www.agenda-porto.pt/evento/0512-mxmal-o-espetaculo-de-natal/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "NAPA",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Os NAPA irão apresentar ao vivo o seu terceiro trabalho de originais, Semitrópico . A banda gravou o primeiro álbum em 2019. O ano de 2025 foi o ano da afirmação dos NAPA, a banda levou ao Festival da Canção o êxito Deslocado , tendo acabado por sair vitoriosos e representaram Portugal na Eurovisão 2025. Os concertos de Natal na Avenida dos Aliados terão interpretação em Língua Gestual Portuguesa e os recintos contarão com rampas de acesso para pessoas com mobilidade reduzida.",
-      "url": "https://www.agenda-porto.pt/evento/512-napa/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Natal & BD: Uma História em Revista",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Centro de Cultura Politécnico do Porto",
-      "type": "Exposição",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "A exposição reúne 101 capas de banda desenhada (1935–2024) num retrato visual da época natalícia ao longo de quase um século. A partir da partilha de um espólio reunido de forma natural e apaixonada ao longo de décadas, Natal & BD: Uma História em Revista cruza o imaginário do Natal com o universo da banda desenhada (a chamada nona arte). Patente no Centro de Cultura Universidade Técnica do Porto, de 5 de dezembro de 2026 a 22 de janeiro de 2027, a mostra convida o público a reencontrar heróis,",
-      "url": "https://www.agenda-porto.pt/evento/inauguracao-natal-andamp-bd-uma-historia-em-revista/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Natal em Azul",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "doBarro",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Este Natal, convidamos-te a explorar uma forma diferente de criar os teus próprios ornamentos natalícios, combinando a cerâmica com a magia da cianotipia. Nesta oficina, vamos experimentar esta técnica fotográfica alternativa que utiliza a luz para criar imagens em diferentes tons de azul, explorando a impressão de elementos naturais, fotografias, desenhos e outras imagens através da criação de fotolitos. Cada participante poderá trazer as suas próprias imagens ou pequenas memórias que queira et",
-      "url": "https://www.agenda-porto.pt/evento/natal-em-azul/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Natal em Movimento",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "A magia do Natal vai percorrer as ruas da Baixa do Porto, do Largo Amor de Perdição até à Árvore de Natal, numa parada repleta de música, cor e luz. Ao som de melodias natalícias bem conhecidas, interpretadas ao vivo por percussionistas e músicos de sopro, personagens natalícias, artistas em pernas de pau e malabaristas dão vida a um desfile cheio de surpresas. Com centenas de luzes a iluminar os instrumentos e animação em constante movimento, o percurso transforma-se num cenário de encanto e fa",
-      "url": "https://www.agenda-porto.pt/evento/0512-natal-em-movimento/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "O Meu Jarro é Maior que o Teu",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "BASE atelier",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Neste workshop vamos fazer uma jarra ou jarro e aprender as técnicas de modelagem tradicionais. Iremos decorar com texturas e no final serão pintadas com engobes coloridos. O nosso objetivo é proporcionar-te uma experiência divertida, independentemente do teu nível de conhecimento prévio sobre cerâmica.",
-      "url": "https://www.agenda-porto.pt/evento/o-meu-jarro-e-maior-que-o-teu-1795425293563/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "O Quebra Nozes",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "EMARA — Escola de Música",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Imagine um lugar mágico cheio de sons divertidos e canções alegres, especialmente feito para os mais novos! É exatamente nesse lugar onde irão acontecer as sessões de Música em Família da EMARA, em parceria com o Projeto Gira Sol! Num ambiente pensado exclusivamente para os mais pequenos, focadas nos estímulos sensoriais e no desenvolvimento musical desde os primeiros meses de vida, as sessões de Música em Família têm como principal objetivo a exploração dos sentidos, onde as crianças podem ouvi",
-      "url": "https://www.agenda-porto.pt/evento/o-quebra-nozes/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     },
@@ -1192,374 +692,20 @@
       ]
     },
     {
-      "name": "Os Azeitonas",
+      "name": "Rapidinhas de Dezembro",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Time Out Market",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Os Azeitonas chegam ao Time Out Market Porto para um concerto acústico e intimista num palco-mesa, na praça exterior do mercado. Com temas inconformáveis como “Quem és tu, miúda?”, “Café Hollywood”, “Tonto de ti” e “Anda comigo ver os aviões”, prometem trazer muita animação ao mercado, nesta que é o primeiro evento da nova campanha do Time Out Market “À Mesa do Porto”, que celebra a identidade da cidade através das suas pessoas, sabores e histórias à mesa. A entrada é gratuita.",
-      "url": "https://www.agenda-porto.pt/evento/os-azeitonas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Pai Natal no Bolhão",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Mercado do Bolhão",
+      "venue": "Ó! Cerâmica",
       "type": "Família",
       "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "O Mercado do Bolhão recebe uma visita muito esperada: o Pai Natal vem partilhar a alegria desta época com os mais pequenos e as suas famílias. Entre sorrisos, desejos e surpresas, este encontro promete tornar o passeio pelo mercado ainda mais especial.",
-      "url": "https://www.agenda-porto.pt/evento/0512-pai-natal-no-bolhao/",
+      "end": "2026-12-26",
+      "date": "5–26 Dez",
+      "desc": "-As Rapidinhas são workshops com a duração de 3 horas nos quais cada participante irá construir uma(s) peça(s) do início ao fim. -Estes workshops estão divididos por temáticas e todos os participantes irão elaborar o mesmo tipo de peças. Ou seja, numa Rapidinha de Canecas só será possível elaborar uma caneca. -O número de peças realizado por Rapidinha depende do tipo de workshop. -Todos os materiais necessários estão incluídos e não é necessário trazer qualquer tipo de material adicional -O preç",
+      "url": "https://www.agenda-porto.pt/evento/rapidinhas-de-dezembro/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Patrulha Pata ao Vivo – Heróis Unidos",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "No novo espetáculo ao vivo da Nickelodeon e da Vstar, PAW PATROL LIVE! “HEROES UNITE”. A Nickelodeon e o VStar Entertainment Group apresentam PAW Patrol™ Live! «Heroes Unite», uma produção totalmente nova e interativa que convida o público a juntar-se à missão. Neste espetáculo ao vivo, os espectadores tornam-se membros honorários da matilha, ajudando os cachorrinhos a percorrer o mundo e a regressar a Adventure Bay mesmo a tempo. Com efeitos visuais deslumbrantes, uma narrativa envolvente e uma",
-      "url": "https://www.agenda-porto.pt/evento/sba-patrulha-pata/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Pequenos Grandes Artistas",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Galeria Nicolau Nasoni II",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Como pode uma obra de arte dar origem a novas ideias? Na primeira oficina de «Pequenos Grandes Artistas», o Atelier Claraboia convida as crianças a descobrir o universo de José de Guimarães a partir das suas obras patentes na Galeria Nicolau Nasoni. Cores, formas e símbolos tornam-se pontos de partida para observar, conversar e experimentar materiais e linguagens, dando espaço à imaginação e ao processo criativo de cada participante. Integrada no eixo de Serviço Educativo e Mediação do Bom(Barda",
-      "url": "https://www.agenda-porto.pt/evento/pequenos-grandes-artistas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Porto Blues Social Dance",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Bamu Zunta Mon",
-      "type": "Dança",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "O Porto Blues Social Dance é uma iniciativa mensal do Blues Juke Joint Porto que promove a partilha e a prática do Blues Dance, num ambiente descontraído e ao estilo Juke Joint. Nesta edição, o Bamu Zunta Mon recebe dois workshops orientados pelo bailarino e professor Edmilson Botelho, seguidos de um picnic partilhado e de um encontro de dança social. Programa - 17h00–17h50 | Solo Blues – Todos os níveis: exploração de Hip-Joint Moves, trabalhando movimentos a partir da anca, consciência corpora",
-      "url": "https://www.agenda-porto.pt/evento/porto-blues-social-dance/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "dança"
-      ]
-    },
-    {
-      "name": "Postais de Natal #1",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Exposição",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Partindo da utilização de aparo e tinta, nesta oficina orientada pelo calígrafo João Fonseca, vamos criar um postal de Natal com base numa letra ornamentada, uma moldura e elementos decorativos. O desafio é que cada participante experimente uma técnica diferente e possa desenhar e executar manualmente uma letra ornamentada convertida num cartão-postal original, para guardar ou dar, como manda a tradição no Natal. Para maiores de 16 anos.",
-      "url": "https://www.agenda-porto.pt/evento/oficina-postais-de-natal-1/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": -2,
-      "quality_level": "ROTINA",
-      "quality_reasons": [
-        "exposição",
-        "atividade prática"
-      ]
-    },
-    {
-      "name": "Purple Hazin",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Bilhetes apenas disponíveis à entrada do evento.",
-      "url": "https://www.agenda-porto.pt/evento/261205-purple-hazin/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Residencial AMR/ Porta-Jazz",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Espaço Porta-Jazz",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Esta semana celebramos mais uma vez a colaboração da Porta-Jazz com a Associação AMR Genève. Este intercâmbio tem trazido ao Porto diversos projetos sugeridos pela AMR e levado a Genebra vários concertos por bandas do Carimbo Porta-Jazz. Pelas pontes assim estabelecidas, a Porta-Jazz e a AMR têm vindo a promover outros modelos, como as residências artísticas, que colocam em colaboração músicos que não se conhecem anteriormente, num e noutro país. Nesta edição será a vez da contrabaixista Sara Ri",
-      "url": "https://www.agenda-porto.pt/evento/residencial-amr-porta-jazz-1796204985979/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Saberes que Passam",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Bamu Zunta Mon",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Laboratório de Choro – Saberes que Passam é uma oficina mensal promovida pelo Clube do Choro – Porto e orientada pelos músicos Chico Bastos e Saulo Giovaninni, dedicada à prática coletiva, à escuta e à partilha da linguagem do choro brasileiro. Inspirado na tradição oral deste género musical, o laboratório privilegia a aprendizagem através da escuta, da observação e da experimentação em grupo, explorando ritmos como maxixe, polca, valsa, samba-choro e baião. Ao longo das sessões, os participante",
-      "url": "https://www.agenda-porto.pt/evento/saberes-que-passam-dezembro/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Safari Fotográfico",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Vários locais",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Com Sérgio Jacques, Joel Cleto e Suzana Faro No ano em que se assinala o 125.º aniversário de José Régio, evoca-se o seu conto (autobiográfico) \"Uma gota de sangue\", publicado em 1945 no romance A Velha Casa, que narra a fuga de uma criança de um colégio interno do Porto e a sua tentativa de apanhar o comboio que o leve de volta à sua Vila do Conde natal. Contudo, perde-se e deambula pela zona antiga da cidade, descrevendo-a. O projeto fotográfico realizado por Sérgio Jacques para a revista O Tr",
-      "url": "https://www.agenda-porto.pt/evento/malha-safari-fotografico/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Schumann. Recital de canto i piano",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Conservatório de Música do Porto",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Uma viagem pelo universo musical de Robert Schumann, onde o amor, a paixão e a vulnerabilidade humana ganham expressão através da música. O programa inclui o ciclo vocal Frauenliebe und -leben, canções de Dichterliebe e os Estudos Sinfónicos, na rara versão original de 1837. Com Elena Chesnokova (piano) e Bogdana Lastovskaya (soprano).",
-      "url": "https://www.agenda-porto.pt/evento/schumann-recital-de-canto-i-piano/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Shkerebert' Fest",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "33",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Shkerebert' volta para a segunda edição no dia 5 de dezembro, no espaço 33 na Rua de Sá da Bandeira, no centro do Porto com uma grande line up de músicos e atividades para o público. Nesta edição contaremos com: Ricardo Nogueira Fernandes, Tiago Noia, Superbronca, GÄLL e Gabci. Uma mistura de música experimental, synthpop e rock alternativo. Além disso, exibiremos curtas-metragens selecionadas por uma open call e também teremos mercado de roupas. SHKEREBERT' COLECTIVE Produção: A Última Nau",
-      "url": "https://www.agenda-porto.pt/evento/shkerebertand39-fest-1793955842755/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Sou Multidão, de Catarina Paulo",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Galeria Cor Própria",
-      "type": "Exposição",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Sou multidão Sou os rostos que me visitam E as vozes que carrego Saio para o mundo em busca da estranheza Encontro-me com expressões e formas que me escapam São traços do invisível Territórios da imaginação Atravessam ruas Invadem lugares Habitam o espaço",
-      "url": "https://www.agenda-porto.pt/evento/sou-multidao-inauguracao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Stefano Pilia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Garagem 271",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "O guitarrista e compositor italiano Stefano Pilia apresenta-se a solo no Bom(Barda) Natal, com um repertório que parte dos álbuns «Spiralis Aurea» (Die Schachtel, 2022) e «Lacinia» (SZ Sugar, 2025), adaptado para guitarra elétrica e eletrónica. Entre composição, improvisação e pesquisa eletroacústica, a sua música explora as relações entre som, espaço e memória, cruzando texturas de drone com referências à música antiga e de câmara. Nascido em Génova e radicado em Bolonha, Pilia tem desenvolvido",
-      "url": "https://www.agenda-porto.pt/evento/stefano-pilia/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "São João — Uma Rua Viva",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Rua de São João",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Depois de quatro edições que foram transformando a Rua de São João num ponto de encontro da cidade, o São João | Uma Rua Viva regressa no sábado, 5 de dezembro, numa Edição de Natal. A tarde abre às 14h30 com a visita de São Nicolau aos comerciantes da rua e segue com um programa que cruza história, literatura, fado e os sabores próprios da quadra, num percurso livre, de entrada gratuita e sem necessidade de reserva. A ideia mantém-se desde a primeira edição: durante algumas horas, os espaços co",
-      "url": "https://www.agenda-porto.pt/evento/uma-rua-viva/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Touch as Power",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "The Knoty (W)Hole",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "É com enorme prazer que anunciamos Touch as Power , com Ana Vaz e Lucas, no Porto, no dia 5 de dezembro, às 15h00. O workshop é ideal para curiosos ou iniciantes sendo dirigido a pares/casais, focando-se no toque sensual como rampa de entrada para dinâmicas de power exchange , que queiram ter com maior consciência e responsabilidade, de forma orientada e estruturada. O workshop não requer conhecimentos prévios. Touch as Power é um workshop dedicado para pares, com uma duração de 3h (15h-18h), co",
-      "url": "https://www.agenda-porto.pt/evento/touch-as-power/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "tramafest3",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Livraria Trama",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "No próximo sábado día 5, por volta do meio-dia, abrem-se as portas da loja para o nosso encontro anual de festejos e celebrações pré-natalícias e celebramos que cumprimos mais um ano de existência. Vão acompanhar-nos: - João Morais - Portuguese Funeral - sonicflâneur feat dj patroa - RRR (Rui Leal x Pierre Pierre Pierre) - Rory McCarthy - Pevin Kinel - sais de prata - bichinho B2B Rosário Better not miss o nosso akelarre abolicionista, adiabolado, festivo & euforizante! Aceitam-se humanos, anima",
-      "url": "https://www.agenda-porto.pt/evento/tramafest3/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Três Tristes Tigres",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Plano B",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Três Tristes Tigres (concerto) No dia 5 dezembro, dia em que o Plano B celebra oficialmente 20 anos de existência, recebemos os Três Tristes Tigres. Os Três Tristes Tigres (TTT) nasceram nos idos de 1990, à volta de um gravador de cassetes rasca. Ana Deus vinda dos BAN e Regina Guimarães fabricavam informalmente colagens e canções. Os primeiros concertos, no bar Aniki-Bobó (Ana Deus e Paula Sousa ao vivo, Regina Guimarães ao morto) assemelhavam-se a um cabaret pop, entre o poético e o corrosivo.",
-      "url": "https://www.agenda-porto.pt/evento/planob-tres-tristes-tigres/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Vamos Viajar na Maionese",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Teatro Sá da Bandeira",
-      "type": "Teatro",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "O podcast Vamos Viajar na Maionese dá o salto do streaming para o palco do Teatro Sá da Bandeira no Porto! Ao vivo, Hugo van der Ding e Tiago Ribeiro conduzem o público por uma história diferente em cada espetáculo – do passado ou do presente, de Portugal ou de um lugar esquecido no mundo. Cada apresentação segue pistas inesperadas, abre espaço a perguntas, desvios e descobertas, e conta ainda com convidados especiais.",
-      "url": "https://www.agenda-porto.pt/evento/tsb-vamos-viajar-na-maionese/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "teatro",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Visita Guiada",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Batalha Centro de Cinema",
-      "type": "Cinema",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "As visitas guiadas ao Batalha oferecem um roteiro pela história, pelos espaços e pela arquitetura do edifício. Ao longo de uma hora, o público revisita as várias fases da vida do Batalha, desde a implementação do cinema High-Life pela Neves & Pascaud até ao projeto contemporâneo de requalificação pelos arquitetos Alexandre Alves Costa e Sérgio Fernandez. Pelo caminho, são abordadas a construção do edifício modernista por Artur Andrade em 1947, os elementos decorativos, e a censura aos murais de",
-      "url": "https://www.agenda-porto.pt/evento/batalha-visita-guiada-0512/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Zesto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Sala Estúdio Perpétuo",
-      "type": "Música",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "date": "5 Dez",
-      "desc": "Há uma música que foi projetada para um espetáculo apoiado na Macaca — Associação de Moradores de Costa Cabral. É uma elaboração de um trabalho realizado durante vários meses pelo Cartograma: Memória e Escuta. Os espaços sonoros preenchidos na peça COMO SE ESCUTA UMA RUA?, intervenção artística com a comunidade realizada a 29.11.2026, vão agora ser expostos numa dimensão diferente. No dia 5 de dezembro, às 17h00, uma parte da Sala Estúdio_Perpétuo, outrora ocupada pelo Bar, será tomada de assalt",
-      "url": "https://www.agenda-porto.pt/evento/zesto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
     },
     {
       "name": "A Arte dos Retratos a Tinta do Zero",
@@ -1701,6 +847,22 @@
       "quality_reasons": [
         "música"
       ]
+    },
+    {
+      "name": "Mercado da Alegria (Passeio Alegre)",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Jardim do Passeio Alegre",
+      "type": "Evento",
+      "start": "2026-12-06",
+      "end": "2026-12-27",
+      "date": "6–27 Dez",
+      "desc": "O Mercado da Alegria é um mercado urbano com atividades de venda dinamizadas por um grupo de artesãos. Neste espaço, são comercializados produtos de vestuário, bijuteria, acessórios de moda, e ainda, produtos alimentares frescos e produtos gastronómicos regionais.",
+      "url": "https://www.agenda-porto.pt/evento/mercado-alegria-passeio-alegre-dez26/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     },
     {
       "name": "Music Quiz",
@@ -2090,7 +1252,6 @@
       "type": "Teatro",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "8 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -2108,7 +1269,6 @@
       "type": "Teatro",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "8 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -2179,8 +1339,8 @@
       "start": "2026-12-08",
       "end": "2026-12-08",
       "date": "8 Dez",
-      "desc": "Estação Santo António é um projeto de intervenção artística que promove o empoderamento, a expressão e a inclusão de jovens do Centro Educativo Santo António, no Porto. Partindo da experiência da Erva Daninha com contextos de institucionalização, o projeto utiliza o circo, o movimento e a música como ferramentas de transformação pessoal e social. Num cenário marcado por desafios emocionais, comportamentais e de saúde mental, estas práticas oferecem aos jovens novas formas de lidar com o stress,",
-      "url": "https://www.agenda-porto.pt/evento/estacao-santo-antonio-2/",
+      "desc": "Sessões às 15h00 e 17h30. Os interessados deverão inscrever-se via email para culturaemexpansao@agoraporto.pt , indicando o nome e número do Cartão do Cidadão apra cada participante. Estação Santo António é um projeto de intervenção artística que promove o empoderamento, a expressão e a inclusão de jovens do Centro Educativo Santo António, no Porto. Partindo da experiência da Erva Daninha com contextos de institucionalização, o projeto utiliza o circo, o movimento e a música como ferramentas de",
+      "url": "https://www.agenda-porto.pt/evento/estacao-santo-antonio/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
@@ -2242,13 +1402,13 @@
       "name": "Os Repórteres",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
+      "venue": "Praça das Cardosas",
       "type": "Família",
       "start": "2026-12-08",
       "end": "2026-12-08",
       "date": "8 Dez",
       "desc": "O Natal está a precisar de publicidade!!! Da boa, de preferência! A Mãe Natal, responsável pela Comunicação&Marketing da Pai Natal Lda, envia para o terreno dois dos seus melhores trabalhadores para captar os momentos que marcam o Natal: as gargalhadas, os encontros, os abraços, a partilha... No entanto, ainda que ambos muito competentes, um não percebe nada de tecnologia e o outro não percebe nada de pessoas. Perguntas inconvenientes, situações caricatas e desafios impossíveis vão marcar as rep",
-      "url": "https://www.agenda-porto.pt/evento/0812-os-reporteres-natal-no-largo/",
+      "url": "https://www.agenda-porto.pt/evento/0812-os-reporteres-urban-market/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -2258,13 +1418,13 @@
       "name": "Os Repórteres",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Praça das Cardosas",
+      "venue": "Largo do Amor de Perdição",
       "type": "Família",
       "start": "2026-12-08",
       "end": "2026-12-08",
       "date": "8 Dez",
       "desc": "O Natal está a precisar de publicidade!!! Da boa, de preferência! A Mãe Natal, responsável pela Comunicação&Marketing da Pai Natal Lda, envia para o terreno dois dos seus melhores trabalhadores para captar os momentos que marcam o Natal: as gargalhadas, os encontros, os abraços, a partilha... No entanto, ainda que ambos muito competentes, um não percebe nada de tecnologia e o outro não percebe nada de pessoas. Perguntas inconvenientes, situações caricatas e desafios impossíveis vão marcar as rep",
-      "url": "https://www.agenda-porto.pt/evento/0812-os-reporteres-urban-market/",
+      "url": "https://www.agenda-porto.pt/evento/0812-os-reporteres-natal-no-largo/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -2368,7 +1528,6 @@
       "type": "Teatro",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "9 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -2526,7 +1685,6 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "10 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -2544,12 +1702,27 @@
       "type": "Teatro",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "10 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "teatro"
       ]
+    },
+    {
+      "name": "Gastronomia | Conversas d’Alguidar",
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "venue": "",
+      "type": "Gastronomia",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "date": "10 Dez",
+      "desc": "Propõe-se um desafio diferente: ao longo das várias sessões, explorar uma única temática, rica em memórias, tradições e afetos — a gastronomia. ...",
+      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/gastronomia-conversas-d-alguidar-68",
+      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     },
     {
       "name": "Conversa com Kilos e Filipa Loureiro",
@@ -2773,7 +1946,6 @@
       "type": "Dança",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "11 Dez",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -3279,13 +2451,13 @@
       "name": "Crashed Recycled [Xmas Edition]",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Mercado do Bolhão",
+      "venue": "Vários locais",
       "type": "Música",
       "start": "2026-12-12",
       "end": "2026-12-12",
       "date": "12 Dez",
       "desc": "\"Recycled XMAS” é a versão itinerante especial de CRASSH que traz ao público toda a sua energia, interação e espírito festivo natalício. Mantendo a irreverência e surpresa características, o espetáculo ganha agora uma nova dimensão melódica com os tubos corrugados CRASSH, que pela primeira vez se juntam à versão itinerante. Entre baldes, capacetes e objetos do quotidiano, surgem arranjos musicais que evocam o imaginário natalício, convidando miúdos e graúdos a mergulhar no imaginário sonoro nata",
-      "url": "https://www.agenda-porto.pt/evento/1212-crashed-recycled-bolhao/",
+      "url": "https://www.agenda-porto.pt/evento/1212-crashed-recycled-xmas-edition/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 5,
       "quality_level": "PREMIUM",
@@ -3298,13 +2470,13 @@
       "name": "Crashed Recycled [Xmas Edition]",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Vários locais",
+      "venue": "Mercado do Bolhão",
       "type": "Música",
       "start": "2026-12-12",
       "end": "2026-12-12",
       "date": "12 Dez",
       "desc": "\"Recycled XMAS” é a versão itinerante especial de CRASSH que traz ao público toda a sua energia, interação e espírito festivo natalício. Mantendo a irreverência e surpresa características, o espetáculo ganha agora uma nova dimensão melódica com os tubos corrugados CRASSH, que pela primeira vez se juntam à versão itinerante. Entre baldes, capacetes e objetos do quotidiano, surgem arranjos musicais que evocam o imaginário natalício, convidando miúdos e graúdos a mergulhar no imaginário sonoro nata",
-      "url": "https://www.agenda-porto.pt/evento/1212-crashed-recycled-xmas-edition/",
+      "url": "https://www.agenda-porto.pt/evento/1212-crashed-recycled-bolhao/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 5,
       "quality_level": "PREMIUM",
@@ -4080,7 +3252,6 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "13 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -4447,7 +3618,6 @@
       "type": "Exposição",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "15 Dez",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -4465,7 +3635,6 @@
       "type": "Exposição",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "15 Dez",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -4741,6 +3910,24 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "name": "Utopia de Ano Novo",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "",
+      "type": "Família",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "date": "16 Dez",
+      "desc": "Nesta oficina de Férias de Natal, as crianças são convidadas a imaginar um mundo melhor — e a dar-lhe vida através do teatro. Entre jogos de improvisação, desafios criativos e experiências sensoriais, vão criar um universo novinho em folha: personagens inesquecíveis, cenários de papelão e paisagens sonoras. A atividade acontece na Escola de Arte Utopia (um espaço onde cada parede é arte) e culmina num pequeno ato teatral aberto às famílias no dia 30 de dezembro! INFORMAÇÕES GERAIS Público-alvo:",
+      "url": "https://www.agenda-porto.pt/evento/utopia-de-ano-novo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "espetáculo familiar"
       ]
     },
     {
@@ -5116,6 +4303,24 @@
       ]
     },
     {
+      "name": "Spiritus Natalis",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Igreja dos Clérigos",
+      "type": "Música",
+      "start": "2026-12-18",
+      "end": "2026-12-26",
+      "date": "18–26 Dez",
+      "desc": "O Natal é tempo de casa cheia, de conversas que se cruzam à mesa e de histórias partilhadas entre diferentes gerações. Mas, no meio de toda esta azáfama, há espaço para abrandar e apreciar a tranquilidade de uma experiência vivida sem pressas. Os concertos Spiritus Natalis são um convite a isso mesmo e regressam à Igreja dos Clérigos, pelo terceiro ano consecutivo, afirmando-se como uma experiência musical que começa a fazer parte da tradição natalícia do monumento e da cidade do Porto. Recomend",
+      "url": "https://www.agenda-porto.pt/evento/clerigos-spiritus-natalis/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "area": "Aveiro",
       "city": "Aveiro",
       "name": "Começar tudo outra vez Tonan Quito e Raquel André",
@@ -5126,7 +4331,6 @@
       "type": "Teatro",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "19 Dez",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -5481,6 +4685,22 @@
       ]
     },
     {
+      "name": "Mercado Vivo",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "PAZ — Performance Arts Zone",
+      "type": "Evento",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "date": "19–20 Dez",
+      "desc": "Este Natal, o mercado do PAZ é feito por quem cria. Durante dois dias, artistas e criadores selecionados por open call vendem o seu trabalho em bancas: ilustração, cerâmica, edições independentes, têxteis, joalharia, fotografia, gravura, pintura e objetos feitos por quem os assina. Ao mesmo tempo, a White Room recebe uma exposição coletiva com uma peça de cada artista, e as etiquetas das peças levam o público até às bancas. Uma forma de oferecer no Natal algo feito à mão e de conhecer quem cria",
+      "url": "https://www.agenda-porto.pt/evento/mercado-vivo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "P.O.S.S.E",
       "area": "Porto",
       "city": "Porto",
@@ -5551,6 +4771,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Pele Comum",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "CRL — Central Elétrica, CACE Cultural",
+      "type": "Teatro",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "date": "19–20 Dez",
+      "desc": "Pele Comum é uma nova criação baseada no projeto Pele de Todos , e que envolve o projeto Sinergias , do qual fazem parte os jovens que participaram do projeto Fome de Bola, apresentado a 31 de julho. Pele de Todos é um projeto no cruzamento de várias linguagens artísticas que André Braga & Cláudia Figueiredo irão desenvolver em co-criação com Tales Frey e Daniela Cruz, e que inclui a participação de um grupo intergeracional da comunidade, criado em cada contexto onde for apresentado. O projeto c",
+      "url": "https://www.agenda-porto.pt/evento/pele-comum-2012/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
       "name": "Photowalk Solidário de Natal",
       "area": "Porto",
       "city": "Porto",
@@ -5583,6 +4821,22 @@
       "quality_reasons": [
         "música"
       ]
+    },
+    {
+      "name": "Rafael Toral",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Sonoscopia Associação",
+      "type": "Família",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "date": "19–20 Dez",
+      "desc": "Duas noites seguidas com concertos de Rafael Toral. Antes do jantar, na Sonoscopia. RAFAEL TORAL https://rafaeltoral.net/ (...)desde 2017, o trabalho de Toral entrou numa nova fase: um estilo híbrido que utiliza os instrumentos diy desenvolvidos no «Space Program», ao mesmo tempo que recorre a notas longas e às texturas quase estáticas que caracterizaram os seus primeiros trabalhos. Um marco nesta nova fase é «Spectral Evolution», lançado em 2024 e aclamado mundialmente, «uma síntese poderosa e",
+      "url": "https://www.agenda-porto.pt/evento/sonoscopia-rafael-toral/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     },
     {
       "name": "Rebuliço de Histórias... Especial Natal",
@@ -5681,7 +4935,6 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "20 Dez",
       "quality_score": 5,
       "quality_level": "PREMIUM",
       "quality_reasons": [
@@ -5740,6 +4993,22 @@
       "quality_reasons": []
     },
     {
+      "name": "Castiçais Castiços",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Oficina Matérica",
+      "type": "Família",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "\"É Natal, vamos fazê-lo original? Preparamos para famílias, crianças e adultos, um Ciclo de Oficinas específicas para a época. Procuramos recriar, montar e desmontar o tema de época, com especial atenção às matérias e processos envolvidos por forma a criarmos um futuro mais equilibrado. Em CASTIÇAIS CASTIÇOS vamos criar aquela peça escultórica em Cerâmica que vai segurar a luz deste Natal. O verdadeiro Castiçal de Natal. Uma peça orgânica bem castiça e especial, personalizada por nós na forma e",
+      "url": "https://www.agenda-porto.pt/evento/casticais-casticos-2012/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Chocolate Quente",
       "area": "Porto",
       "city": "Porto",
@@ -5754,6 +5023,24 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Christmas Jam",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "CCBombarda",
+      "type": "Música",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "Um DJ set , músicos convidados e a espontaneidade de uma jam session: a Jazzego propõe um encontro musical que se constrói em tempo real. A sessão é conduzida pelos Jazzego Club Cuts — Aquele Carvalho e Minus & MRDolly —, que criam o fio condutor para a improvisação de três músicos convidados. Entre temas clássicos de Natal e referências menos óbvias da época, a música ganha novas formas, numa abordagem contemporânea e aberta ao cruzamento de linguagens. Músicos presentes no público podem juntar",
+      "url": "https://www.agenda-porto.pt/evento/christmas-jam/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     },
     {
       "name": "Coro Infantil Casa da Música",
@@ -5788,6 +5075,40 @@
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "FORA DE FORMATO. 10 anos de curadoria",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "CRU Creative Hub",
+      "type": "Evento",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "Apresentação da publicação FORA DE FORMATO. 10 anos de curadoria [Rossana Mendes Fonseca × CRU Creative Hub], que assinala uma década de programação e produção expositiva na CRU Creative Hub, ao longo da qual foram realizadas 58 exposições. A publicação reúne fragmentos de uma prática curatorial construída através das múltiplas relações com os artistas e com as obras, mas também com o próprio espaço, que se transforma e se reinventa a cada projeto expositivo. Uma proposta da galeria CRU Creative",
+      "url": "https://www.agenda-porto.pt/evento/fora-de-formato/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Fritarias de Inverno",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Amparo 99",
+      "type": "Música",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "Vem celebrar o Solstício de Inverno com três concertos de música frita: - Unsafe Space Duo - Filipe Louro - Toupeira Guilhotina Oferta de infusão forrageada. Design: Marcelo Martins Direção artística: Frederica Campos",
+      "url": "https://www.agenda-porto.pt/evento/fritarias-de-inverno/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     },
     {
       "name": "Meninos do Coro",
@@ -5863,6 +5184,96 @@
       ]
     },
     {
+      "name": "Tempo de Natal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "A apenas quatro dias da consoada, a Orquestra Barroca e o Coro envolvem-nos no espírito da época. Destinada ao Dia de Natal de 1725, a Cantata Louvado sejas, Jesus Cristo de Johann Sebastian Bach inclui coros de grande vitalidade que continuam a impressionar. De Händel, mestre de melodias memoráveis e exuberância orquestral, podemos ouvir a Música para os Reais Fogos de Artifício , uma obra encomendada para as celebrações do fim da guerra da sucessão austríaca, em 1749. Visitamos ainda as sonori",
+      "url": "https://www.agenda-porto.pt/evento/cdm-tempo-de-natal/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Férias de Natal em Serralves",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Família",
+      "start": "2026-12-21",
+      "end": "2026-12-30",
+      "date": "21–30 Dez",
+      "desc": "O programa Férias em Serralves regressa durante a pausa letiva de Natal, convidando crianças dos 4 aos 12 anos a viver duas semanas de descoberta, criatividade e aventura nos diferentes espaços da Fundação. Entre o Museu de Arte Contemporânea, a Casa de Serralves, a Casa do Cinema Manoel de Oliveira e o Parque, as crianças são desafiadas a explorar o universo da Arte e do Ambiente, através de oficinas temáticas que despertam a curiosidade e estimulam a imaginação. Ao longo do programa, são propo",
+      "url": "https://www.agenda-porto.pt/evento/2112-ferias-de-natal-em-serralves/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Histórias Cantadas com a Rute",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "date": "21 Dez",
+      "desc": "Neste espetáculo, os livros ganham vida através da música, convidando as crianças e as famílias a mergulharem num universo de histórias, canções e imaginação. Através de uma abordagem dinâmica e participativa, a Rute combina a narração de histórias com música, movimento e diferentes momentos de interação com o público. Uma experiência que promove o gosto pela leitura e pela música, estimula a criatividade e proporciona momentos de descoberta e diversão para toda a família. A programação de Natal",
+      "url": "https://www.agenda-porto.pt/evento/2112-historias-contadas-com-a-rute/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "Manel Cruz",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "CCOP",
+      "type": "Música",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "date": "21 Dez",
+      "desc": "Ornatos Violeta, Foge Foge Bandido, Pluto e Supernada são projetos que marcaram as últimas décadas da música portuguesa e que têm em comum o toque de génio de Manel Cruz. Nome incontornável e figura carismática que, desde os anos noventa, se tem afirmado como uma personalidade de culto no rock português, conquistando a sua legião de fãs com centenas de concertos e um currículo musical sublime. Assistir a um concerto de Manel Cruz é poder cantar a plenos pulmões as suas letras icónicas, num espet",
+      "url": "https://www.agenda-porto.pt/evento/ccop-manel-cruz/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "We Dance",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "date": "21 Dez",
+      "desc": "Num quarto de criança, entre brinquedos e sonhos, há um mundo à espera de despertar. Quando a magia do Natal se revela, os brinquedos ganham vida e cada brincadeira abre caminho a uma nova aventura. A We Dance convida o público a descobrir este universo através de um espetáculo que cruza dança, expressão teatral e um medley de temas natalícios. Personagens e histórias sucedem-se em palco, numa criação que conjuga o encanto da infância com a energia e o brilho de uma abordagem musical da atualida",
+      "url": "https://www.agenda-porto.pt/evento/2112-we-dance-muito-mais-que-uma-escola-de-danca/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
       "area": "Aveiro",
       "city": "Aveiro",
       "name": "The Loneliest Man in Town Os Filmes das Nossas Terças",
@@ -5873,7 +5284,691 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Academia de Música do Porto",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
       "date": "22 Dez",
+      "desc": "Fundada a 1 de Junho de 2019, Academia de Música do Porto (AMP) tem o objetivo de fornecer aos seus alunos uma formação diversificada. Além da formação de qualidade, através dos nossos regimes de ensino, preocupamo-nos ainda em permitir que os nossos alunos tenham contacto com os palcos, possibilitando-lhes a realização de concertos tanto nas audições internas de final de período como nos vários estágios. É neste âmbito que surge o projeto “AMP Live” que reúne os mais competentes Combos da Acade",
+      "url": "https://www.agenda-porto.pt/evento/2212-academia-de-musica-do-porto/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Feliz Natal Lobo Mau",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "date": "22 Dez",
+      "desc": "A história do Lobo Mau que foi procurar o Capuchinho Vermelho, mas encontrou o Pai Natal. Será que merece um presente? Conceção dramática e interpretação de Inácia Cruz. Sob autorização da Editora Livros do Horizonte. A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma eq",
+      "url": "https://www.agenda-porto.pt/evento/2212-feliz-natal-lobo-mau/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça de Mouzinho de Albuquerque",
+      "type": "Música",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "date": "22 Dez",
+      "desc": "No dia 22 de dezembro, o Rancho Folclórico de Lordelo do Ouro junta-se à programação de Natal da cidade do Porto.",
+      "url": "https://www.agenda-porto.pt/evento/2212-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Slam Poetry",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Municipal Almeida Garrett",
+      "type": "Teatro",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "date": "22 Dez",
+      "desc": "As Bibliotecas do Porto promovem, entre novembro e dezembro, uma formação artística na área da criação poética e performativa, dirigida a jovens e adultos, que explora o potencial da poesia no desenvolvimento do espírito crítico, no equilíbrio emocional e na integração social. Ao longo de cinco sessões, sob orientação de Rui de Noronha Ozório, os participantes terão oportunidade de desenvolver uma experiência prática com um profissional da área do espetáculo que culminará numa apresentação públi",
+      "url": "https://www.agenda-porto.pt/evento/slam-poetry-open-call-apresentacao-publica/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Fado com Miguel Bandeirinha",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Maus Hábitos",
+      "type": "Música",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "Apesar do berço em Lisboa, o Fado tem no \"Porto\" uma palavra magnificamente cravada na sua história e na sua alma, e ninguém melhor do que o \"nosso\" Miguel Bandeirinha para personificar esta relação num serão mensal à boleia da sua voz.",
+      "url": "https://www.agenda-porto.pt/evento/261223-fado/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Hora de Ponta",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Fonoteca Municipal do Porto",
+      "type": "Evento",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "Com o final de mais um ano à porta, o tema do Natal regressa à Fonoteca. No entanto, longe de ser uma sessão dedicada aos clássicos natalícios, durante os 60 minutos desta Hora de Ponta, haverá espaço para muitas variações e interpretações em torno desta época festiva. Hora de Ponta é uma atividade semanal da Fonoteca Municipal do Porto. Todas as quartas-feiras, entre as 18h00 e 19h00, o público é convidado a visitar este espaço, para a escuta conjunta de uma seleção de discos com base num deter",
+      "url": "https://www.agenda-porto.pt/evento/hora-ponta-2312/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Há Fado no Mercado",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Mercado do Bolhão",
+      "type": "Música",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "Há Fado no Mercado é uma iniciativa que leva a música portuguesa aos restaurantes do Bolhão. Esta atuação está a cargo da fadista Ana Cristina. Programação: 20h00 l Herdade 1980 21h00 l Peixe no Mercado",
+      "url": "https://www.agenda-porto.pt/evento/ha-fado-no-mercado-2312/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Iron Mojo - Música Para Todas as idades",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "Iron Mojo nasceu na Academia de Música do Porto, unindo músicos entre os 20 e os 68 anos num projeto que prova que o rock não tem idade. Com uma formação composta por bateria, baixo, duas guitarras, voz principal e duas vozes de coro femininas, a banda destaca-se pela energia em palco e pela fusão entre gerações. Duração: 60 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesm",
+      "url": "https://www.agenda-porto.pt/evento/2312-iron-mojo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Pai Natal no Bolhão",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Mercado do Bolhão",
+      "type": "Família",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "O Mercado do Bolhão recebe uma visita muito esperada: o Pai Natal vem partilhar a alegria desta época com os mais pequenos e as suas famílias. Entre sorrisos, desejos e surpresas, este encontro promete tornar o passeio pelo mercado ainda mais especial.",
+      "url": "https://www.agenda-porto.pt/evento/2312-pai-natal-no-bolhao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "No dia 23 de dezembro, o Rancho Típico do Ilhéu junta-se à programação de Natal da cidade do Porto.",
+      "url": "https://www.agenda-porto.pt/evento/2312-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Soul Drivers",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "Soul Drivers nasceu na Academia de Guitarra do Porto e junta músicos apaixonados pela música americana num projeto em que o groove e a emoção vão sempre ao volante. A banda revisita clássicos intemporais com alma, swing e uma forte presença vocal. Neste concerto de Natal, os Soul Drivers partilham o palco com um coro. As harmonias vocais alargam o som da banda, dão nova cor aos temas e tornam o espetáculo ainda mais caloroso e festivo. Duração: 60 minutos Faixa Etária: M/3 A programação de Natal",
+      "url": "https://www.agenda-porto.pt/evento/2312-soul-drivers/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Budda Power Blues",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "Os Budda Power Blues regressam à Casa da Música, no Porto, para um concerto muito especial: a apresentação de “Alright”, o novo álbum de inéditos da banda, gravado ao vivo precisamente neste palco em Dezembro de 2025. Um ano depois, as canções voltam ao lugar onde nasceram para uma noite que é, simultaneamente, apresentação de um novo disco e celebração de uma carreira construída ao longo de mais de duas décadas. Com uma identidade profundamente ligada ao blues, ao rock e à música de raízes, os",
+      "url": "https://www.agenda-porto.pt/evento/cdm-budda-power-blues-1793095494571/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Buddy, Um Elfo Fora do Sítio",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "E se um elfo, criado no mundo mágico do Pai Natal, descobrisse que não pertencia ali e em busca da sua verdadeira família, aterrasse em Nova Iorque, onde o espírito natalício parece ter desaparecido? Buddy é diferente, acredita na magia, espalha alegria por onde passa e está determinado a encontrar o seu lugar no mundo. Pelo caminho, vai provocar algumas confusões, desafiar rotinas e mostrar a todos que o Natal é muito mais do que prendas, trabalho e correrias. Entre música, dança, gargalhadas e",
+      "url": "https://www.agenda-porto.pt/evento/2612-buddy-um-elfo-fora-do-sitio/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Charanga Sem Dó",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Vários locais",
+      "type": "Família",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "Com origem na Zona Oeste, no final de 2022, a Charanga sem Dó é formada por cinco músicos que se encontram na música e na vontade de levar animação por onde passam. Este Natal, preparam-se para uma missão muito especial: levar a magia da quadra a todos os cantos, ao som da Charanga dos Soldadinhos! Com muita energia, melodias natalícias e uma boa dose de irreverência, estes soldadinhos prometem marchar ao ritmo da diversão, conquistar sorrisos e espalhar o verdadeiro espírito de Natal por onde p",
+      "url": "https://www.agenda-porto.pt/evento/2612-charanga-sem-do/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "ElectroMania",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Maus Hábitos",
+      "type": "Música",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "Festa",
+      "url": "https://www.agenda-porto.pt/evento/261226-electromania/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Marionetas da Sombra",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "As crianças recortam silhuetas natalícias em cartão — Pai Natal, renas, bonecos de neve e pinheiros — e constroem as suas marionetas de sombra, que ganham vida num ecrã iluminado por trás. Cada criança leva a sua marioneta para casa. A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito prep",
+      "url": "https://www.agenda-porto.pt/evento/2612-marionetas-da-sombra/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "Mulled Wine & Boardgames",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Look Sharp Café",
+      "type": "Evento",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "A edição especial de Festas e acolhedora do nosso original Social Boardgames do Porto. O que esperar: - Uma grande variedade de jogos de tabuleiro clássicos e modernos - Um ambiente de café acolhedor com uma excelente seleção de comidas e bebidas - Mesas dedicadas tanto para jogar como para refeições - Uma oportunidade para conhecer novas pessoas e fazer amigos no Porto! Junta-te a esta sessão descontraída de fim de semana com happy hour em todos os cocktails entre as 17h00 e as 19h00, mesmo ant",
+      "url": "https://www.agenda-porto.pt/evento/mulled-wine-andamp-boardgames-2612/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "O Comboio Mágico",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "Na véspera de Natal, a pequena estação da aldeia espera o lendário Comboio das Dez — um comboio que, dizem, só aparece quando os corações acreditam de verdade. Enquanto a neve cai, cruzam-se quatro vidas: uma Florista que espalha perfumes de inverno, um Revisor que esqueceu a alegria das partidas, uma Criança que sonha com destinos de neve e estrelas, e um Passageiro à procura de algo que deixou para trás. Mas os relógios avançam… e o comboio não chega. Será que alguém, nesta noite, ousa escutar",
+      "url": "https://www.agenda-porto.pt/evento/2612-a-aldeia-do-comboio-magico/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Panda e os Caricas – Mundo da Magia",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
+      "type": "Família",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "date": "26–27 Dez",
+      "desc": "O Panda e os Caricas chegam à Escola de Magia para se tornarem Mágicos de verdade. Porém a Escola está assombrada! Uma “Varinha de Condão” com poderes sobrenaturais está prestes a cair nas mãos de alguém que a quer dominar! Os nossos heróis com todo o seu talento e boa disposição vão lembrar-nos que para haver magia só é preciso imaginação! E imaginação é o que não vai faltar, com truques mirabolantes e efeitos especiais. Da Biblioteca Mágica, à Sala dos Espelhos ou ao Labirinto Mágico, espera p",
+      "url": "https://www.agenda-porto.pt/evento/sba-panda-e-os-caricas-mundo-da-magia/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "UHF",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "Em 1979, na sequência da edição do EP Jorge Morreu , o saudoso radialista António Sérgio classificou o universo sonoro dos UHF como underground português. Detetou ali uma nova linguagem musical e literária saída da periferia da margem esquerda do Tejo. Dura de realidade e crua de meios. 47 anos transcorridos sobre essa estreia discográfica, a “locomotiva de Almada”, como alguns então lhe chamaram, traz à Casa da Música, onde se apresenta pelo nono ano consecutivo, o concerto UNDERGROUND-UHF. É u",
+      "url": "https://www.agenda-porto.pt/evento/cdm-uhf-1793622750311/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "A Lemonade Stand-up Comedy",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Pinguim Café",
+      "type": "Teatro",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Termina o ano a rir! A Lemonade Stand-up Comedy chega ao Pinguim Café para mais uma noite de stand-up comedy em inglês. Prepara-te para uma noite animada, recheada de observações certeiras, histórias ridículas, punchlines inesperadas e uma boa dose de humor negro. Seja porque és fã de comédia ou simplesmente tens curiosidade em descobrir o que acontece quando os comediantes sobem ao palco, és muito bem-vindo! Vem pelas bebidas, fica pelas gargalhadas!",
+      "url": "https://www.agenda-porto.pt/evento/a-lemonade-stand-up-comedy-2712/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
+      "name": "Cantar o Natal do Barroco à Broadway",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Num ambiente marcado pelo espírito natalício, este programa convida à tranquilidade, à reflexão e à celebração da alegria tão característica desta época especial do ano. Com a VOZ como grande protagonista, a música assume-se como o fio condutor de uma viagem emotiva, onde se cruzam algumas das mais emblemáticas e reconhecidas composições do panorama musical mundial. Temas intemporais como I'm Giving Love for Christmas, I Saw Mommy Kissing Santa Claus e You Raise Me Up, entre outros, dão vida a u",
+      "url": "https://www.agenda-porto.pt/evento/2712-cantar-o-natal-do-barroco-a-broadway/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Carta Branca a Miguel Araújo",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Coliseu Porto Ageas",
+      "type": "Família",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Carta Branca a Miguel Araújo Orquestra Clássica de Espinho Direção: Cesário Costa Neste concerto, Miguel Araújo participa como convidado e será apresentado um programa inteiramente escolhido por ele. Para além de interpretar algumas das suas canções, dará a conhecer as obras clássicas de que mais gosta. Sobre os Concertos Promenade: Com o propósito de aproximar públicos de todas as idades às melhores histórias e melodias da música clássica, os Concertos Promenade foram introduzidos em Portugal p",
+      "url": "https://www.agenda-porto.pt/evento/coliseu-carta-branca-a-miguel-araujo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Entre o Sol e a Lua",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Entre o sol e a lua vive uma casa... Ali viveu desde sempre e, desde sempre, deu colo a gerações e gerações, com o seu lago, de mãos dadas. Os seus olhos - os olhos da casa - viram a vida acontecer debaixo do sol e debaixo da lua. O sol traz o calor dos longos dias... E a lua, a magia - essa magia semelhante à de um lago banhado pela sua luz Duração: 60 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mai",
+      "url": "https://www.agenda-porto.pt/evento/2712-entre-o-sol-e-a-lua/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "O Meu Vizinho Totoro, de Hayao Miyazaki",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Família",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Duas irmãs, Satsuki e Mei, mudam-se com o pai para o interior do Japão para ficarem mais perto da mãe, internada num hospital. Numa floresta próxima, descobrem um universo encantado habitado por criaturas fantásticas. É aí que conhecem Totoro, a maior delas, e iniciam uma amizade que transforma o seu dia a dia. Embora anterior à filmografia de Satoshi Kon, O Meu Vizinho Totoro evoca o mesmo momento de efervescência da animação japonesa, quando artistas e animadores circulavam entre estúdios como",
+      "url": "https://www.agenda-porto.pt/evento/o-meu-vizinho-totoro-play-1792593033622/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "OP. 0_ORUKAMI",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "OruKami parte do papel que se dobra — do gesto que ganha corpo, do som que produz e da imagem que se manipula. Inspirado no origami, este espetáculo tece paisagens sonoras numa estética intimista onde cada vinco guarda um segredo e cada folha uma mensagem por desvendar. Um universo em que o essencial não se diz — dobra-se, partilha-se, sente-se. Duração: 60 minutos Faixa Etária: M/0+ até aos 6 anos A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neu",
+      "url": "https://www.agenda-porto.pt/evento/2712-op-0_orukami/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça de Carlos Alberto",
+      "type": "Música",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "No dia 27 de dezembro, a Academia de Danças e Cantares do Norte de Portugal junta-se à programação de Natal da cidade do Porto.",
+      "url": "https://www.agenda-porto.pt/evento/2712-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Treze Raios",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "M.Ou.Co. - JAM Porto",
+      "type": "Música",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "TREZE RAIOS nasce do encontro entre o guitarrista madeirense André Santos e o colectivo portuense Sopa de Pedra, em duas residências artísticas na Madeira dedicadas à recolha e criação e cruzamento artístico. Apoiado pela DGArtes, o espetáculo parte da cultura popular madeirense não como objeto de reprodução nostálgica, mas como matéria viva de transformação artística. Entre o som do búzio, o ritmo do pão amassado ao sábado, as rezas e benzeduras, as histórias da emigração, das levadas, dos bord",
+      "url": "https://www.agenda-porto.pt/evento/treze-raios/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Walking Tour: Viver o Natal no Porto",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Campo dos Mártires da Pátria",
+      "type": "Família",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Descobre a magia do Natal no Porto com este walking tour, uma experiência especial para famílias e para todos os que gostam de viver esta quadra de forma genuína. Visitaremos alguns dos locais mais emblemáticos da cidade, associados às tradições, histórias e costumes desta época tão especial. Este passeio dá-te a conhecer o lado mais cultural e mágico do Natal portuense, com curiosidades e memórias de outros tempos que, de uma forma ou de outra, perduram no tempo. Cada passo é uma oportunidade p",
+      "url": "https://www.agenda-porto.pt/evento/walking-tour-viver-o-natal-no-porto/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "O meu pai é de plasticina",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "date": "28 Dez",
+      "desc": "Inspirado pelo livro \"My father is made of rubber”, este espetáculo leva o público a descobrir o ioga e a dança que estão presentes no nosso dia-a-dia. A palavra funde-se com o movimento e com as diferentes paisagens sonoras e leva o público a ser parte ativa de uma história que vai crescendo de intensidade, composição musical e coreográfica, terminando com o convite para cantar e dançar um baile muito especial. Um espetáculo participativo de música | dança | palavra para nos manter a todos em f",
+      "url": "https://www.agenda-porto.pt/evento/2812-o-meu-pai-e-de-plasticina/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "AH AH AH",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "date": "29 Dez",
+      "desc": "Curiosidade, riso, surpresa, descobertas... Um espetáculo para sonhar acordado com os mais novos na descoberta de pequenos momentos mágicos. Com instrumentos tão diversos como o berimbau, violoncelo, efeitos sonoros animalescos, clarinete ou udu, dança e música levam o público numa viagem inesperada. Uma proposta que funde música e dança, sonoridades tradicionais e criação contemporânea para o público infantil e familiar. AH! AH! AH! – uma coleção de pequenos momentos mágicos criado a partir de",
+      "url": "https://www.agenda-porto.pt/evento/2912-ah-ah-ah/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "Polegarzinha",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Família",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "date": "29 Dez",
+      "desc": "Baseado no conto de Hans Christian Andersen, \"Polegarzinha\" conta a história de uma menina do tamanho de um polegar, que acredita que se seguir o seu coração, o seu sonho irá concretizar-se. Entre gafanhotos, sapos e andorinhas, é no Reino fantástico das Fadas que vai encontrar o seu Príncipe. Duração: 20 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um es",
+      "url": "https://www.agenda-porto.pt/evento/2912-polegarzinha/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "date": "29 Dez",
+      "desc": "No dia 29 de dezembro,o Rancho Folclórico de Lordelo do Ouro junta-se à programação de Natal da cidade do Porto.",
+      "url": "https://www.agenda-porto.pt/evento/2912-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "A Lemonade Stand-up Comedy",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "A Fábrica da Picaria",
+      "type": "Teatro",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "date": "30 Dez",
+      "desc": "No dia 30, junta-te a nós para uma noite de stand-up comedy em inglês, com comediantes prontos a partilhar as suas melhores e talvez piores piadas, histórias e observações absurdas sobre a vida. Traz os amigos, pede uma bebida e prepara-te para rir. Porque a vida pode não ser uma piada, mas pelo menos podemos rir dela.",
+      "url": "https://www.agenda-porto.pt/evento/a-lemonade-stand-up-comedy-3012/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
+      "name": "Dr. Fauna - Lengalengas e Brincadeiras",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "date": "30 Dez",
+      "desc": "É um projecto de música (e não só!) de Paulo Coelho DE Castro (o do “Do Lixo se Faz Música”), que se destina aos mais pequenos com um “piscar de olhos” aos pais porque com eles ainda é mais divertido! Assenta num concerto recheado de canções com lengalengas e originais de temas diversos, onde se apela à criatividade e à interacção em família, explorando brinquedos e instrumentos inventados, despertando talentos e muitos, muitos sorrisos… Duração: 60 minutos Faixa Etária: Famílias (concerto para",
+      "url": "https://www.agenda-porto.pt/evento/3012-dr-fauna-lengalengas-e-brincadeiras/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Frenesim",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Largo do Amor de Perdição",
+      "type": "Música",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "date": "30 Dez",
+      "desc": "Cantar para criar uma nova forma de estar. Cantar em grupo é um pretexto de relação, num exercício contínuo de escuta e intervenção. Num tempo em que a palavra falha como meio de diálogo, cantar num coro é também um ato de resistência, uma ferramenta onde o exercício democrático se torna matéria criativa. Neste concerto, dedicamo-nos a trazer referências musicais e culturais que nos estruturam como sociedade, que nos abriram olhos e que nos abrem caminho para um novo ano e potencial futuro de ol",
+      "url": "https://www.agenda-porto.pt/evento/3012-frenesim/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Hora de Ponta",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Fonoteca Municipal do Porto",
+      "type": "Evento",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "date": "30 Dez",
+      "desc": "Dos grandes nomes que fundaram o género às pérolas mais valiosas da coleção da Fonoteca, na última Hora de Ponta celebra-se a forma como os ritmos sincopados mudaram o curso da música norte-americana e não só. Hora de Ponta é uma atividade semanal da Fonoteca Municipal do Porto. Todas as quartas-feiras, entre as 18h00 e 19h00, o público é convidado a visitar este espaço, para a escuta conjunta de uma seleção de discos com base num determinado tema.",
+      "url": "https://www.agenda-porto.pt/evento/hora-ponta-3012/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Há Fado no Mercado",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Mercado do Bolhão",
+      "type": "Música",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "date": "30 Dez",
+      "desc": "Há Fado no Mercado é uma iniciativa que leva a música portuguesa aos restaurantes do Bolhão. Esta atuação está a cargo do fadista João Robalinho. Programação: 20h00 l Culto ao Bacalhau 21h00 l Casa Vegetariana",
+      "url": "https://www.agenda-porto.pt/evento/ha-fado-no-mercado-3012/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça de Mouzinho de Albuquerque",
+      "type": "Música",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "date": "30 Dez",
+      "desc": "No dia 30 de dezembro, o Rancho Orfeão do Porto junta-se à programação de Natal da cidade do Porto.",
+      "url": "https://www.agenda-porto.pt/evento/3012-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -5891,7 +5986,6 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "1 Jan",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
