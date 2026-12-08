@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "name": "Encontro de Duas Línguas",
@@ -761,158 +761,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Adulting 101",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "FLUP — Faculdade de Letras da U.Porto",
-      "type": "Evento",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "Aquelas dúvidas sobre IRS e salários que tens vergonha de perguntar? Esta é a tarde certa para as tirar. NIF, NISS, IRS Jovem e primeiro salário, explicados sem complicações.",
-      "url": "https://www.agenda-porto.pt/evento/adulting-101/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Banda Marcial da Foz do Douro",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Igreja Stella Maris",
-      "type": "Música",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "A Banda Marcial da Foz do Douro, juntamente com o Orfeão Claves de Sol e Fá e Orfeão Dramaticus Vox, pretendem levar um pouco da Magia do Natal à cidade do Porto, com a realização deste concerto coral filarmónico. Serão executadas peças corais, peças para banda e solo e peças em conjunto. O reportório é variado, com de canções de Natal de todo o mundo, canções tradicionais portuguesas, medleys de várias canções intemporais, do agrado de todas as faixas etárias.",
-      "url": "https://www.agenda-porto.pt/evento/0712-banda-marcial-da-foz-do-douro/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coros pela cidade: Coro 8x4",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Vários locais",
-      "type": "Família",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "Este Natal, a música de diferentes coros vai percorrer vários locais da cidade do Porto. Na segunda-feira, dia 7 de dezembro, os \"Coros pela Cidade\" irão estar no Urban Market (Praça das Cardosas) e no Mercado Artes e Ofícios (Avenida D. Afonso Henriques).",
-      "url": "https://www.agenda-porto.pt/evento/0712-coros-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Entre Pernas e Preconceitos",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "FLUP — Faculdade de Letras da U.Porto",
-      "type": "Evento",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "O nosso evento propõe um espaço de conversa aberta e informada sobre três temas centrais: masculinidade frágil, disforia de género e saúde sexual. Com entrada gratuita e distribuição gratuita de produtos de prevenção. Inicialmente, o evento decorre em formato TED Talk e simultaneamente teremos uma maquilhagem ao vivo. Após um coffee break, segue-se a mesa-redonda com os convidados do nosso evento.",
-      "url": "https://www.agenda-porto.pt/evento/entre-pernas-e-preconceitos/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Great Minds Think Business",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "FLUP — Faculdade de Letras da U.Porto",
-      "type": "Evento",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "Evento dedicado ao empreendedorismo e ao processo de transformação de ideias em projetos concretos. Poderás contar com testemunhos reais e a partilha de experiências por parte de empreendedores que te podem inspirar a dar o primeiro passo. Este evento propõe-se a ser um espaço de partilha e de aquisição de conhecimentos sobre o mundo dos negócios, a realidade e desafios por trás da criação de uma empresa.",
-      "url": "https://www.agenda-porto.pt/evento/great-minds-think-business/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Mister Teaser + LVGS",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Madame Travessa",
-      "type": "Música",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "DJ set",
-      "url": "https://www.agenda-porto.pt/evento/mister-teaser-lvgs/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Noche de Velitas",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Espaço Cultural Jubilant",
-      "type": "Família",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "Chega dezembro com a sua alegria, e vamos comemorar como fazemos em casa, em nossa querida Colômbia! Queremos que entrem na roda connosco e curtam uma \"Noche de Velitas\" (Noite das Velinhas) muito especial! com muita música, dança e comida que nos lembra ao nosso lar. Em um ambiente festivo e familiar que nos conecte como comunidade. O encontro será no Espaço Cultural Jubilant, um espaço de energia acolhedora, perfeito para compartilharmos nosso ritual das velinhas e agradecermos pelos caminhos",
-      "url": "https://www.agenda-porto.pt/evento/noche-de-velitas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Sara Correia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
-      "type": "Música",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "Sara Correia sobe ao palco da Super Bock Arena no dia 7 de dezembro de 2026, naquela que promete ser uma das noites mais marcantes da sua carreira. A fadista, recentemente consagrada como a 3.ª artista feminina mais ouvida em Portugal no Spotify — um feito inédito para o fado — vive um momento de enorme afirmação nacional. Impulsionada pelo impacto do single “Avisem Que Eu Cheguei” e pela expectativa em torno do novo álbum, Sara Correia chega ao Porto num auge artístico raro, onde a tradição do",
-      "url": "https://www.agenda-porto.pt/evento/sba-sara-correia-712/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Torquoise + Daniel Catarino",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "RCA - Radioclube Agramonte / Espaço Agra",
-      "type": "Música",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "date": "7 Dez",
-      "desc": "Não se Passa Nada às Segundas:",
-      "url": "https://www.agenda-porto.pt/evento/torquoise-daniel-catarino/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
     },
     {
       "area": "Aveiro",
@@ -2211,6 +2059,24 @@
       ]
     },
     {
+      "name": "Domage, de João Alves",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Allmo",
+      "type": "Exposição",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "date": "12 Dez",
+      "desc": "Entrando directamente pela porta de saída, somos transportados para um universo habitado por seres decorpos e almas ambiguamente ectotérmicos-ovipários-aeroespaciais, anjos caídos e criaturas quiméricas. Através de pinceladas acrílicas cruas e de um estilo naïf aparentemente controlado, João Alves espelha a intemporalidade da condição humana, num baile constante entre o grotesco e o delicado, o caos e o prazer, onde o lado sombrio não está apenas lá fora, mas também dentro de nós.",
+      "url": "https://www.agenda-porto.pt/evento/domage-joao-alves/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Espelho Meu, Espelho Teu",
       "area": "Porto",
       "city": "Porto",
@@ -2619,22 +2485,6 @@
       "date": "12 Dez",
       "desc": "É Natal, vamos fazê-lo original? Preparamos para famílias, crianças e adultos, um Ciclo de Oficinas específicas para a época. Procuramos recriar, montar e desmontar o tema de época, com especial atenção às matérias e processos envolvidos por forma a criarmos um futuro mais equilibrado. Em PEÇAS FELIZES podemos criar pelas nossas mãos aquela peça em Cerâmica que vai fazer alguém muito feliz neste Natal. Uma peça tridimensional, prato, tigela, copo ou caneca que sendo personalizada através das nos",
       "url": "https://www.agenda-porto.pt/evento/pecas-felizes-1212/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Peças Felizes",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Oficina Matérica",
-      "type": "Família",
-      "start": "2026-12-12",
-      "end": "2026-12-19",
-      "date": "12–19 Dez",
-      "desc": "\"É Natal, vamos fazê-lo original? Preparamos para famílias, crianças e adultos, um Ciclo de Oficinas específicas para a época. Procuramos recriar, montar e desmontar o tema de época, com especial atenção às matérias e processos envolvidos por forma a criarmos um futuro mais equilibrado. Em PEÇAS FELIZES podemos criar pelas nossas mãos aquela peça em Cerâmica que vai fazer alguém muito feliz neste Natal. Uma peça tridimensional, prato, tigela, copo ou caneca que sendo personalizada através das no",
-      "url": "https://www.agenda-porto.pt/evento/materica-pecas-felizes/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -4512,6 +4362,22 @@
       ]
     },
     {
+      "name": "Peças Felizes",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Oficina Matérica",
+      "type": "Família",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date": "19 Dez",
+      "desc": "\"É Natal, vamos fazê-lo original? Preparamos para famílias, crianças e adultos, um Ciclo de Oficinas específicas para a época. Procuramos recriar, montar e desmontar o tema de época, com especial atenção às matérias e processos envolvidos por forma a criarmos um futuro mais equilibrado. Em PEÇAS FELIZES podemos criar pelas nossas mãos aquela peça em Cerâmica que vai fazer alguém muito feliz neste Natal. Uma peça tridimensional, prato, tigela, copo ou caneca que sendo personalizada através das no",
+      "url": "https://www.agenda-porto.pt/evento/pecas-felizes-1912/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Photowalk Solidário de Natal",
       "area": "Porto",
       "city": "Porto",
@@ -5943,6 +5809,58 @@
       "url": "https://www.agenda-porto.pt/evento/0301-que-palhacada-de-swing/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça de Mouzinho de Albuquerque",
+      "type": "Música",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "date": "5 Jan",
+      "desc": "No dia 5 de janeiro, o Rancho Folclórico do Porto junta-se à programação da cidade do Porto para dar as boas-vindas ao novo ano.",
+      "url": "https://www.agenda-porto.pt/evento/0501-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Ranchos pela Cidade",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça de Mouzinho de Albuquerque",
+      "type": "Música",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "date": "6 Jan",
+      "desc": "No dia 6 de janeiro, o Rancho Orfeão do Porto junta-se à programação da cidade do Porto para dar as boas-vindas ao novo ano.",
+      "url": "https://www.agenda-porto.pt/evento/0601-ranchos-pela-cidade/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "A Língua Descalça — Mentira",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca de Poesia Eugénio de Andrade",
+      "type": "Evento",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "date": "7 Jan",
+      "desc": "A Biblioteca de Poesia Eugénio de Andrade acolhe, a cada duas semanas, um podcast ao vivo com Gabriela Relvas e Renato Filipe Cardoso. Num ambiente descontraído, estas são sessões abertas ao público em que estes dois dinamizadores trazem a sua paixão pelas artes para o centro do debate e juntos partilham visões sobre a atualidade e sugerem roteiros de poesia que cruzam as suas próprias histórias com a força da palavra falada. Cada podcast é uma tertúlia aberta e espontânea na casa do poeta, que",
+      "url": "https://www.agenda-porto.pt/evento/podcast-a-lingua-descalca-mentira/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     }
