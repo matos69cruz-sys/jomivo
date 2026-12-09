@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "name": "Encontro de Duas Línguas",
@@ -499,6 +499,22 @@
       "quality_reasons": []
     },
     {
+      "name": "Alameda Market",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Alameda Shop & Spot",
+      "type": "Família",
+      "start": "2026-12-01",
+      "end": "2026-12-27",
+      "date": "1–27 Dez",
+      "desc": "De 1 a 27 de dezembro, o Alameda Shop&Spot recebe mais uma edição do Mercado de Natal com propostas de moda, acessórios, beleza, decoração e lifestyle, reunindo diferentes marcas e projetos criativos. ​ Este ano, a experiência do Alameda Market ultrapassa o espaço físico com a criação de uma plataforma digital dedicada à iniciativa. Através da funcionalidade Gift Finder, os visitantes podem indicar a quem se destina o presente, definir o orçamento e selecionar o estilo pretendido, recebendo suge",
+      "url": "https://www.agenda-porto.pt/evento/alameda-mercado-natal/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Cerâmica Livre",
       "area": "Porto",
       "city": "Porto",
@@ -680,22 +696,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Mercado de Natal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Parque de Serralves",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-08",
-      "date": "5–8 Dez",
-      "desc": "O Mercado de Natal de Serralves transforma o Parque de Serralves num destino natalício dedicado ao design, à criação contemporânea e ao espírito da época, decorrendo pela primeira vez ao longo de quatro dias, de 5 a 8 de dezembro. Esta edição reúne 55 expositores, o maior número de sempre. Marcas, criadores e produtores apresentam uma seleção de propostas com identidade, que vai do design e da decoração natalícia aos acessórios, vestuário, brinquedos, produtos gourmet e muito mais. Durante estes",
-      "url": "https://www.agenda-porto.pt/evento/0512-mercado-de-natal-de-serralves/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "O Sr. Aníbal",
       "area": "Porto",
       "city": "Porto",
@@ -763,299 +763,6 @@
       "quality_reasons": []
     },
     {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "Armand Os Filmes das Nossas Terças",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "url": "https://www.teatroaveirense.pt/pt/evento/armand/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Teatro",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "As mais belas coisas do mundo Joana Providência",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas-coisas-do-mundo/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Teatro",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Anabela",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Música",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "A cantora Anabela sobe ao palco com a Orquestra Jovens do Porto para um concerto que reúne clássicos de Natal e temas do seu repertório. A artista assinala 40 anos de carreira. Os concertos de Natal na Avenida dos Aliados terão interpretação em Língua Gestual Portuguesa e os recintos contarão com rampas de acesso para pessoas com mobilidade reduzida.",
-      "url": "https://www.agenda-porto.pt/evento/812-anabela/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Boas Misturas!",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "CRU Creative Hub",
-      "type": "Música",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "Como escolher a próxima música, criar uma sequência e acompanhar a energia de uma festa? «Boas Misturas!» é uma introdução descontraída à arte de DJ, orientada por João Vieira / DJ Kitten e pensada para quem tem curiosidade, mas pouca ou nenhuma experiência. Com uma componente teórica e prática, a sessão apresenta os princípios da cultura e da linguagem DJ: seleção musical, construção de uma sequência de temas e utilização dos equipamentos e técnicas essenciais de mistura. Ao longo de duas horas",
-      "url": "https://www.agenda-porto.pt/evento/boas-misturas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Do pixel à malha",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Sir Tile",
-      "type": "Exposição",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "Escolher uma imagem e vê-la transformar-se em malha: nesta oficina da Oficina das Malhas, Maria David Castro apresenta uma máquina de tricotar doméstica eletrónica “hackeada” para trabalhar a partir de ficheiros digitais - fotografias, imagens ou padrões. Após uma demonstração, cada participante pode experimentar a máquina de forma individualizada e tricotar uma pequena amostra com um motivo ou padrão à sua escolha, que poderá levar consigo no final. A experiência aproxima o público dos processo",
-      "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": -2,
-      "quality_level": "ROTINA",
-      "quality_reasons": [
-        "exposição",
-        "atividade prática"
-      ]
-    },
-    {
-      "name": "Estação Santo António",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Centro Educativo de Santo António",
-      "type": "Teatro",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "Estação Santo António é um projeto de intervenção artística que promove o empoderamento, a expressão e a inclusão de jovens do Centro Educativo Santo António, no Porto. Partindo da experiência da Erva Daninha com contextos de institucionalização, o projeto utiliza o circo, o movimento e a música como ferramentas de transformação pessoal e social. Num cenário marcado por desafios emocionais, comportamentais e de saúde mental, estas práticas oferecem aos jovens novas formas de lidar com o stress,",
-      "url": "https://www.agenda-porto.pt/evento/estacao-santo-antonio-2/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Estúdio New Project",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "O grupo de dança New Project iniciou atividade há 11 anos. Estão situados em Campanhã, realizam os seus ensaios na Associação Estúdio de Dança New Project e contam com cinco escalões, com idades compreendidas entre os 2 e os 55 anos. Duração: 50 minutos Faixa Etária: + 3 anos A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades.",
-      "url": "https://www.agenda-porto.pt/evento/0812-estudio-new-project/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Imaculada Habitação",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "LINO espaço cultural",
-      "type": "Teatro",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "No dia 8 de dezembro, das 15h00 às 16h30 o Colectivo Casa da Poesia ocupará o LINO Espaço Cultural com poemas e ambientes sonoros, trazendo a espaços abandonados memórias fabricadas daquilo que cada uma dessas habitações terá sido - e quem sabe, volte um dia a ser. Num roteiro distribuído por todo o prédio, os diferentes espaços convidarão à descoberta da casa como espaço de luta e de afectos, através da palavra, afinal tão pertinente quanto a escuta. Os lucros das entradas reverterão a favor do",
-      "url": "https://www.agenda-porto.pt/evento/imaculada-habitacao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Natal em Movimento",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "A magia do Natal vai percorrer as ruas da Baixa do Porto, do Largo Amor de Perdição até à Árvore de Natal, numa parada repleta de música, cor e luz. Ao som de melodias natalícias bem conhecidas, interpretadas ao vivo por percussionistas e músicos de sopro, personagens natalícias, artistas em pernas de pau e malabaristas dão vida a um desfile cheio de surpresas. Com centenas de luzes a iluminar os instrumentos e animação em constante movimento, o percurso transforma-se num cenário de encanto e fa",
-      "url": "https://www.agenda-porto.pt/evento/0812-natal-em-movimento/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Os Repórteres",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "O Natal está a precisar de publicidade!!! Da boa, de preferência! A Mãe Natal, responsável pela Comunicação&Marketing da Pai Natal Lda, envia para o terreno dois dos seus melhores trabalhadores para captar os momentos que marcam o Natal: as gargalhadas, os encontros, os abraços, a partilha... No entanto, ainda que ambos muito competentes, um não percebe nada de tecnologia e o outro não percebe nada de pessoas. Perguntas inconvenientes, situações caricatas e desafios impossíveis vão marcar as rep",
-      "url": "https://www.agenda-porto.pt/evento/0812-os-reporteres-natal-no-largo/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Os Repórteres",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça das Cardosas",
-      "type": "Família",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "O Natal está a precisar de publicidade!!! Da boa, de preferência! A Mãe Natal, responsável pela Comunicação&Marketing da Pai Natal Lda, envia para o terreno dois dos seus melhores trabalhadores para captar os momentos que marcam o Natal: as gargalhadas, os encontros, os abraços, a partilha... No entanto, ainda que ambos muito competentes, um não percebe nada de tecnologia e o outro não percebe nada de pessoas. Perguntas inconvenientes, situações caricatas e desafios impossíveis vão marcar as rep",
-      "url": "https://www.agenda-porto.pt/evento/0812-os-reporteres-urban-market/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Quarteto de Cordas e Soprano",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Igreja do Amial",
-      "type": "Música",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "O programa reúne algumas das mais célebres páginas do repertório sacro e clássico, iniciando-se com o sublime Laudate Dominum de Mozart, seguido da intemporal Ave Maria de Bach/Gounod. A delicadeza e o encanto natalício estarão também presentes através de excertos de O Quebra-Nozes de Tchaikovsky. A alegria e o brilho do motete Exsultate, Jubilate transportam-nos para a dimensão festiva da época, enquanto o tradicional português Natal de Elvas evoca as raízes e a riqueza do nosso património musi",
-      "url": "https://www.agenda-porto.pt/evento/0812-quarteto-de-cordas-e-soprano/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Sara Correia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
-      "type": "Música",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "Sara Correia sobe ao palco da Super Bock Arena no dia 7 de dezembro de 2026, naquela que promete ser uma das noites mais marcantes da sua carreira. A fadista, recentemente consagrada como a 3.ª artista feminina mais ouvida em Portugal no Spotify — um feito inédito para o fado — vive um momento de enorme afirmação nacional. Impulsionada pelo impacto do single “Avisem Que Eu Cheguei” e pela expectativa em torno do novo álbum, Sara Correia chega ao Porto num auge artístico raro, onde a tradição do",
-      "url": "https://www.agenda-porto.pt/evento/sba-sara-correia-812/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "The Edenmoor Case",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Portal",
-      "type": "Evento",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "Entre no papel de investigadores entre cervejas e boa conversa num bar acolhedor. Em equipa, vão analisar provas, cruzar pistas num portátil e ligar os pontos para resolver o mistério. Ideal para ir com amigos, conhecer pessoas ou testar o espírito dedutivo.",
-      "url": "https://www.agenda-porto.pt/evento/the-edenmoor-case-1796217260831/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "À procura da prenda ideal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Alameda Shop & Spot",
-      "type": "Família",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "Uma aventura mágica de Natal, onde música, dança, magia e muita diversão dão vida a um espetáculo interativo, com as crianças a tornarem-se parte da missão de encontrar o presente perfeito para o Pai Natal.",
-      "url": "https://www.agenda-porto.pt/evento/a-procura-da-prenda-ideal/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Árvore Menina",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo do Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "date": "8 Dez",
-      "desc": "A \"Árvore Menina\", com quem vivem tantas flores, frutos e bichinhos, quer crescer e continuar a cantar e encantar todos os jardins, parques e florestas do planeta terra. Para isso, precisa dos cuidados do seu bom amigo Arbusto Buxo, que, com o seu Ábaco Bacano, toma conta de toda a Natureza. Juntos, com muitas canções e outras experimentações, a Árvore Menina e o Arbusto Buxo vão ensinar os mais pequenos a cuidar do que mais precioso temos: a vida! A programação de Natal do Porto conta com uma S",
-      "url": "https://www.agenda-porto.pt/evento/0812-arvore-menina/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "As mais belas coisas do mundo Joana Providência",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Teatro",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
       "name": "A Lemonade Stand-up Comedy",
       "area": "Porto",
       "city": "Porto",
@@ -1072,6 +779,22 @@
       "quality_reasons": [
         "teatro"
       ]
+    },
+    {
+      "name": "Free Style Natal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Oficina Matérica",
+      "type": "Família",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "date": "9 Dez",
+      "desc": "É Natal, vamos fazê-lo original? Preparamos para famílias, crianças e adultos, um ciclo de oficinas específicas para a época. Procuramos recriar, montar e desmontar o tema de época, com especial atenção às matérias e processos envolvidos por forma a criarmos um futuro mais equilibrado. Em Free Style Natal podemos dar largas à nossa imaginação, criando ao nosso próprio estilo a nossa própria peça natalícia em cerâmica. Uma peça que poderá ser aquele presente para alguém bem especial ou então a no",
+      "url": "https://www.agenda-porto.pt/evento/free-style-natal-912/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     },
     {
       "name": "Hora de Ponta",
@@ -1213,23 +936,6 @@
       ]
     },
     {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "Espaço público: uma casa para todos Ciclo O Problema da Habitação",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "url": "https://www.teatroaveirense.pt/pt/evento/espaco-publico-uma-casa-para-todos/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Teatro",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
       "name": "Gastronomia | Conversas d’Alguidar",
       "area": "Aveiro",
       "city": "Aveiro",
@@ -1352,21 +1058,21 @@
       "quality_reasons": []
     },
     {
-      "name": "Mr.Bean's Pilot Party",
+      "name": "Passo de Caracol",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Romanoff Pub",
-      "type": "Música",
+      "venue": "Adega — Pele",
+      "type": "Exposição",
       "start": "2026-12-10",
       "end": "2026-12-10",
       "date": "10 Dez",
-      "desc": "O Mr. Beans é um estúdio e bar no centro do Porto que abre as suas portas ao público aos fins de semana. Jam sessions , DJ, uma banda residente e um bar — é basicamente isso que se passa aqui. Nos últimos cinco anos, mantivemos as jam sessions todas as semanas e, nos últimos dois, duas vezes por semana. Repetir isto vezes sem conta moldou o espaço naturalmente. A banda residente cresceu à volta disso, os instrumentos melhoraram, o som melhorou e o espaço também. Nunca houve um grande plano mestr",
-      "url": "https://www.agenda-porto.pt/evento/mrbeanand39s-pilot-party/",
+      "desc": "Passo de Caracol apresenta-se em formato open studio, abrindo o espaço de trabalho de Abel Mota à visita e ao encontro. Mais do que uma obra concluída, este é o momento de partilha de um processo em curso, que procura tornar visíveis as suas primeiras direções e abrir espaço às possibilidades que nele se começam a desenhar. Num contexto informal, entre obras, experimentações e conversas com o artista, convidamos a entrar no atelier, a aproximar-se do trabalho e a participar, também, neste tempo",
+      "url": "https://www.agenda-porto.pt/evento/passo-de-caracol/",
       "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
       "quality_reasons": [
-        "música"
+        "exposição"
       ]
     },
     {
@@ -1720,25 +1426,6 @@
       ]
     },
     {
-      "name": "Quarteirão Aberto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Viga Galeria e Atelier",
-      "type": "Exposição",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "As peças criadas nas oficinas saem das portas da Viga e ganham lugar em exposições nos espaços e negócios locais da zona. O projeto que foi desenvolvido é devolvido ao bairro em si, e, através de visitas guiadas, passaremos por cada instalação, celebrando a comunidade, a memória e a arte em conjunto!",
-      "url": "https://www.agenda-porto.pt/evento/quarteirao-aberto-1112/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 4,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "exposição",
-        "experiência especial"
-      ]
-    },
-    {
       "name": "TOTA",
       "area": "Porto",
       "city": "Porto",
@@ -1750,6 +1437,24 @@
       "desc": "A 11 de dezembro, Jónatas Pereira, que se apresenta com o nome artístico de TOTA, sobe ao palco do Mouco Jam para apresentar \"brado\", o seu novo álbum de originais. Neste novo trabalho, o músico regressa às suas raízes, ao piano da infância, à casa em Ovar, ao pinhal e à praia do Furadouro, construindo um disco mais íntimo e pessoal. Inspirado também pela chegada do sobrinho e pelas transformações que acompanham um nascimento, \"brado\" fala de família, expectativas, medo, descoberta e dos ciclos",
       "url": "https://www.agenda-porto.pt/evento/jam-porto-tota/",
       "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Concerto de 52.º Aniversário da Banda da Quinta do Picado com Luísa Sobral",
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "venue": "",
+      "type": "Música",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "date": "12 Dez",
+      "desc": "Público em geral",
+      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/concerto-de-52-aniversario-da-banda-da-quinta-do-picado-com-luisa-sobral",
+      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -2130,6 +1835,42 @@
       "quality_reasons": []
     },
     {
+      "name": "Exposição Coletiva",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria CATAPULTA",
+      "type": "Exposição",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "date": "12 Dez",
+      "desc": "Com o lema - Create. Launch. Repeat. - ilustramos o que nos motiva: promover a criatividade, visibilidade e diversidade de artistas emergentes, abraçando novas ideias, lançando e potenciando a pluralidade artística. Neste contexto lançamos o desafio a alunos de Artes da Faculdade de Belas da Universidade Porto pelo 2º ano consecutivo. Fica o convite para a tarde de 12 Dezembro (16h-19h) onde apresentaremos as pinturas/esculturas/desenhos dos destemidos alunos, mostra patente até 30 Dezembro. Alu",
+      "url": "https://www.agenda-porto.pt/evento/exposicao-colectiva-alunos-artes-fbaup-2026-inauguracao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Exposição Coletiva",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria CATAPULTA",
+      "type": "Exposição",
+      "start": "2026-12-12",
+      "end": "2026-12-30",
+      "date": "12–30 Dez",
+      "desc": "Com o lema - Create. Launch. Repeat. - ilustramos o que nos motiva: promover a criatividade, visibilidade e diversidade de artistas emergentes, abraçando novas ideias, lançando e potenciando a pluralidade artística. Neste contexto lançamos o desafio a alunos de Artes da Faculdade de Belas da Universidade Porto pelo 2º ano consecutivo. Fica o convite para a tarde de 12 Dezembro (16h-19h) onde apresentaremos as pinturas/esculturas/desenhos dos destemidos alunos, mostra patente até 30 Dezembro. Alu",
+      "url": "https://www.agenda-porto.pt/evento/exposicao-colectiva-alunos-artes-fbaup-2026/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Feira Independente",
       "area": "Porto",
       "city": "Porto",
@@ -2289,6 +2030,24 @@
       ]
     },
     {
+      "name": "Mercado de Natal de Artes e Artesanato",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MACS — Multidisciplinary Art and Craft Space",
+      "type": "Exposição",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "date": "12 Dez",
+      "desc": "Venha passar o sábado, 12 de dezembro, num dia festivo e criativo no MACS. Treze artistas e artesãos vão apresentar e vender joalharia, ilustração, gravuras, cerâmica e muito mais, o local ideal para encontrar presentes de Natal únicos, feitos à mão, e apoiar o talento local. A So Coffee Roasters serve um excelente café, e a Semear Futuro traz gulodices e decorações de Natal, partilhando também o trabalho da sua organização solidária. A tão aguardada tômbola está de volta! Todos os prémios são g",
+      "url": "https://www.agenda-porto.pt/evento/mercado-de-natal-de-artes-e-artesanato/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Mercado de natal MACS",
       "area": "Porto",
       "city": "Porto",
@@ -2322,6 +2081,24 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "name": "Modelação de Figurado de Barcelos",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Artes e Ofícios | The House of Craft",
+      "type": "Exposição",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "date": "12 Dez",
+      "desc": "O Grupo O Valor do Tempo, em parceria com o Município de Barcelos, promove, no Artes e Ofícios | The House of Craft, no Porto, um workshop dedicado à modelação do Figurado de Barcelos, uma das mais emblemáticas expressões do artesanato português. Distinguido pelas suas formas singulares, cores vivas e figuras de inspiração religiosa, festiva e popular, o Figurado de Barcelos é inteiramente modelado à mão, preservando técnicas e saberes transmitidos entre gerações. Orientada pelo artesão barcelen",
+      "url": "https://www.agenda-porto.pt/evento/modelacao-de-figurado-de-barcelos/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
       ]
     },
     {
@@ -4122,6 +3899,24 @@
       ]
     },
     {
+      "name": "D-Maniac + Lost X + Zandria",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date": "19 Dez",
+      "desc": "Há histórias que não se contam, vivem-se. E esta será a última que a Multiverse Events escreve em 2026. No dia 19 de Dezembro, regressamos ao Era Uma Vez no Porto para uma última viagem musical antes de fecharmos mais um capítulo. Uma noite onde diferentes sons se cruzam, criando o ambiente perfeito para nos despedirmos de 2026 da forma que mais gostamos: juntos, na pista. Uma noite com três artistas, três identidades e uma mesma pista. D-MANIAC - Live Set A representar a Nutek Rec. e de regress",
+      "url": "https://www.agenda-porto.pt/evento/d-maniac-lost-x-zandria/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Duo Accordicello",
       "area": "Porto",
       "city": "Porto",
@@ -4204,6 +3999,24 @@
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Frágil: a sair dos 50!",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Ferro Bar",
+      "type": "Música",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date": "19 Dez",
+      "desc": "com Speedtrack, Motornoise e Renegados de Boliqueime",
+      "url": "https://www.agenda-porto.pt/evento/fragil-a-sair-dos-50/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     },
     {
       "name": "Home Alone, de Chris Columbus",
@@ -4488,6 +4301,24 @@
       "date": "19 Dez",
       "desc": "IDM, trip-hop, bass",
       "url": "https://www.agenda-porto.pt/evento/ugho/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Vladimir Omeltchenko",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Igreja Paroquial de São Nicolau",
+      "type": "Música",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date": "19 Dez",
+      "desc": "No seguimento da sua iniciativa em anos anteriores, o violinista Vladimir Omeltchenko irá apresentar, no próximo dia 19 de dezembro, o Concerto de Natal, na igreja de São Nicolau, no Porto. O programa do concerto é composto pela Sonata No. 1, em Sol menor, BWV 1001, e pela Partita No. 3, em Mi maior, BWV 1006, para Violino solo de Johann Sebastian Bach – autênticas jóias do carismático compositor alemão. Estas obras-primas são duas de um conjunto de seis que, no seu todo, representam três Sonata",
+      "url": "https://www.agenda-porto.pt/evento/vladimir-omeltchenko/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
@@ -4898,7 +4729,7 @@
       ]
     },
     {
-      "name": "Feliz Natal Lobo Mau",
+      "name": "Feliz Natal, Lobo Mau",
       "area": "Porto",
       "city": "Porto",
       "venue": "Largo do Amor de Perdição",
@@ -5673,6 +5504,23 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "name": "Quebra-Cabeças Cláudia Nóvoa",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas-v/",
+      "source": "https://www.teatroaveirense.pt/pt/programacao/",
+      "type": "Dança",
+      "venue": "Teatro Aveirense",
+      "desc": "",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
       ]
     },
     {
