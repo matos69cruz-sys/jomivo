@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "name": "Encontro de Duas Línguas",
@@ -34,24 +34,6 @@
       "quality_reasons": [
         "música",
         "experiência especial"
-      ]
-    },
-    {
-      "name": "50 Anos de Pensamento em Nutrição",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "FCNAUP — Faculdade de Ciências da Nutrição e Alimentação da U.Porto",
-      "type": "Exposição",
-      "start": "2026-06-01",
-      "end": "2026-12-11",
-      "date": "1 Jun – 11 Dez",
-      "desc": "Dividida por cinco décadas (1970/2020), a exposição acompanha a evolução das Ciências da Nutrição e Alimentação no nosso país através de 76 obras – um número que faz a ponte com o ano da criação do curso – entre livros pioneiros, artigos científicos e patentes, selecionadas e produzidas por docentes, antigos docentes e diretores da FCNAUP. Entre as obras, destacam-se publicações de médicos fundadores da FCNAUP (como Emílio Peres, Norberto Teixeira Santos ou Gonçalves Ferreira); as atualizações d",
-      "url": "https://www.agenda-porto.pt/evento/exposicao-50-anos-de-pensamento-em-nutricao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
       ]
     },
     {
@@ -189,24 +171,6 @@
       "date": "19 Set – 30 Dez",
       "desc": "Pedro Calapez, Avelino Sá, Felicidad Moreno, Francisco Leiro, Gerardo Burmester, Gís Mari, Ilídio Candja Candja, João Louro, José Loureiro, Jorge Galindo, Manuel Rosa, Markus Lupertz, Pedro Cabrita Reis, Pedro Valdez Cardoso, Rubén Rodrigo, Rui Calçada Bastos, Rui Sanchez, Santiago Ydánez, Saint Clair Cemin",
       "url": "https://www.agenda-porto.pt/evento/group-show-1794311922423/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Luga Poster Biennale 2024",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Centro de Cultura Politécnico do Porto",
-      "type": "Exposição",
-      "start": "2026-09-24",
-      "end": "2026-12-11",
-      "date": "24 Set – 11 Dez",
-      "desc": "Inaugura a 24 de setembro, pelas 17h00, Luga Poster Biennale 2024 com a conversa: Territórios do Cartaz: Contextos e Olhares , com Helena Barbosa e Rui Mendonça – com moderação de Vítor Quelhas e Horácio Marques, seguida da exposição itinerante sobre o cartaz. LUGA é uma bienal que promove o intercâmbio criativo entre Portugal e Espanha e aberta a uma vasta comunidade internacional, através de um evento extracurricular que se estendeu em 2024 a mais de meia centena de países com um número consid",
-      "url": "https://www.agenda-porto.pt/evento/luga-poster-biennale/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -584,22 +548,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Desenhar Depois de Crescer",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "doBarro",
-      "type": "Família",
-      "start": "2026-12-04",
-      "end": "2026-12-11",
-      "date": "4–11 Dez",
-      "desc": "Esta oficina é pensada para quem desenhava em criança e deixou de desenhar ao longo da vida. Através de exercícios simples e acessíveis, vamos soltar a mão, desbloquear o traço e redescobrir o prazer de desenhar sem julgamentos nem expectativas. O foco está no processo, na confiança e na curiosidade, mais do que no resultado final. A proposta é criar um espaço leve e acolhedor para voltar a desenhar com prazer sem medo de errar. A sessão tem a duração de cerca de duas horas e é direcionada a adu",
-      "url": "https://www.agenda-porto.pt/evento/desenhar-depois-de-crescer-dez26/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "Postais de Natal Pop-Up e 3D",
       "area": "Porto",
       "city": "Porto",
@@ -749,56 +697,6 @@
       ]
     },
     {
-      "name": "À Moda do Porto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Faculdade Educação da Universidade Técnica do Porto",
-      "type": "Evento",
-      "start": "2026-12-10",
-      "end": "2026-12-11",
-      "date": "10–11 Dez",
-      "desc": "Esta primeira edição do À Moda do Porto assinala os 30 anos da classificação do Centro Histórico do Porto, Ponte Luiz I e Mosteiro da Serra do Pilar como Património Mundial da UNESCO e os 25 anos do Porto 2001 Capital Europeia da Cultura, e terá lugar nos dias 10 e 11 de dezembro de 2026 na Faculdade de Educação, transmitida pelo canal YouTube do inED – Centro de Investigação e Inovação em Educação da Faculdade de Educação da Universidade Técnica do Porto. Celebrar, pensar e refletir a cidade em",
-      "url": "https://www.agenda-porto.pt/evento/a-moda-do-porto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "Flamingo Remy Tiburg",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "url": "https://www.teatroaveirense.pt/pt/evento/flamingo/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Dança",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "dança"
-      ]
-    },
-    {
-      "area": "Braga",
-      "city": "Braga",
-      "name": "Nôt",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "url": "https://theatrocirco.com/event/not/",
-      "source": "https://theatrocirco.com/programa/",
-      "type": "Dança",
-      "venue": "Theatro Circo",
-      "desc": "",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "dança"
-      ]
-    },
-    {
       "name": "[argilo] — Feira de Cerâmica do Porto #3",
       "area": "Porto",
       "city": "Porto",
@@ -813,182 +711,6 @@
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "A música de Natal no CMSM",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Concerto com temas natalícios a cargo da orquestra de guitarras do CMSM, coro de iniciação, coro dos 5ºanos e ensemble de percussão. Duração: Entre 45 a 60 minutos Faixa Etária: M/4 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma equipa de terapeutas que trabalham o d",
-      "url": "https://www.agenda-porto.pt/evento/1112-a-musica-de-natal-no-cmsm/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Basqueiro",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Canelas Creative House",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "No dia 11 de dezembro há basqueiro no Canelas Creative House. Durante duas horas locked in a regular os nossos sistemas nervosos, ao experenciar a presença e influência dos que nos rodeiam, e numa constante criação/transformação do momento que já passou. Assim é basqueiro. Assim se guardam memórias. O Canelas Creative House tem uma no phones policy *, por isso, se quiseres registar o momento não abuses do flash e traz a tua câmara! *os telemóveis serão recolhidos e guardados à entrada do evento.",
-      "url": "https://www.agenda-porto.pt/evento/basqueiro/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coelho Radioactivo",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "TMP — Rivoli",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "João Sarnadas (Aveiro, 1991) criou o projeto Coelho Radioactivo em 2007. Editou os álbuns Estendal e Canções Mortas , vários singles e EP’s. Em 2026, lança Anti-Ontem , que procura criar um retrato do agora. Este concerto de apresentação pretende reunir fragmentos de memória, afetos e inquietações que atravessam a experiência de viver no presente, explorando as formas como nos relacionamos com o tempo, com os outros e connosco próprios.",
-      "url": "https://www.agenda-porto.pt/evento/coelho-radioactivo/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Concerto Coral",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "MMIPO — Museu e Igreja da Misericórdia do Porto",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "A Igreja Privativa da Misericórdia do Porto, integrada no Museu e Igreja da Misericórdia do Porto (MMIPO), recebe, no dia 11 de dezembro, às 18h00, um concerto que reúne o Coro do Ateneu Comercial do Porto, o Coro Corpus Christi, da Cooperativa Gaia Maior, e o Coro do Rotary Club de Vila Nova de Gaia. Integrado no programa RE:LANÇAR – Humanamente Voluntários, promovido pela Misericórdia do Porto, este momento musical encerra uma tarde dedicada ao reconhecimento e à valorização do voluntariado. A",
-      "url": "https://www.agenda-porto.pt/evento/concerto-coral-misericordia/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coros pela cidade: Coro Mille Voci",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Rua de Alexandre Braga",
-      "type": "Família",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Este Natal, a música de diferentes coros vai percorrer vários locais da cidade do Porto. Na sexta-feira, dia 11 de dezembro, os \"Coros pela Cidade\" irão estar no Comum – Circular Economy Market (Rua de Alexandre Braga).",
-      "url": "https://www.agenda-porto.pt/evento/1112-coros-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Dr Love",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "THE MATCHMAKER promete resolver aquilo que nem as apps de encontros conseguem: encontrar a pessoa ideal, ao vivo e sem qualquer filtro digital. Bilhetes à porta",
-      "url": "https://www.agenda-porto.pt/evento/261211-dr-love-the-matchmaker-party/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Evols com Rodrigo Amado e Calcutá",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Auditório CCOP",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Os Evols regressam aos palcos do Porto na mítica sala do Auditório CCOP com duas presenças muito especiais: o reputado saxofonista Rodrigo Amado e a compositora Calcutá dando vida em palco às colaborações do novo disco. O concerto serve de apresentação a The Ephemeral , o quarto álbum de estúdio do coletivo nortenho. Editado pela 8MM/Black Train Records, o trabalho reflete sobre a transitoriedade do mundo contemporâneo, expandindo o minimalismo hipnótico da banda com texturas eletrónicas e pós-p",
-      "url": "https://www.agenda-porto.pt/evento/evols-com-rodrigo-amado-e-calcuta/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Heavenphetamine",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Os Heavenphetamine são Hiroki (voz, sintetizadores) e Sara (bateria, voz), uma dupla japonesa que toca psicadelismo hipnótico e dançável: pulsação krautrock, tensão pós-punk e bruma acid, construídos ao vivo a partir de sintetizadores, bateria e duas vozes. Formados no Japão em 2018, mudaram-se para Tbilisi em 2021 e tocaram pela primeira vez em Kiev em dezembro desse ano, dois meses antes da invasão em larga escala. Em maio de 2022, deixaram a sua casa em Tbilisi, doaram as suas poupanças a ami",
-      "url": "https://www.agenda-porto.pt/evento/261211-heavenphetamine-jp/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Humanamente Voluntários",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "MMIPO — Museu e Igreja da Misericórdia do Porto",
-      "type": "Evento",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Há gestos que transformam vidas. Há pessoas que fazem a diferença. O voluntariado nasce da vontade de estar presente, de cuidar e de fazer a diferença na vida de alguém. É um gesto de disponibilidade e generosidade, mas também uma forma de construir uma sociedade mais próxima, solidária e humana. Na Misericórdia do Porto, acreditamos que cada pessoa tem algo único para oferecer. Um pouco do seu tempo, os seus conhecimentos, a sua experiência ou simplesmente a vontade de escutar e acompanhar pode",
-      "url": "https://www.agenda-porto.pt/evento/humanamente-voluntarios/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Lexhia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Bar of Soap",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Lexhia é uma força criativa entre o som e a imagem, onde a guaracha, os ritmos tribais e a eletrónica se fundem numa identidade intensa e visceral. Nas suas atuações, cria atmosferas hipnóticas e contagiantes, onde cada batida convida à entrega e à liberdade.",
-      "url": "https://www.agenda-porto.pt/evento/lexhia/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
     },
     {
       "name": "NÓS SÓS, de Marcelo Lazzaratto",
@@ -1006,61 +728,6 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "teatro"
-      ]
-    },
-    {
-      "name": "Orfeão Universitário do Porto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Igreja do Santíssimo Sacramento",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "O coro clássico do Orfeão Universitário do Porto vai apresentar neste Natal uma obra que raramente se consegue ouvir em Portugal. A obra Carols and Lullabies de Conrad Susa. É uma obra de ricas sonoridades e com uma instrumentação cativante. Para além desta obra, que é o núcleo artístico do concerto, o Coro cantará também alguns Carols típicos da quadra que atravessamos e ainda algumas canções em português, da tradição do nosso Natal.",
-      "url": "https://www.agenda-porto.pt/evento/1112-orfeao-universitario-do-porto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Paisagens Bordadas — Edição de Natal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "BASE atelier",
-      "type": "Exposição",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "Nesta oficina, vamos desenhar e bordar uma paisagem ou uma imagem inspirada no Natal, em tecido de algodão, usando uma máquina de costura. Cada participante terá a sua própria máquina portátil e um pedaço de tecido para trabalhar — ou, se preferir, pode trazer um pedaço de tecido ou pano seu que queira trabalhar e decorar. Vamos começar por aprender os pontos básicos da máquina e, depois, cada um de vós vai criar um desenho único de inspiração natalícia para bordar. Vou ensinar-vos bordado à mão",
-      "url": "https://www.agenda-porto.pt/evento/paisagens-bordadas-edicao-de-natal-1795708918809/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": -2,
-      "quality_level": "ROTINA",
-      "quality_reasons": [
-        "exposição",
-        "atividade prática"
-      ]
-    },
-    {
-      "name": "TOTA",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "M.Ou.Co. - JAM Porto",
-      "type": "Música",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "date": "11 Dez",
-      "desc": "A 11 de dezembro, Jónatas Pereira, que se apresenta com o nome artístico de TOTA, sobe ao palco do Mouco Jam para apresentar \"brado\", o seu novo álbum de originais. Neste novo trabalho, o músico regressa às suas raízes, ao piano da infância, à casa em Ovar, ao pinhal e à praia do Furadouro, construindo um disco mais íntimo e pessoal. Inspirado também pela chegada do sobrinho e pelas transformações que acompanham um nascimento, \"brado\" fala de família, expectativas, medo, descoberta e dos ciclos",
-      "url": "https://www.agenda-porto.pt/evento/jam-porto-tota/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
       ]
     },
     {
@@ -5517,6 +5184,25 @@
       "quality_reasons": []
     },
     {
+      "name": "Cirque du Soleil",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
+      "type": "Teatro",
+      "start": "2027-01-06",
+      "end": "2027-01-10",
+      "date": "6–10 Jan",
+      "desc": "O espetáculo OVO do Cirque du Soleil chega pela primeira vez à cidade do Porto, de 6 a 10 de janeiro de 2027 na Super Bock Arena. Uma celebração vibrante da vida e da biodiversidade, onde um universo de insetos ganha vida através de acrobacias impressionantes, humor contagiante e uma estética visual deslumbrante. De gafanhotos que desafiam a gravidade em trampolins a aranhas contorcionistas que executam movimentos extraordinários dentro das suas teias, OVO é um espetáculo simultaneamente diverti",
+      "url": "https://www.agenda-porto.pt/evento/sba-cirque-du-soleil/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
+    },
+    {
       "name": "Hora de Ponta",
       "area": "Porto",
       "city": "Porto",
@@ -5565,6 +5251,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Os Antípodas, de Annie Baker",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TeCA — Teatro Carlos Alberto",
+      "type": "Teatro",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "date": "7–10 Jan",
+      "desc": "Para criar a “história que falta” e que nunca ninguém contou, seis guionistas fecham-se numa sala sem janelas, à volta de uma mesa de trabalho. Foram bem pagos para realizar esta tarefa e espera-se muito deles. O entusiasmo é enorme. Sandy, o chefe de equipa, é um autor experiente e está bastante motivado. Durante horas – que parecem cada vez mais longas –, propõem hipóteses, partilham episódios pessoais, discutem assuntos mundanos. Mas da história “perfeita” cai-se gradualmente nas histórias im",
+      "url": "https://www.agenda-porto.pt/evento/teca-os-antipodas/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
       "area": "Braga",
       "city": "Braga",
       "name": "Um poeta em forma de assim: visita guiada à cabeça de Alexandre O’Neill",
@@ -5580,6 +5284,61 @@
       "quality_reasons": [
         "teatro",
         "experiência especial"
+      ]
+    },
+    {
+      "name": "8 Sonneurs for Philip Glasse (Pipers)",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Música",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Em 1969, Philip Glass compôs “Two Pages” (fevereiro), “Music in Fifths” (junho), “Music in Contrary Motion” (julho) e “Music in Similar Motion” (novembro), recorrendo ao mesmo princípio de repetição de elementos musicais simples que se tornam progressivamente mais e mais complexos. Estas quatro peças tornaram-se marcos do movimento musical então emergente: o minimalismo. Hoje, fazem parte dos «Primeiros Clássicos» de Philip Glass. Foram o ponto de partida de um percurso que conduziria Glass à co",
+      "url": "https://www.agenda-porto.pt/evento/0901-8-sonneurs-pipers-for-philip-glass-erwan-keravec/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Escutar o imaginário",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MIRA Galerias",
+      "type": "Exposição",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Escutar o imaginário permite libertar o pensamento das estruturas de poder e da imposição histórica. As criações reunidas não representam nem explicam o mundo exterior, mas operam como um processo orgânico e sensorial que funda uma nova realidade. A exposição reúne obras de artistas de diferentes gerações e práticas - fotografia, desenho, gravura, pintura, escultura, instalação e performance - que nascem de uma atenção sensorial ao que emerge entre o vivido, o observado e o imaginado, tratando a",
+      "url": "https://www.agenda-porto.pt/evento/inauguracao-escutar-o-imaginario/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Minúsculos Cataclismos",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Sismógrafo",
+      "type": "Exposição",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Neste workshop facilitado pela poeta e designer Gabriela do Amaral no Sismógrafo os participantes serão primeiramente convidados a olhar com atenção para o interior cataclísmico (ou o que Silvio Lorusso chamou de \"dúvida caótica / lógica alegre\") das letras criadas pelo artista Benoît Bodhuin em Polígrafo. A partir dessa observação minúscula os integrantes serão convocados a construir e criar sistemas por meio de propostas e exercícios. Sistemas esses que possam sustentar novas possibilidades de",
+      "url": "https://www.agenda-porto.pt/evento/minusculos-cataclismos/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": -2,
+      "quality_level": "ROTINA",
+      "quality_reasons": [
+        "exposição",
+        "atividade prática"
       ]
     },
     {
@@ -5634,6 +5393,22 @@
         "exposição",
         "experiência especial"
       ]
+    },
+    {
+      "name": "Paisagens que Saltam da Pintura",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Museu Nacional Soares dos Reis",
+      "type": "Família",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "date": "10 Jan",
+      "desc": "E se pudéssemos entrar numa pintura e dar-lhe uma nova dimensão? Nesta oficina, inspirada nas obras de Henrique Pousão, convidamos a descobrir e a decompor as paisagens do artista, a explorar as suas cores, formas e elementos. A partir de recortes, sobreposições e diferentes materiais, vamos recriar e reinventar essas paisagens, construindo uma composição tridimensional. Uma experiência de descoberta e criação partilhada, onde a imaginação de cada família transforma a pintura num mundo para expl",
+      "url": "https://www.agenda-porto.pt/evento/mnsr-paisagens-que-saltam-da-pintura/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     }
   ]
 }
