@@ -737,6 +737,24 @@
       "quality_reasons": []
     },
     {
+      "name": "As competências, por A + B",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "O Instituto",
+      "type": "Exposição",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "date": "17 Dez",
+      "desc": "A e B são causa e efeito: A é condição dinâmica para B, isto é, B não acontece sem A e A não pode acontecer sem B. Abreu + Bernardino integram a Unidade de Receção e Orientação e demonstram procedimentos fundamentais para que ninguém se desoriente num momento crítico. Corpo, voz e gesto apontam numa única direção. Cada procedimento é demonstrado por A e verificado por B. A verificação de B constitui a demonstração seguinte de A. Sempre que a direção e o sentido não coincidam, prevalece o sentido",
+      "url": "https://www.agenda-porto.pt/evento/as-competencias-por-a-b/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Basqueiro",
       "area": "Porto",
       "city": "Porto",
@@ -968,6 +986,24 @@
       "quality_reasons": [
         "música",
         "experiência especial"
+      ]
+    },
+    {
+      "name": "DJ Chico Bey",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Embaixada Terrace",
+      "type": "Música",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "date": "18 Dez",
+      "desc": "Música pop",
+      "url": "https://www.agenda-porto.pt/evento/dj-chico-bey-1797415725817/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -1249,6 +1285,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Accordicello",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Cooperativa de Ramalde",
+      "type": "Música",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date": "19 Dez",
+      "desc": "O AccordiCello, formado por Gonçalo Pires (violoncelo) e Flávio Rodrigues (acordeão), apresenta um concerto que explora o encontro entre dois instrumentos de sonoridades distintas, mas profundamente complementares. Com um percurso artístico marcado pela versatilidade e pela procura de novas possibilidades expressivas, o duo propõe uma viagem musical por diferentes estilos, épocas e tradições, cruzando a intensidade do tango, o lirismo do repertório clássico e a riqueza de linguagens musicais con",
+      "url": "https://www.agenda-porto.pt/evento/1912-duo-accordicello/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "As Suspiro",
       "area": "Porto",
       "city": "Porto",
@@ -1462,21 +1516,22 @@
       ]
     },
     {
-      "name": "Duo Accordicello",
+      "name": "Dia Aberto da raiz #09",
       "area": "Porto",
       "city": "Porto",
-      "venue": "Cooperativa de Ramalde",
-      "type": "Música",
+      "venue": "Raiz",
+      "type": "Família",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "date": "19 Dez",
-      "desc": "O AccordiCello, formado por Gonçalo Pires (violoncelo) e Flávio Rodrigues (acordeão), apresenta um concerto que explora o encontro entre dois instrumentos de sonoridades distintas, mas profundamente complementares. Com um percurso artístico marcado pela versatilidade e pela procura de novas possibilidades expressivas, o duo propõe uma viagem musical por diferentes estilos, épocas e tradições, cruzando a intensidade do tango, o lirismo do repertório clássico e a riqueza de linguagens musicais con",
-      "url": "https://www.agenda-porto.pt/evento/1912-duo-accordicello/",
+      "desc": "A raiz em movimento abre as portas ao público no próximo sábado, 19 de dezembro, entre as 14h00 e as 22h00. A nona edição acontece com uma exposição coletiva, feira d'autor, workshops, DJ set, mostra de curtas, espetáculo de marionetas, um desmercado de roupa mais comes e bebes. Esta edição conta com trinta participações entre ateliês, artistas e designers.",
+      "url": "https://www.agenda-porto.pt/evento/dia-aberto-da-raiz-09/",
       "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
       "quality_reasons": [
-        "música"
+        "experiência especial",
+        "espetáculo familiar"
       ]
     },
     {
@@ -1632,22 +1687,6 @@
       "quality_reasons": [
         "teatro"
       ]
-    },
-    {
-      "name": "Lançamento dos Cadernos Para Caminhar",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Popular de Pedro Ivo",
-      "type": "Evento",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "date": "19 Dez",
-      "desc": "Inserido no projeto de mediação cultural «Do Marquês à Areosa», este projeto assume a caminhada como prática performativa central, não enquanto deslocação funcional, mas como gesto de atenção, escuta e relação, associada à leitura. Os cadernos funcionam como dispositivos performativos: contêm textos que não descrevem o lugar, mas que o ativam, orientando a caminhada de quem os lê. A escrita assume-se como voz que acompanha, que sugere ações simples e abertas: parar, reparar, espreitar, seguir al",
-      "url": "https://www.agenda-porto.pt/evento/lancamento-dos-cadernos-para-caminhar/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
     },
     {
       "name": "Marionetas de papel",
@@ -2038,6 +2077,24 @@
       "date": "20 Dez",
       "desc": "Ciclo gratuito de concertos em igrejas históricas do Porto que pretende afirmar a música como espaço de elevação espiritual e de encontro artístico na cidade, e dar visibilidade a artistas nacionais. Este ciclo tem entrada livre e reúne sete concertos entre maio e dezembro, que terão lugar em alguns dos mais emblemáticos espaços religiosos portuenses.",
       "url": "https://www.agenda-porto.pt/evento/musica-animae-advento/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "All Day Jazz",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Embaixada Bar Porto",
+      "type": "Música",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "Concertos e jam sessions",
+      "url": "https://www.agenda-porto.pt/evento/all-day-jazz-1797415796587/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
@@ -3589,6 +3646,22 @@
       ]
     },
     {
+      "name": "Mercado da Alegria (Passeio Alegre)",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Jardim do Passeio Alegre",
+      "type": "Evento",
+      "start": "2027-01-03",
+      "end": "2027-01-31",
+      "date": "3–31 Jan",
+      "desc": "O Mercado da Alegria é um mercado urbano com atividades de venda dinamizadas por um grupo de artesãos. Neste espaço, são comercializados produtos de vestuário, bijuteria, acessórios de moda, e ainda, produtos alimentares frescos e produtos gastronómicos regionais.",
+      "url": "https://www.agenda-porto.pt/evento/mercado-alegria-passeio-alegre-jan27/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "O Natal Dentro da Caixa",
       "area": "Porto",
       "city": "Porto",
@@ -3874,6 +3947,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Clube dos Poetas Mortos, de Tom Schulman",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Teatro Sá da Bandeira",
+      "type": "Teatro",
+      "start": "2027-01-09",
+      "end": "2027-01-31",
+      "date": "9–31 Jan",
+      "desc": "\"Num colégio interno dos Estados Unidos, “Tradição, Disciplina, Honra e Excelência” são os pilares de um ensino rígido e espartilhado. Estes serão postos à prova pelo carismático professor de Literatura, John Keating, apenas porque os seus métodos são diferentes do status quo. Instigando os jovens alunos a questionarem o mundo e a adotarem novos pontos de vista, Keating vai provocar-lhes uma intensa catarse e grande perturbação na vida diária do colégio. Esta história comovente, com um título qu",
+      "url": "https://www.agenda-porto.pt/evento/clube-dos-poetas-mortos/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
       "name": "Coro do Colégio do Rosário",
       "area": "Porto",
       "city": "Porto",
@@ -3958,6 +4049,22 @@
       "date": "9–28 Jan",
       "desc": "Nesta oficina mergulhamos na técnica japonesa de Nerikomi, onde o barro é tingido e combinado em camadas para criar padrões diretamente no material. Ao longo da sessão, vais dominar a preparação de barro colorido com óxidos e aprender a estruturar padrões únicos, com composições gráficas e orgânicas. Depois, transformamos esses padrões em peças como pequenos pratos, chávenas ou objetos decorativos. Cada peça nasce do processo, tornando-se única e irrepetível. A oficina tem a duração de 3 horas e",
       "url": "https://www.agenda-porto.pt/evento/db-nerikomi-1796911625137/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Rapidinhas de Janeiro",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Ó! Cerâmica",
+      "type": "Família",
+      "start": "2027-01-09",
+      "end": "2027-01-30",
+      "date": "9–30 Jan",
+      "desc": "As Rapidinhas são workshops com a duração de três horas nos quais cada participante irá construir uma(s) peça(s) do início ao fim. Estes workshops estão divididos por temáticas e todos os participantes irão elaborar o mesmo tipo de peças. Ou seja, numa Rapidinha de Canecas só será possível elaborar uma caneca. O número de peças realizado por Rapidinha depende do tipo de works h op. Todos os materiais necessários estão incluídos e não é necessário trazer qualquer tipo de material adicional. O pre",
+      "url": "https://www.agenda-porto.pt/evento/rapidinhas-de-janeiro/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
