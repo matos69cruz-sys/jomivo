@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "name": "Encontro de Duas Línguas",
@@ -301,22 +301,6 @@
       ]
     },
     {
-      "name": "A Poesia Adora Andar Descalça",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca de Poesia Eugénio de Andrade",
-      "type": "Evento",
-      "start": "2026-12-02",
-      "end": "2026-12-16",
-      "date": "2–16 Dez",
-      "desc": "«A Poesia Adora Andar Descalça» é um projeto de continuidade, com periodicidade semanal, dedicado à promoção da palavra e da poesia nas suas vertentes escrita, lida e escutada. O Clube encontra o seu fôlego na coleção da Biblioteca de Poesia Eugénio de Andrade, disponibilizando o seu acervo para consulta gratuita e fruição de todos os visitantes. Sob o mote de Eugénio de Andrade, A Poesia Adora Andar Descalça, inicia-se o Clube de Poesia da Biblioteca de Poesia Eugénio de Andrade. O clube preten",
-      "url": "https://www.agenda-porto.pt/evento/clube-de-poesia-a-poesia-adora-andar-descalca-1793706520299/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "Balfolk",
       "area": "Porto",
       "city": "Porto",
@@ -452,123 +436,6 @@
       ]
     },
     {
-      "name": "Combo — Escola de Música Moderna",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "A Combo — Escola de Música Moderna apresenta um espetáculo que reúne alunos de diferentes idades e percursos musicais, unidos pela paixão de fazer música em conjunto. Ao longo do concerto, o público poderá ouvir versões de temas que marcaram várias gerações, bem como composições originais criadas pelos próprios alunos. Um momento de partilha, criatividade e celebração da música ao vivo, que reflete o trabalho desenvolvido na escola e o espírito da comunidade Combo. A programação de Natal do Port",
-      "url": "https://www.agenda-porto.pt/evento/1612-combo-escola-de-musica-moderna-em-concerto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Era uma vez... o Natal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Família",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "Os contos de autores ligados ao Porto ganham vida na Biblioteca Municipal Almeida Garrett e voam com a imaginação das crianças. Depois da história, é tempo de experimentar e pôr as mãos à obra! As oficinas convidam cada criança a dar um pouco de si às histórias que ouviu. Porque, afinal, os melhores presentes são aqueles que fazemos com dedicação e que aquecem o coração. Dos 3 aos 10 anos.",
-      "url": "https://www.agenda-porto.pt/evento/historias-e-oficinas-de-natal-era-uma-vez-o-natal/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Guilhermina Suggia na Casa do Infante",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Casa do Infante — Gabinete do Tempo",
-      "type": "Evento",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "A Casa do Infante inaugura o ciclo Aulas Abertas com uma sessão dedicada à violoncelista Guilhermina Suggia, uma das mais notáveis personalidades da história da música portuguesa. Integrada na disciplina de «Arte e Música» do Programa de Estudos Universitários para Seniores (FLUP), esta primeira Aula proporcionará uma abordagem à vida, à carreira e ao legado cultural da célebre violoncelista. Para esta apresentação foi reunida uma seleção de documentos originais conservados pelo Arquivo Históric",
-      "url": "https://www.agenda-porto.pt/evento/aula-aberta-1-guilhermina-suggia-na-casa-do-infante/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Hora de Ponta",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Fonoteca Municipal do Porto",
-      "type": "Evento",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "Afinal, a que soa o vinho? Nesta Hora de Ponta, vamos tentar descobrir, percorrendo as estantes da Fonoteca à procura de quem tem cantado sobre o \"néctar dos deuses\", da vindima ao cálice. Hora de Ponta é uma atividade semanal da Fonoteca Municipal do Porto. Todas as quartas-feiras, entre as 18h00 e 19h00, o público é convidado a visitar este espaço, para a escuta conjunta de uma seleção de discos com base num determinado tema.",
-      "url": "https://www.agenda-porto.pt/evento/hora-ponta-1612/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Hora do Conto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma equipa de terapeutas que trabalham o desenvolvimento motor e sensorial. Todas as crianças poderão participar, com ou sem necessidades específicas, e os familiares serão convidados a integrar as atividades. Ambos os espaç",
-      "url": "https://www.agenda-porto.pt/evento/1612-hora-do-conto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Há Fado no Mercado",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Mercado do Bolhão",
-      "type": "Música",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "Há Fado no Mercado é uma iniciativa que leva a música portuguesa aos restaurantes do Bolhão. Esta atuação está a cargo da fadista Sandra Cristina. Programação: 20h00 l Casa Vegetariana 21h00 l Nelson dos Leitões - Original da Bairrada",
-      "url": "https://www.agenda-porto.pt/evento/ha-fado-no-mercado-1612/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Lucro: Uma História Ambiental",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Almedina Porto",
-      "type": "Evento",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "No Clube de Leitura da Almedina Porto há livros de História, Filosofia, Sociologia, Antropologia e Política, porque a narrativa humana assenta em preceitos talhados por uma não ficção que lhe determina os contornos. Além da leitura individual, o Clube convidará à partilha de experiências, ou não fôssemos nós um ser político. Lucro, de Mark Stoll é a leitura de dezembro.",
-      "url": "https://www.agenda-porto.pt/evento/lucro-uma-historia-ambiental/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "Mescla Júnior",
       "area": "Porto",
       "city": "Porto",
@@ -581,74 +448,6 @@
       "url": "https://www.agenda-porto.pt/evento/mescla-junior/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "MUSICAL-MENTE",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "TNSJ — Mosteiro de São Bento da Vitória",
-      "type": "Música",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "O 6.º ciclo de MUSICAL-MENTE tem como mote Música e Literatura. As ressonâncias entre ambas não poderiam ser mais bem evocadas do que no alinhamento do primeiro concerto. No Dia Mundial da Música, vamos escutar uma extraordinária cadeia de ecos: a Sonata Kreutzer (1803) de Beethoven inspirou a imaginação literária de Tolstói, e a novela do escritor russo, A Sonata de Kreutzer (1898), encontra uma resposta pessoalíssima no Quarteto de Cordas n.º 1 (1923) de Janáček, também conhecido com o mesmo n",
-      "url": "https://www.agenda-porto.pt/evento/musical-mente-1612/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Out of The Closet",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Bar of Soap",
-      "type": "Evento",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "Oii, bar of soapersss, antes do ano acabar, as nossas roupas têm de sair do armário... e ir parar às vossas mãos. Nesta quarta-feira, dia 16, das 6 da tarde às 9 da noite, a equipa do Soap e amigos estará a vender roupas muiiito fixes, por um preço simbólico! Esperamos ver-vos lá para falar de moda e bebermos um copo! Boas festas a todes! xx",
-      "url": "https://www.agenda-porto.pt/evento/out-of-the-closet/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Quase Tudo Normal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "ICBAS - Instituto de Ciências Biomédicas Abel Salazar",
-      "type": "Teatro",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "Quase tudo norma l foi o título que fez mais sentido para o conjunto de diversos sketches tirados de textos de Teatro do Absurdo onde é mesmo quase tudo normal. Uma miragem, um encenador, algo que está aí…",
-      "url": "https://www.agenda-porto.pt/evento/quase-tudo-normal/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Ranchos pela Cidade",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça de Carlos Alberto",
-      "type": "Evento",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "No dia 16 de dezembro, o Grupo Folclore da Escola Secundária Infante D. Henrique junta-se à programação de Natal da cidade do Porto.",
-      "url": "https://www.agenda-porto.pt/evento/1612-ranchos-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     },
@@ -668,24 +467,6 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Vision Board 2027",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "ACASO atelier criativo",
-      "type": "Exposição",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "date": "16 Dez",
-      "desc": "Com Adalgisa de Castro Lopes e Flávia Waltrick, vais criar o teu próprio Vision Board para 2027. O encontro começa com uma pausa para pensar nos teus desejos e intenções. Em grupo, vais contribuir para um mural coletivo de palavras, ideias e inspirações. Depois, entre imagens, recortes, cores e texturas, vais experimentar a colagem e construir um painel para levar contigo. Não precisas de experiência artística. A inscrição inclui todos os materiais e um coffee break. A vaga fica confirmada após",
-      "url": "https://www.agenda-porto.pt/evento/vision-board-2027/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
       ]
     },
     {
@@ -788,6 +569,24 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "name": "English Stand Up Comedy",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Maria Pistolas",
+      "type": "Teatro",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "date": "17 Dez",
+      "desc": "Prepara-te para rir às gargalhadas no Open Mic de Stand-up em inglês no Porto – aparece e diverte-te à grande! Junta-te a nós para uma noite fantástica de stand-up em inglês, ao vivo, no Porto! Quer sejas um profissional experiente ou queiras apenas testar as tuas piadas, o microfone está aberto a todos. Quer sejas um entusiasta da comédia ou estejas apenas à procura de uma noite divertida, este evento promete manter-te entretido! Não percas a oportunidade de ver comediantes locais a testarem o",
+      "url": "https://www.agenda-porto.pt/evento/english-stand-up-comedy-1797432984327/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
       ]
     },
     {
@@ -2344,6 +2143,24 @@
       ]
     },
     {
+      "name": "Quinato + Rock Rolhas + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "date": "20 Dez",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/quinato-rock-rolhas-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Tatreez (bordado palestiniano)",
       "area": "Porto",
       "city": "Porto",
@@ -2585,6 +2402,24 @@
       "desc": "Concerto de Natal com a orquestra e o Barbashop Quartet, num programa de temas tradicionais e obras de diferentes épocas.",
       "url": "https://visitbraga.travel/event/1346-celebrate-the-season-orquestra-filarmonica-de-braga",
       "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Duo Marrodan Breppe",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Espaço Agra",
+      "type": "Música",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "23 Dez",
+      "desc": "O Dúo Marrodán-Breppe é um projeto de folclore argentino formado por Carlos \"Negro\" Marrodán e Lucía Breppe, com duas vozes e guitarra crioula.",
+      "url": "https://www.agenda-porto.pt/evento/duo-marrodan-breppe/",
+      "source": "https://www.agenda-porto.pt/",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -3004,6 +2839,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Garcia + Two Guns + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/garcia-two-guns-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "O Meu Vizinho Totoro, de Hayao Miyazaki",
       "area": "Porto",
       "city": "Porto",
@@ -3407,6 +3260,24 @@
       ]
     },
     {
+      "name": "XL Garcia — Passagem de Ano",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "date": "31 Dez",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/xl-garcia-passagem-de-ano/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Concerto de Ano Novo",
       "area": "Aveiro",
       "city": "Aveiro",
@@ -3646,22 +3517,6 @@
       ]
     },
     {
-      "name": "Mercado da Alegria (Passeio Alegre)",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Jardim do Passeio Alegre",
-      "type": "Evento",
-      "start": "2027-01-03",
-      "end": "2027-01-31",
-      "date": "3–31 Jan",
-      "desc": "O Mercado da Alegria é um mercado urbano com atividades de venda dinamizadas por um grupo de artesãos. Neste espaço, são comercializados produtos de vestuário, bijuteria, acessórios de moda, e ainda, produtos alimentares frescos e produtos gastronómicos regionais.",
-      "url": "https://www.agenda-porto.pt/evento/mercado-alegria-passeio-alegre-jan27/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "O Natal Dentro da Caixa",
       "area": "Porto",
       "city": "Porto",
@@ -3867,10 +3722,10 @@
       "venue": "Biblioteca Popular de Pedro Ivo",
       "type": "Família",
       "start": "2027-01-07",
-      "end": "2027-01-07",
-      "date": "7 Jan",
+      "end": "2027-01-28",
+      "date": "7–28 Jan",
       "desc": "Gostas de descobrir novos jogos e de viver aventuras à volta de uma mesa? O TAB-LAB é o novo laboratório de descobertas das Bibliotecas do Porto. Com encontros regulares abertos a todos, esta atividade desafia ao pensamento critico e estratégico e aumenta o espírito de cooperação. Em cada sessão, damos destaque a um jogo novo da coleção da Biblioteca, sem deixar de explorar a diversidade de jogos que temos à disposição.",
-      "url": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-0701/",
+      "url": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -3892,6 +3747,24 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "teatro"
+      ]
+    },
+    {
+      "name": "Nuno Clam + Line_Benders + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "date": "8 Jan",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/nuno-clam-line_benders-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -3945,24 +3818,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Clube dos Poetas Mortos, de Tom Schulman",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Teatro Sá da Bandeira",
-      "type": "Teatro",
-      "start": "2027-01-09",
-      "end": "2027-01-31",
-      "date": "9–31 Jan",
-      "desc": "\"Num colégio interno dos Estados Unidos, “Tradição, Disciplina, Honra e Excelência” são os pilares de um ensino rígido e espartilhado. Estes serão postos à prova pelo carismático professor de Literatura, John Keating, apenas porque os seus métodos são diferentes do status quo. Instigando os jovens alunos a questionarem o mundo e a adotarem novos pontos de vista, Keating vai provocar-lhes uma intensa catarse e grande perturbação na vida diária do colégio. Esta história comovente, com um título qu",
-      "url": "https://www.agenda-porto.pt/evento/clube-dos-poetas-mortos/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
     },
     {
       "name": "Coro do Colégio do Rosário",
@@ -4105,6 +3960,24 @@
       ]
     },
     {
+      "name": "Visita Guiada",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Cinema",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "As visitas guiadas ao Batalha oferecem um roteiro pela história, pelos espaços e pela arquitetura do edifício. Ao longo de uma hora, o público revisita as várias fases da vida do Batalha, desde a implementação do cinema High-Life pela Neves & Pascaud até ao projeto contemporâneo de requalificação pelos arquitetos Alexandre Alves Costa e Sérgio Fernandez. Pelo caminho, são abordadas a construção do edifício modernista por Artur Andrade em 1947, os elementos decorativos, e a censura aos murais de",
+      "url": "https://www.agenda-porto.pt/evento/batalha-visita-guiada-0901/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "experiência especial"
+      ]
+    },
+    {
       "name": "Visita guiada às exposições",
       "area": "Porto",
       "city": "Porto",
@@ -4121,6 +3994,24 @@
       "quality_reasons": [
         "exposição",
         "experiência especial"
+      ]
+    },
+    {
+      "name": "Jesus Del Campo + Jassa + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "date": "10 Jan",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/jesus-del-campo-jassa-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -4238,6 +4129,22 @@
       "quality_reasons": []
     },
     {
+      "name": "Imagens e Ritmos",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Cinema",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "date": "13 Jan",
+      "desc": "No âmbito do diálogo contínuo entre o Batalha e a ESMAE — Faculdade de Artes Performativas da Universidade Técnica do Porto, os alunos finalistas de Composição apresentam um filme-concerto no Centro de Cinema, com uma peça sonora original composta sob orientação de Daniel Moreira e Dimitris Andrikopoulos. A criação sonora acompanha três obras do cinema experimental dos anos 1920 — Jeux des reflets et de la vitesse , de Henri Chomette, Nuits électriques , de Eugène Deslaw, e Le ballet mécanique ,",
+      "url": "https://www.agenda-porto.pt/evento/filme-concerto-esmae-imagens-e-ritmos/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Luís de Matos",
       "area": "Porto",
       "city": "Porto",
@@ -4323,6 +4230,228 @@
       "quality_reasons": [
         "música"
       ]
+    },
+    {
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "name": "Noite e Dia Os Filmes das Nossas Terças",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "url": "https://www.teatroaveirense.pt/pt/evento/noite-e-dia/",
+      "source": "https://www.teatroaveirense.pt/pt/programacao/",
+      "type": "Dança",
+      "venue": "Teatro Aveirense",
+      "desc": "",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
+      ]
+    },
+    {
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "name": "Quebra-Cabeças Cláudia Nóvoa",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas/",
+      "source": "https://www.teatroaveirense.pt/pt/programacao/",
+      "type": "Dança",
+      "venue": "Teatro Aveirense",
+      "desc": "",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
+      ]
+    },
+    {
+      "area": "Braga",
+      "city": "Braga",
+      "name": "Contraponto:",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "url": "https://theatrocirco.com/event/4-sinfonia-gustav-mahler-orquestra-filarmonia-das-beiras/",
+      "source": "https://theatrocirco.com/programa/",
+      "type": "Música",
+      "venue": "Theatro Circo",
+      "desc": "",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "A Vida de Beethoven",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "A estreia de Oscar Jockel como Maestro Principal do Remix Ensemble faz-se neste cine-concerto especial, com uma nova banda sonora para um filme histórico. Em 1927, o centenário da morte de Beethoven foi assinalado, na Áustria, com um filme mudo sobre a vida e a obra do compositor. Realizado por Hans Otto e tendo Fritz Kortner como protagonista, Das Leben des Beethoven ( A vida de Beethoven ) é dos primeiros exemplos de adaptação de biografias ao cinema. Cem anos depois, a película ganha uma nova",
+      "url": "https://www.agenda-porto.pt/evento/cdm-a-vida-de-beethoven/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Bicircular",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Estação de Metro Polo Universitário",
+      "type": "Evento",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "Quem somos? Um grupo de amigxs que se reúne regularmente para ajudar voluntariamente quem quer aprender a andar de bicicleta. Por que nos unimos? Porque acreditamos na bicicleta como um meio de transporte eficaz para a transformação do nosso planeta em um lugar mais livre e sustentável. E porque adoramos estar juntos… é uma turma muito divertida. Como participar? É só preencheres este formulário aqui (bit.ly/bicircular). Tanto aprendizes quanto instrutores são bem-vindos. Lembramos que a tua par",
+      "url": "https://www.agenda-porto.pt/evento/bicircular-jan/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Feira de Antiguidades e Velharias",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça Velásquez",
+      "type": "Evento",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "A Feira de Antiguidades e Velharias é organizada pelo Município do Porto e acontece ao terceiro sábado de cada mês na Praça Francisco Sá Carneiro (mais conhecida por Praça Velásquez) entre as 08h00 e as 18h00. É o local ideal para encontrar objetos antigos e velharias, como livros, porcelanas, móveis, objetos de decoração, moedas, artigos de ourivesaria, tapeçarias e pinturas.",
+      "url": "https://www.agenda-porto.pt/evento/feira-de-antiguidades-e-velharias-jan27/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Lisbon Film Orchestra",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
+      "type": "Família",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "Our Stories marca o início da temporada comemorativa dos 20 anos da Lisbon Film Orchestra e o tão esperado regresso ao Porto, ao fim de vários anos. Sob a direção do Maestro Nuno de Sá, mais de 120 artistas em palco - músicos, cantores, coralistas e bailarinos - interpretam temas icónicos do cinema e da televisão, numa viagem musical onde cada música será a banda sonora de uma memória, de uma emoção, de uma história pessoal. Num espetáculo onde a excelência visual e sonora se alia à emoção, Our",
+      "url": "https://www.agenda-porto.pt/evento/lisbon-film-orchestra/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "O Melhor Presente, de Virgis Sidlauskas",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Municipal Almeida Garrett",
+      "type": "Família",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "Aos sábados, há histórias para ouvir com os ouvidos, descobrir com as mãos, sentir com o corpo e imaginar com o coração, uma iniciativa de leitura sensorial que convida as crianças a entrar no mundo das histórias através de uma experiência envolvente, acessível e inclusiva. Em cada sessão, uma história transforma-se numa aventura sensorial, através de diferentes estímulos, objetos, sons, texturas, movimentos e momentos de interação, criando oportunidades para cada criança participar e descobrir",
+      "url": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgis-sidlauskas/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Print with Intent",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MIRA Galerias",
+      "type": "Exposição",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "As MIRA Galerias integram, no seu programa de formação o workshop de fotografia \"Print with Intent\" com Andrés Gonzalez e Júlio Aires. O Desafio: A maioria das fotografias nunca sai do ecrã. Fazemos milhares de imagens e guardamo-las em pastas. Partilhamo-las num feed, onde duram poucos segundos. Uma fotografia impressa é diferente. Tem peso, superfície e tamanho. Colocada ao lado de outras, começa a dizer algo que sozinha não conseguiria. Este workshop é sobre esse passo: de uma fotografia isol",
+      "url": "https://www.agenda-porto.pt/evento/print-with-intent/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Tab-Lab",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Municipal Almeida Garrett",
+      "type": "Família",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "Gostas de descobrir novos jogos e de viver aventuras à volta de uma mesa? O TAB-LAB é o novo laboratório de descobertas das Bibliotecas do Porto. Com encontros regulares abertos a todos, esta atividade desafia ao pensamento critico e estratégico e aumenta o espírito de cooperação. Em cada sessão, damos destaque a um jogo novo da coleção da Biblioteca, sem deixar de explorar a diversidade de jogos que temos à disposição.",
+      "url": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-1601/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "The Common Ground",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "The Social Hub Porto",
+      "type": "Evento",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "O The Common Ground é um evento dedicado a quem está a dar os primeiros passos no mundo profissional do design. Através de uma conversa aberta entre designers experientes e recém-licenciados, pretende criar um espaço de partilha de experiências, dúvidas e desafios associados ao início de carreira, promovendo a aprendizagem e a criação de ligações entre diferentes gerações de profissionais. O dia divide-se entre uma mesa-redonda, um momento de convívio e almoço e sessões de mentoria individual, o",
+      "url": "https://www.agenda-porto.pt/evento/the-common-ground-1796209345219/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Visita guiada e leitura performativa",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria Municipal do Porto",
+      "type": "Exposição",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "A artista Isabel Carvalho e o curador da exposição João Terras fazem uma visita guiada a Conto Gótico , dando a conhecer as ideias por detrás da exposição. A sessão conta ainda com uma leitura coletiva e partilhada com a artista, dando voz ao conto As Reparadoras , recentemente escrito e publicado no catálogo que acompanha a exposição e que também se encontra impresso no tecido da extensa cortina aí exposta.",
+      "url": "https://www.agenda-porto.pt/evento/conto-gotico-visita-guiada-e-leitura-performativa/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 4,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "exposição",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Zine",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date": "16 Jan",
+      "desc": "Nesta oficina vais descobrir o universo das zines, pequenas publicações independentes feitas de forma artesanal para partilhar ideias, histórias, imagens ou experiências. Ao longo da sessão, cada participante irá criar a sua própria zine de forma livre e individual. A partir de uma folha A4, vais dobrar, montar e construir uma publicação única, utilizando colagem, escrita, desenho ou qualquer outra técnica que faça sentido para a tua ideia. Não há regras nem formatos fixos, apenas espaço para ex",
+      "url": "https://www.agenda-porto.pt/evento/db-zine-1797164621829/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     }
   ]
 }
