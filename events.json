@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "name": "Encontro de Duas Línguas",
@@ -486,200 +486,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Gastronomia | Conversas d’Alguidar",
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "venue": "",
-      "type": "Gastronomia",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "Propõe-se um desafio diferente: ao longo das várias sessões, explorar uma única temática, rica em memórias, tradições e afetos — a gastronomia. ...",
-      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/gastronomia-conversas-d-alguidar-58",
-      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "A Língua Descalça — Poesia para Comer",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca de Poesia Eugénio de Andrade",
-      "type": "Evento",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "A Biblioteca de Poesia Eugénio de Andrade acolhe, a cada duas semanas, um podcast ao vivo com Gabriela Relvas e Renato Filipe Cardoso. Num ambiente descontraído, estas são sessões abertas ao público em que estes dois dinamizadores trazem a sua paixão pelas artes para o centro do debate e juntos partilham visões sobre a atualidade e sugerem roteiros de poesia que cruzam as suas próprias histórias com a força da palavra falada. Cada podcast é uma tertúlia aberta e espontânea na casa do poeta, que",
-      "url": "https://www.agenda-porto.pt/evento/podcast-a-lingua-descalca-poesia-para-comer-1793706214077/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "As competências, por A + B",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "O Instituto",
-      "type": "Exposição",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "A e B são causa e efeito: A é condição dinâmica para B, isto é, B não acontece sem A e A não pode acontecer sem B. Abreu + Bernardino integram a Unidade de Receção e Orientação e demonstram procedimentos fundamentais para que ninguém se desoriente num momento crítico. Corpo, voz e gesto apontam numa única direção. Cada procedimento é demonstrado por A e verificado por B. A verificação de B constitui a demonstração seguinte de A. Sempre que a direção e o sentido não coincidam, prevalece o sentido",
-      "url": "https://www.agenda-porto.pt/evento/as-competencias-por-a-b/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Basqueiro",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Studio Sparks",
-      "type": "Música",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "Esta quinta-feira recebemos os Basqueiroooo para uma sessão de improvisação musical.",
-      "url": "https://www.agenda-porto.pt/evento/basqueiro-1797325491230/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Batiskaf + Clube Acaso",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "BATISKAF nasceram da insistência de quatro amigos num sótão em Válega, que durante dois anos procuraram o seu som e a melhor forma de o levar ao mundo. Inicialmente três elementos, com um som muito experimental e improvisado, rapidamente passaram a quatro e misturaram as suas influências cruzadas: a tensão e os crescendos do post-rock/metal, as camadas de guitarra saturadas do shoegaze, o peso do stoner e do doom e a ambição estrutural e rítmica do progressivo, sem nunca perderem a sua forma exp",
-      "url": "https://www.agenda-porto.pt/evento/261217-batiskaf-clube-acaso/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "English Stand Up Comedy",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maria Pistolas",
-      "type": "Teatro",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "Prepara-te para rir às gargalhadas no Open Mic de Stand-up em inglês no Porto – aparece e diverte-te à grande! Junta-te a nós para uma noite fantástica de stand-up em inglês, ao vivo, no Porto! Quer sejas um profissional experiente ou queiras apenas testar as tuas piadas, o microfone está aberto a todos. Quer sejas um entusiasta da comédia ou estejas apenas à procura de uma noite divertida, este evento promete manter-te entretido! Não percas a oportunidade de ver comediantes locais a testarem o",
-      "url": "https://www.agenda-porto.pt/evento/english-stand-up-comedy-1797432984327/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Escola de Música Guilhermina Suggia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "A Escola de Música Guilhermina Suggia apresenta um concerto que reúne coros e ensembles instrumentais de diferentes ciclos de ensino. Num programa marcado por temas de inverno, canções de diversas tradições, repertório coral e instrumental e pequenas criações dos alunos com os seus professores, o espetáculo celebra a partilha musical e o trabalho coletivo, culminando numa interpretação conjunta de caráter festivo. Duração: 50 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com um",
-      "url": "https://www.agenda-porto.pt/evento/1712-escola-de-musica-guilhermina-suggia/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Olaria e Bordado de Guimarães",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Artes e Ofícios | The House of Craft",
-      "type": "Exposição",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "A olaria e o bordado são duas expressões do património artesanal de Guimarães, que preservam técnicas, conhecimentos e tradições transmitidos ao longo de gerações. Nesta oficina prática e interativa, orientada por artesãs locais, os participantes são convidados a descobrir estes dois ofícios tradicionais, conhecer algumas das suas técnicas, experimentar materiais e explorar os processos de criação que lhes estão associados. Ao longo da experiência, haverá também espaço para a partilha de históri",
-      "url": "https://www.agenda-porto.pt/evento/olaria-e-bordado-de-guimaraes/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": -2,
-      "quality_level": "ROTINA",
-      "quality_reasons": [
-        "exposição",
-        "atividade prática"
-      ]
-    },
-    {
-      "name": "Quintas de Leitura",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "TMP — Campo Alegre",
-      "type": "Teatro",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "Um verso de Luís Miguel Nava acicata este encontro relampejante entre especialistas na arte e na fúria de (bem) dizer poesia. A poesia é uma arma, um gume apontado às gargantas dos opressores. Anunciamos um serão poético sem freios, atravessado por momentos arrebatados, cortantes, inesperados. Imagem, circo contemporâneo, muita música, leituras vibrantes e, a abrir a sessão, uma faixa escondida (sim, como nos discos) — eis o menu desta noite febril, acesa. Venham descobrir os protagonistas deste",
-      "url": "https://www.agenda-porto.pt/evento/quintas-de-leitura-1712/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Ranchos pela Cidade",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça de Mouzinho de Albuquerque",
-      "type": "Evento",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "No dia 17 de dezembro, a Academia de Danças e Cantares do Norte de Portugal junta-se à programação de Natal da cidade do Porto.",
-      "url": "https://www.agenda-porto.pt/evento/1712-ranchos-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Unsafe Space Garden + Frederica Campos",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "RCA - Radioclube Agramonte / Espaço Agra",
-      "type": "Música",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "date": "17 Dez",
-      "desc": "Concerto duplo",
-      "url": "https://www.agenda-porto.pt/evento/rca-unsafe-space-garden-frederica-campos/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
       "name": "A Infância no Olhar dos Pintores",
       "area": "Porto",
       "city": "Porto",
@@ -979,7 +785,7 @@
       ]
     },
     {
-      "name": "Schubertíada",
+      "name": "Schubertíada, de Pedro Burmester",
       "area": "Porto",
       "city": "Porto",
       "venue": "TNSJ — Teatro Nacional de São João",
@@ -1186,24 +992,6 @@
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Bárbara Tinoco",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Música",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "date": "19 Dez",
-      "desc": "A cantora Bárbara Tinoco irá interpretar alguns dos seus maiores êxitos neste concerto na Avenida dos Aliados. Temas como Antes Dela Dizer Que Sim ou o single Sei Lá , farão parte do reportório. Em maio de 2026, Bárbara Tinoco lançou o álbum Hormonal , um disco que atravessa amor, maternidade, separação, desejo, identidade e as múltiplas contradições emocionais de ser mulher, contado quase como um diário aberto à sua filha, Masha. Os concertos de Natal na Avenida dos Aliados terão interpretação",
-      "url": "https://www.agenda-porto.pt/evento/1912-barbara-tinoco/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
     },
     {
       "name": "Carlos Bica",
@@ -1712,22 +1500,6 @@
       ]
     },
     {
-      "name": "Rafael Toral",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Sonoscopia Associação",
-      "type": "Família",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "date": "19–20 Dez",
-      "desc": "Duas noites seguidas com concertos de Rafael Toral. Antes do jantar, na Sonoscopia. RAFAEL TORAL https://rafaeltoral.net/ (...)desde 2017, o trabalho de Toral entrou numa nova fase: um estilo híbrido que utiliza os instrumentos diy desenvolvidos no «Space Program», ao mesmo tempo que recorre a notas longas e às texturas quase estáticas que caracterizaram os seus primeiros trabalhos. Um marco nesta nova fase é «Spectral Evolution», lançado em 2024 e aclamado mundialmente, «uma síntese poderosa e",
-      "url": "https://www.agenda-porto.pt/evento/sonoscopia-rafael-toral/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "Rebuliço de Histórias... Especial Natal",
       "area": "Porto",
       "city": "Porto",
@@ -1814,7 +1586,7 @@
       ]
     },
     {
-      "name": "Ão apresentam Malandra",
+      "name": "Ão",
       "area": "Porto",
       "city": "Porto",
       "venue": "Casa da Música",
@@ -3481,6 +3253,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Bárbara Tinoco",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Avenida dos Aliados",
+      "type": "Música",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "date": "3 Jan",
+      "desc": "A cantora Bárbara Tinoco irá interpretar alguns dos seus maiores êxitos neste concerto na Avenida dos Aliados. Temas como Antes Dela Dizer Que Sim ou o single Sei Lá , farão parte do reportório. Em maio de 2026, Bárbara Tinoco lançou o álbum Hormonal , um disco que atravessa amor, maternidade, separação, desejo, identidade e as múltiplas contradições emocionais de ser mulher, contado quase como um diário aberto à sua filha, Masha. Os concertos de Natal na Avenida dos Aliados terão interpretação",
+      "url": "https://www.agenda-porto.pt/evento/barbara-tinoco/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Contact Improvisation Jam",
       "area": "Porto",
       "city": "Porto",
@@ -3515,6 +3305,22 @@
       "quality_reasons": [
         "exposição"
       ]
+    },
+    {
+      "name": "Mercado da Alegria (Passeio Alegre)",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Jardim do Passeio Alegre",
+      "type": "Evento",
+      "start": "2027-01-03",
+      "end": "2027-01-31",
+      "date": "3–31 Jan",
+      "desc": "O Mercado da Alegria é um mercado urbano com atividades de venda dinamizadas por um grupo de artesãos. Neste espaço, são comercializados produtos de vestuário, bijuteria, acessórios de moda, e ainda, produtos alimentares frescos e produtos gastronómicos regionais.",
+      "url": "https://www.agenda-porto.pt/evento/mercado-alegria-passeio-alegre-jan27/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     },
     {
       "name": "O Natal Dentro da Caixa",
@@ -3818,6 +3624,24 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Clube dos Poetas Mortos, de Tom Schulman",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Teatro Sá da Bandeira",
+      "type": "Teatro",
+      "start": "2027-01-09",
+      "end": "2027-01-31",
+      "date": "9–31 Jan",
+      "desc": "\"Num colégio interno dos Estados Unidos, “Tradição, Disciplina, Honra e Excelência” são os pilares de um ensino rígido e espartilhado. Estes serão postos à prova pelo carismático professor de Literatura, John Keating, apenas porque os seus métodos são diferentes do status quo. Instigando os jovens alunos a questionarem o mundo e a adotarem novos pontos de vista, Keating vai provocar-lhes uma intensa catarse e grande perturbação na vida diária do colégio. Esta história comovente, com um título qu",
+      "url": "https://www.agenda-porto.pt/evento/clube-dos-poetas-mortos/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
     },
     {
       "name": "Coro do Colégio do Rosário",
@@ -4452,6 +4276,108 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "A Flauta Mágica do Mozart",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Família",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "date": "17 Jan",
+      "desc": "Após três anos de enorme sucesso como oficina, A Flauta Mágica do Mozart transforma-se agora num concerto imperdível. As empolgantes aventuras de Mozart e da sua irmã Nannerl servem de fio condutor para uma viagem pelo universo genial do compositor austríaco. Uma recriação cénica e musical envolvente que transporta o público para um mundo de fantasia onde a música clássica se revela de forma lúdica. Para crianças dos 3 meses aos 6 anos.",
+      "url": "https://www.agenda-porto.pt/evento/cdm-a-flauta-magica-do-mozart-1797244030528/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Cerâmica ao Domingo",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "date": "17 Jan",
+      "desc": "Uma sessão pensada para um domingo diferente, focada no momento criativo partilhado. Uma vez por mês, abrimos o estúdio para uma experiência de cerâmica mais acessível, dando oportunidade a todos de experimentar o barro de forma livre e descontraída. Famílias, amigos e grupos são convidados a explorar ideias, formas e processos ao seu ritmo, com o nosso acompanhamento. Tal como na Cerâmica Livre, o ponto de partida é cada pessoa, mas num formato mais leve e pensado para ser partilhado. O foco es",
+      "url": "https://www.agenda-porto.pt/evento/db-ceramica-ao-domingo-1796911839912/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Contact Improvisation Jam",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Espaço Agra",
+      "type": "Dança",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "date": "17 Jan",
+      "desc": "Este mês recebemos mais duas jams de Contact Improvisation. Ambas as sessões ao domingo, dias 3 e 17. As jams são um espaço aberto de dança, sem coreografia, sem julgamento, partilhada com base no contacto físico, espontâneo, que explora o equilíbrio partilhado e a improvisação em tempo real. No início, é costume fazermos um aquecimento guiado para estarmos mais à vontade na dança livre.",
+      "url": "https://www.agenda-porto.pt/evento/contact-improvisation-jam-1701/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
+      ]
+    },
+    {
+      "name": "Fórum Serpentina",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Praça da Alegria",
+      "type": "Família",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "date": "17 Jan",
+      "desc": "Bora brincar na rua? O primeiro Fórum Serpentina vai desenrolar-se ao longo de quatro encontros teórico-práticos, dedicados a aprofundar os temas e os lugares que sustentam a nossa visão de uma Cidade Brincável. Uma vez por mês, ao domingo, juntamos famílias, moradores e todas as pessoas interessadas para partilhar ideias, trocar experiências e experimentar formas de apropriação e transformação do espaço público. Haverá instalações para brincar, sessões de filmes e conversas com especialistas co",
+      "url": "https://www.agenda-porto.pt/evento/forum-serpentina-1701/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "O Que Está Guardado Não Está Esquecido",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Reserva do Banco de Materiais",
+      "type": "Exposição",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "date": "17 Jan",
+      "desc": "O Museu do Porto guarda milhares de objetos nas suas reservas – é lá que são estudados e preservados. De tempos a tempos, alguns desses objetos irão aparecer ou reaparecer. Vê-los ou revê-los irá acontecer no terceiro domingo de cada mês. Que peça é, a sua história, a que coleção pertence… será uma surpresa! Entrada gratuita, mediante inscrição através do formulário / 20 participantes",
+      "url": "https://www.agenda-porto.pt/evento/o-que-esta-guardado-nao-esta-esquecido-1701/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "YokXX + Dj Kally + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "date": "17 Jan",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/yokxx-dj-kally-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     }
   ]
 }
