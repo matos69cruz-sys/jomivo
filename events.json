@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -108,25 +108,6 @@
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
         "exposição"
-      ]
-    },
-    {
-      "name": "Slam Poetry",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Teatro",
-      "start": "2026-11-13",
-      "end": "2026-12-21",
-      "date": "13 Nov – 21 Dez",
-      "desc": "As Bibliotecas do Porto promovem, entre novembro e dezembro, uma formação artística na área da criação poética e performativa, dirigida a jovens e adultos, que explora o potencial da poesia no desenvolvimento do espírito crítico, no equilíbrio emocional e na integração social. Ao longo de cinco sessões, sob orientação de Rui de Noronha Ozório, os participantes terão oportunidade de desenvolver uma experiência prática com um profissional da área do espetáculo que culminará numa apresentação públi",
-      "url": "https://www.agenda-porto.pt/evento/slam-poetry-open-call-sessoes-de-criacao-poetica/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "teatro",
-        "experiência especial"
       ]
     },
     {
@@ -352,58 +333,6 @@
       ]
     },
     {
-      "name": "Concerto pela Banda Sinfónica do CMACG",
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "venue": "",
-      "type": "Música",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "date": "21 Dez",
-      "desc": "Concerto integrado no ciclo “O Conservatório celebra o Natal” com a participação da Banda Sinfónica do CMACG. M/3 anos.",
-      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/concerto-pela-banda-sinfonica-do-cmacg",
-      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "CONCERTO DE NATAL ORQUESTRA DE CORDOFONES TRADICIONAIS DO MINHO",
-      "area": "Braga",
-      "city": "Braga",
-      "venue": "",
-      "type": "Música",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "date": "21 Dez",
-      "desc": "Concerto comemorativo dos 25 anos da Igreja de Santo Adrião, com temas tradicionais portugueses e canções de Natal.",
-      "url": "https://visitbraga.travel/event/1344-concerto-de-natal-orquestra-de-cordofones-tradicionais-do-minho",
-      "source": "https://visitbraga.travel/agenda-braga/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Coro do Orfeão Universitário do Porto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça de Mouzinho de Albuquerque",
-      "type": "Família",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "date": "21 Dez",
-      "desc": "Este Natal, a música de diferentes coros vai percorrer vários locais da cidade do Porto. Na sexta-feira, 21 de dezembro, os \"Coros pela Cidade\" levam música à Praça da Fantasia, na Praça Mouzinho de Albuquerque (Rotunda da Boavista).",
-      "url": "https://www.agenda-porto.pt/evento/2112-coros-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "Férias de Natal em Serralves",
       "area": "Porto",
       "city": "Porto",
@@ -418,62 +347,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Histórias Cantadas com a Rute",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "date": "21 Dez",
-      "desc": "Neste espetáculo, os livros ganham vida através da música, convidando as crianças e as famílias a mergulharem num universo de histórias, canções e imaginação. Através de uma abordagem dinâmica e participativa, a Rute combina a narração de histórias com música, movimento e diferentes momentos de interação com o público. Uma experiência que promove o gosto pela leitura e pela música, estimula a criatividade e proporciona momentos de descoberta e diversão para toda a família. A programação de Natal",
-      "url": "https://www.agenda-porto.pt/evento/2112-historias-contadas-com-a-rute/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Manel Cruz",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "CCOP",
-      "type": "Música",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "date": "21 Dez",
-      "desc": "Ornatos Violeta, Foge Foge Bandido, Pluto e Supernada são projetos que marcaram as últimas décadas da música portuguesa e que têm em comum o toque de génio de Manel Cruz. Nome incontornável e figura carismática que, desde os anos noventa, se tem afirmado como uma personalidade de culto no rock português, conquistando a sua legião de fãs com centenas de concertos e um currículo musical sublime. Assistir a um concerto de Manel Cruz é poder cantar a plenos pulmões as suas letras icónicas, num espet",
-      "url": "https://www.agenda-porto.pt/evento/ccop-manel-cruz/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "We Dance",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "date": "21 Dez",
-      "desc": "Num quarto de criança, entre brinquedos e sonhos, há um mundo à espera de despertar. Quando a magia do Natal se revela, os brinquedos ganham vida e cada brincadeira abre caminho a uma nova aventura. A We Dance convida o público a descobrir este universo através de um espetáculo que cruza dança, expressão teatral e um medley de temas natalícios. Personagens e histórias sucedem-se em palco, numa criação que conjuga o encanto da infância com a energia e o brilho de uma abordagem musical da atualida",
-      "url": "https://www.agenda-porto.pt/evento/2112-we-dance-muito-mais-que-uma-escola-de-danca/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
     },
     {
       "name": "AURORA DOMINI ORQUESTRA E CORO DO DISTRITO DE BRAGA",
@@ -736,6 +609,22 @@
       "quality_reasons": []
     },
     {
+      "name": "Technoheads",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Família",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "date": "25 Dez",
+      "desc": "A 2ndmoment invade de novo a bela cidade Invicta para celebrar esta data natalícia junto dos seus seguidores. Após a ceia, todos os caminhos vão dar ao club mais icónico do Porto para a reunião natalícia onde iremos ter um cartaz e elenco de luxo, que traz \"prendinhas\" sonoras para acariciar os tímpanos dos presentes. Tragam a barriguinha cheia e vontade de dançar, o resto deixem connosco! Alinhamento: Sandro M Flavia Oliver B2B Mannara Alex Stuka K.R.V.Z. Banzo Jessyn + Special Guests & Open De",
+      "url": "https://www.agenda-porto.pt/evento/technoheads-christmas-edition/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Budda Power Blues",
       "area": "Porto",
       "city": "Porto",
@@ -868,6 +757,22 @@
       "url": "https://www.agenda-porto.pt/evento/sba-panda-e-os-caricas-mundo-da-magia/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Sem Sol, de Chris Marker",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Térmita",
+      "type": "Evento",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "date": "26 Dez",
+      "desc": "Os Livros Bicho Ruim apresentam o seu primeiro livro: Sem Sol , a obra-prima de Chris Marker. Com uma conversa entre o escritor, realizador e fotógrafo Eduardo Brito e a tradutora e editora Cristina Fernandes.",
+      "url": "https://www.agenda-porto.pt/evento/termita-sem-sol/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     },
@@ -1131,7 +1036,7 @@
       "quality_reasons": []
     },
     {
-      "name": "O meu pai é de plasticina",
+      "name": "O meu Pai é de Plasticina",
       "area": "Porto",
       "city": "Porto",
       "venue": "Largo Amor de Perdição",
@@ -1494,6 +1399,7 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
+      "date": "1 Jan",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -1511,6 +1417,7 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
+      "date": "1 Jan",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -2550,6 +2457,7 @@
       "type": "Dança",
       "venue": "Teatro Aveirense",
       "desc": "",
+      "date": "16 Jan",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -2567,6 +2475,7 @@
       "type": "Dança",
       "venue": "Teatro Aveirense",
       "desc": "",
+      "date": "16 Jan",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -2949,6 +2858,159 @@
       "quality_reasons": [
         "teatro"
       ]
+    },
+    {
+      "name": "A Língua Descalça — Fantasia",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca de Poesia Eugénio de Andrade",
+      "type": "Evento",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date": "21 Jan",
+      "desc": "A Biblioteca de Poesia Eugénio de Andrade acolhe, a cada duas semanas, um podcast ao vivo com Gabriela Relvas e Renato Filipe Cardoso. Num ambiente descontraído, estas são sessões abertas ao público em que estes dois dinamizadores trazem a sua paixão pelas artes para o centro do debate e juntos partilham visões sobre a atualidade e sugerem roteiros de poesia que cruzam as suas próprias histórias com a força da palavra falada. Cada podcast é uma tertúlia aberta e espontânea na casa do poeta, que",
+      "url": "https://www.agenda-porto.pt/evento/podcast-a-lingua-descalca-fantasia/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Afrojams Lx Ensemble",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date": "21 Jan",
+      "desc": "São músicos da diáspora africana reunidos num projeto que exalta a riqueza das tradições musicais da África Ocidental e a sua capacidade de dialogar com o presente. O AfroJams LX Ensemble parte da herança Mandinga e da tradição dos Griots para entrelaçar a sonoridade ancestral da kora e do balafon com a energia da percussão africana, explorando pontos de ligação com o afro-jazz, a soul e outras linguagens contemporâneas. Concertos no Café",
+      "url": "https://www.agenda-porto.pt/evento/cdm-afrojams-lx-ensemble/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Alternativa Zero",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Exposição",
+      "start": "2027-01-21",
+      "end": "2027-05-30",
+      "date": "21 Jan – 30 Mai",
+      "desc": "Não será exagerado afirmar que Alternativa Zero – Tendências polémicas da arte portuguesa contemporânea é o exemplo mais referido sempre que se fala na história das exposições que terão contribuído decisivamente para formar e sedimentar a arte e a curadoria contemporâneas em Portugal. A dimensão da sua influência, do seu lastro, parece ainda mais extraordinária quando pensamos que ela é inversamente proporcional ao período em que a mostra esteve patente: inaugurada a 28 de fevereiro de 1977, o p",
+      "url": "https://www.agenda-porto.pt/evento/alternativa-zero-50-anos-ernesto-de-sousa/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Como se desenha uma casa",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TMP — Rivoli",
+      "type": "Teatro",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date": "21 Jan",
+      "desc": "O último livro de poemas de Manuel António Pina lança a escada: como se desenha uma casa? Desenha-se de amigos, ideias, poemas, utopias, música, vinho. Desenha-se a casa dentro e fora de casa. Na casa-cidade, na casa de afetos, na casa que desejamos de encontro às cores do mundo, porque é assim que o queremos habitar. Poemas, canções e histórias partilhadas por dois amigos de há 30 anos. Um espetáculo de cumplicidades artísticas, humanas e sociais, no qual Pedro Lamares convida Rui David — jorna",
+      "url": "https://www.agenda-porto.pt/evento/tmp-como-se-desenha-uma-casa/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Conversa de Galeria com Miguel Guedes",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria Municipal do Porto",
+      "type": "Evento",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date": "21 Jan",
+      "desc": "A primeira Conversa de Galeria do ano é com Miguel Guedes e conta com moderação de João Vieira. Músico, autor, intérprete e vocalista dos míticos Blind Zero, Miguel Guedes tem desenvolvido um percurso que cruza a música, a cultura e a intervenção pública. Atualmente, é presidente e diretor artístico do Coliseu do Porto e diretor da GDA – Gestão dos Direitos dos Artistas Intérpretes e Executantes, no Porto. Ao longo do seu percurso, tem também colaborado regularmente com a comunicação social enqu",
+      "url": "https://www.agenda-porto.pt/evento/conversa-de-galeria-com-miguel-guedes/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Ensemble I&D",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Teatro Helena Sá e Costa",
+      "type": "Família",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date": "21 Jan",
+      "desc": "Programa: Ensemble I António Chagas Rosa (n. 1960) Tombeau de Maria Stuart João Pedro Oliveira (n. 1959) Threads Ensemble II Ângela da Ponte (n. 1984) Kras en Momentum Pedro Amaral (n. 1972) Paraphrase",
+      "url": "https://www.agenda-porto.pt/evento/ensemble-iandampd/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Glass Dyptych, de James McVinnie",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Igreja Paroquial de Cedofeita",
+      "type": "Música",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date": "21 Jan",
+      "desc": "Em celebração do 90.º aniversário de Philip Glass, James McVinnie apresenta um concerto que coloca em diálogo as obras radicais da primeira fase da sua produção para instrumentos de tecla com criações mais recentes, de carácter mais romântico, no notável órgão da Igreja Paroquial de Cedofeita. Uma homenagem meditativa a uma das vozes musicais mais reconhecíveis e imediatas da história da música, o concerto inclui o arranjo de Mishima Quartet , da autoria do próprio McVinnie, e a versão original",
+      "url": "https://www.agenda-porto.pt/evento/2111-james-mcvinnie-glass-diptych/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Impressões com LEGO",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-21",
+      "end": "2027-01-28",
+      "date": "21–28 Jan",
+      "desc": "Nesta oficina utilizamos peças de LEGO para criar matrizes de impressão, explorando formas simples e composições modulares. Cada participante constrói a sua própria matriz e imprime desenhos em papel, num processo acessível, lúdico e visualmente estimulante, que convida à experimentação e à criação livre. A sessão tem a duração de cerca de duas horas e é aberta a todos os níveis de experiência.",
+      "url": "https://www.agenda-porto.pt/evento/db-impressoes-com-lego-1796912020350/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Quero um Piano",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TMP — Rivoli",
+      "type": "Família",
+      "start": "2027-01-21",
+      "end": "2027-01-23",
+      "date": "21–23 Jan",
+      "desc": "Arménia não é arménia, nunca foi à Arménia e tem um piano. O arménio não se chama Arménio e traz uma romã do Império Otomano. O cabeleireiro corta o cabelo, corta a conversa e vice-versa. E agora, será que todos cabem nesta história? Ou fica uma língua de fora? Microtons orientais, meios-tons ocidentais e meias-palavras em paredes-meias convidam-nos a cuidar das tonalidades que temos em nós e a saber ver e ouvir as dos outros. Uma peça inspirada na história familiar do Vahan e nas coincidências",
+      "url": "https://www.agenda-porto.pt/evento/tmp-quero-um-piano/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     }
   ]
 }
