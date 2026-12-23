@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -185,24 +185,6 @@
       "venue": "Orfeão do Porto",
       "type": "Dança",
       "start": "2026-12-02",
-      "end": "2026-12-22",
-      "date": "2–22 Dez",
-      "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-intermedio-dez/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "dança"
-      ]
-    },
-    {
-      "name": "Balfolk",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Orfeão do Porto",
-      "type": "Dança",
-      "start": "2026-12-02",
       "end": "2026-12-30",
       "date": "2–30 Dez",
       "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
@@ -347,93 +329,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "AURORA DOMINI ORQUESTRA E CORO DO DISTRITO DE BRAGA",
-      "area": "Braga",
-      "city": "Braga",
-      "venue": "",
-      "type": "Música",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "date": "22 Dez",
-      "desc": "Concerto coral e sinfónico com a obra Jubilate Deo, de Dan Forrest, e participação do Coro Aberto do Distrito de Braga.",
-      "url": "https://visitbraga.travel/event/1345-aurora-domini-orquestra-e-coro-do-distrito-de-braga",
-      "source": "https://visitbraga.travel/agenda-braga/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Academia de Música do Porto",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "date": "22 Dez",
-      "desc": "Fundada a 1 de Junho de 2019, Academia de Música do Porto (AMP) tem o objetivo de fornecer aos seus alunos uma formação diversificada. Além da formação de qualidade, através dos nossos regimes de ensino, preocupamo-nos ainda em permitir que os nossos alunos tenham contacto com os palcos, possibilitando-lhes a realização de concertos tanto nas audições internas de final de período como nos vários estágios. É neste âmbito que surge o projeto “AMP Live” que reúne os mais competentes Combos da Acade",
-      "url": "https://www.agenda-porto.pt/evento/2212-academia-de-musica-do-porto/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Feliz Natal, Lobo Mau",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "date": "22 Dez",
-      "desc": "A história do Lobo Mau que foi procurar o Capuchinho Vermelho, mas encontrou o Pai Natal. Será que merece um presente? Conceção dramática e interpretação de Inácia Cruz. Sob autorização da Editora Livros do Horizonte. A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma eq",
-      "url": "https://www.agenda-porto.pt/evento/2212-feliz-natal-lobo-mau/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Ranchos pela Cidade",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça de Mouzinho de Albuquerque",
-      "type": "Evento",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "date": "22 Dez",
-      "desc": "No dia 22 de dezembro, o Rancho Folclórico de Lordelo do Ouro junta-se à programação de Natal da cidade do Porto.",
-      "url": "https://www.agenda-porto.pt/evento/2212-ranchos-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Slam Poetry",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Teatro",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "date": "22 Dez",
-      "desc": "As Bibliotecas do Porto promovem, entre novembro e dezembro, uma formação artística na área da criação poética e performativa, dirigida a jovens e adultos, que explora o potencial da poesia no desenvolvimento do espírito crítico, no equilíbrio emocional e na integração social. Ao longo de cinco sessões, sob orientação de Rui de Noronha Ozório, os participantes terão oportunidade de desenvolver uma experiência prática com um profissional da área do espetáculo que culminará numa apresentação públi",
-      "url": "https://www.agenda-porto.pt/evento/slam-poetry-open-call-apresentacao-publica/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "teatro",
-        "experiência especial"
-      ]
     },
     {
       "name": "CELEBRATE THE SEASON ORQUESTRA FILARMÓNICA DE BRAGA",
@@ -814,6 +709,22 @@
       ]
     },
     {
+      "name": "Feira das Velharias",
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "venue": "",
+      "type": "Festas & Cultura",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "date": "27 Dez",
+      "desc": "Destinada a promover a venda e troca de velharias, antiguidades, artigos colecionáveis e similares [inclui artigos de cerâmica decorativa, móveis ...",
+      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/feira-das-velharias-60",
+      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Corrida de S. Silvestre (48.ª Edição)",
       "area": "Braga",
       "city": "Braga",
@@ -1032,6 +943,22 @@
       "url": "https://www.agenda-porto.pt/evento/walking-tour-viver-o-natal-no-porto/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Feira dos 28",
+      "area": "Aveiro",
+      "city": "Aveiro",
+      "venue": "",
+      "type": "Festas & Cultura",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "date": "28 Dez",
+      "desc": "A Feira dos 28 reúne itens de feirantes. Vestuário, calçado, materiais de construção e para a agricultura, utensílios domésticos e produtos ...",
+      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/feira-dos-28-47",
+      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
+      "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
     },
@@ -1399,7 +1326,6 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "1 Jan",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -1417,7 +1343,6 @@
       "type": "Música",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "1 Jan",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
@@ -1753,7 +1678,7 @@
       "end": "2027-01-27",
       "date": "6–27 Jan",
       "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-jan/",
+      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-intermedio-jan/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -2230,6 +2155,24 @@
       ]
     },
     {
+      "name": "Ola Maciejewska",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Exposição",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "date": "10 Jan",
+      "desc": "Conceção e coreografia: Ola Maciejewska Criação e interpretação: Jean Lesca e Luis Carricaburu Integrada na programação paralela da exposição O Século de Gehry , a coreógrafa Ola Maciejewska apresenta Magic: Extension Spaces, uma exposição coreográfica que assinala o último dia da exposição dedicada a Frank Gehry, estabelecendo um diálogo entre arquitetura, movimento e espaço. Mais de um século separa Ola Maciejewska da Serpentine Dance de Loïe Fuller. No entanto, esta distância não é meramente",
+      "url": "https://www.agenda-porto.pt/evento/1001-ola-maciejewska/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Paisagens que Saltam da Pintura",
       "area": "Porto",
       "city": "Porto",
@@ -2457,7 +2400,6 @@
       "type": "Dança",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "16 Jan",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -2475,7 +2417,6 @@
       "type": "Dança",
       "venue": "Teatro Aveirense",
       "desc": "",
-      "date": "16 Jan",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
@@ -3011,6 +2952,96 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Decolonized",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Nope Bar",
+      "type": "Teatro",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "date": "22 Jan",
+      "desc": "Qual é o pior cenário para um império que já teve tudo? Perdê-lo ou recusar-se a admitir que o perdeu? Os comediantes Rodrigo Oliveira e Brandon Aguirre, sediados em Lisboa, trazem ao Porto Decolonized , um espetáculo de stand-up comedy em inglês sobre identidade, cultura portuguesa e a ressaca da História. Através de duas perspetivas muito diferentes, exploram o que significa viver num antigo gigante colonial que todos visitam, ninguém respeita e poucos recordam. Apesar do sol e do vinho, nem t",
+      "url": "https://www.agenda-porto.pt/evento/decolonized/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Mesa",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Maus Hábitos",
+      "type": "Música",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "date": "22 Jan",
+      "desc": "Os Mesa, com Mónica Ferraz e João Pedro Coimbra, regressam ao Porto para um concerto que revisita o repertório da formação original. A digressão recupera o álbum de estreia de 2003 e temas dos discos Vitamina , Para Todo o Ma l e Automático . O grupo voltou aos originais em outubro de 2026 com Amor de Papel .",
+      "url": "https://www.agenda-porto.pt/evento/mh-mesa/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Montanha e Utopia, de Sara Barros Leitão",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TeCA — Teatro Carlos Alberto",
+      "type": "Teatro",
+      "start": "2027-01-22",
+      "end": "2027-01-31",
+      "date": "22–31 Jan",
+      "desc": "A atenção do cidadão é aquilo que faz da Constituição a Constituição. Em Montanha e Utopia, a encenadora Sara Barros Leitão parte das palavras do escritor Gonçalo M. Tavares para acender perguntas na cabeça dos cidadãos votantes e quase votantes. O que é a Constituição? O que é a lei fundamental de um país? Que texto é este que a todos une, mesmo quando este todos é tão diverso entre si? Diz a Constituição Portuguesa que todos os cidadãos têm a mesma dignidade social e são iguais perante a lei.",
+      "url": "https://www.agenda-porto.pt/evento/teca-montanha-e-utopia/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
+      "name": "O Rasto da Maresia",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca de Poesia Eugénio de Andrade",
+      "type": "Evento",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "date": "22 Jan",
+      "desc": "O roteiro literário «O Rasto da Maresia» convida a caminhar pelos cenários que inspiraram alguns dos maiores vultos da literatura portuguesa, transformando as ruas, os jardins e os faróis da Foz numa biblioteca a céu aberto. Ao ritmo dos passos e da leitura de excertos no local exato da sua criação — da envolvência romântica do Jardim do Passeio Alegre à imponência atlântica da Pérgola, não esquecendo a Cantareira—, o participante é desafiado a ler a paisagem e a escutar o eco das vozes que, par",
+      "url": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-percursos-literarios-o-rasto-da-maresia-22jan/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Polo Norte",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TMP — Rivoli",
+      "type": "Teatro",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "date": "22–23 Jan",
+      "desc": "A mala voadora demonstra que o Paraíso existiu na Terra, e que se encontra ainda hoje soterrado no Polo Norte. O Paraíso não pode ter deixado de existir depois da expulsão de Adão e Eva. Ele ter-se-á tornado apenas inacessível e a função que o gelo tem vindo a cumprir ao longo de milénios é essa: conservar o Éden intacto e inacessível. Sendo assim, o que seria necessário para que voltássemos a ter acesso ao Paraíso e a usufruir da sua beleza e dos prazeres puros que ele oferece? Que o gelo, um d",
+      "url": "https://www.agenda-porto.pt/evento/tmp-polo-norte/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
     }
   ]
 }
