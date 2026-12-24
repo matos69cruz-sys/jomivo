@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -145,22 +145,6 @@
       "quality_reasons": [
         "exposição"
       ]
-    },
-    {
-      "name": "Casa do Pai Natal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-11-29",
-      "end": "2026-12-23",
-      "date": "29 Nov – 23 Dez",
-      "desc": "Mais uma vez, o velhinho das barbas brancas instala-se em pleno Mercado de Natal para ouvir os desejos dos mais pequenos para esta época festiva. O Pai Natal abrirá a porta a todos, miúdos e graúdos, para uma palavra especial e um sem número de fotografias.",
-      "url": "https://www.agenda-porto.pt/evento/2912-casa-do-pai-natal/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
     },
     {
       "name": "Alameda Market",
@@ -329,163 +313,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "CELEBRATE THE SEASON ORQUESTRA FILARMÓNICA DE BRAGA",
-      "area": "Braga",
-      "city": "Braga",
-      "venue": "",
-      "type": "Música",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "Concerto de Natal com a orquestra e o Barbashop Quartet, num programa de temas tradicionais e obras de diferentes épocas.",
-      "url": "https://visitbraga.travel/event/1346-celebrate-the-season-orquestra-filarmonica-de-braga",
-      "source": "https://visitbraga.travel/agenda-braga/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Duo Marrodan Breppe",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Espaço Agra",
-      "type": "Música",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "O Dúo Marrodán-Breppe é um projeto de folclore argentino formado por Carlos \"Negro\" Marrodán e Lucía Breppe, com duas vozes e guitarra crioula.",
-      "url": "https://www.agenda-porto.pt/evento/duo-marrodan-breppe/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Fado com Miguel Bandeirinha",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "Apesar do berço em Lisboa, o Fado tem no \"Porto\" uma palavra magnificamente cravada na sua história e na sua alma, e ninguém melhor do que o \"nosso\" Miguel Bandeirinha para personificar esta relação num serão mensal à boleia da sua voz.",
-      "url": "https://www.agenda-porto.pt/evento/261223-fado/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Hora de Ponta",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Fonoteca Municipal do Porto",
-      "type": "Evento",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "Com o final de mais um ano à porta, o tema do Natal regressa à Fonoteca. No entanto, longe de ser uma sessão dedicada aos clássicos natalícios, durante os 60 minutos desta Hora de Ponta, haverá espaço para muitas variações e interpretações em torno desta época festiva. Hora de Ponta é uma atividade semanal da Fonoteca Municipal do Porto. Todas as quartas-feiras, entre as 18h00 e 19h00, o público é convidado a visitar este espaço, para a escuta conjunta de uma seleção de discos com base num deter",
-      "url": "https://www.agenda-porto.pt/evento/hora-ponta-2312/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Há Fado no Mercado",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Mercado do Bolhão",
-      "type": "Música",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "Há Fado no Mercado é uma iniciativa que leva a música portuguesa aos restaurantes do Bolhão. Esta atuação está a cargo da fadista Ana Cristina. Programação: 20h00 l Herdade 1980 21h00 l Peixe no Mercado",
-      "url": "https://www.agenda-porto.pt/evento/ha-fado-no-mercado-2312/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Iron Mojo - Música Para Todas as idades",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "Iron Mojo nasceu na Academia de Música do Porto, unindo músicos entre os 20 e os 68 anos num projeto que prova que o rock não tem idade. Com uma formação composta por bateria, baixo, duas guitarras, voz principal e duas vozes de coro femininas, a banda destaca-se pela energia em palco e pela fusão entre gerações. Duração: 60 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesm",
-      "url": "https://www.agenda-porto.pt/evento/2312-iron-mojo/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Pai Natal no Bolhão",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Mercado do Bolhão",
-      "type": "Família",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "O Mercado do Bolhão recebe uma visita muito esperada: o Pai Natal vem partilhar a alegria desta época com os mais pequenos e as suas famílias. Entre sorrisos, desejos e surpresas, este encontro promete tornar o passeio pelo mercado ainda mais especial.",
-      "url": "https://www.agenda-porto.pt/evento/2312-pai-natal-no-bolhao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Ranchos pela Cidade",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Evento",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "No dia 23 de dezembro, o Rancho Típico do Ilhéu junta-se à programação de Natal da cidade do Porto.",
-      "url": "https://www.agenda-porto.pt/evento/2312-ranchos-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Soul Drivers",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "date": "23 Dez",
-      "desc": "Soul Drivers nasceu na Academia de Guitarra do Porto e junta músicos apaixonados pela música americana num projeto em que o groove e a emoção vão sempre ao volante. A banda revisita clássicos intemporais com alma, swing e uma forte presença vocal. Neste concerto de Natal, os Soul Drivers partilham o palco com um coro. As harmonias vocais alargam o som da banda, dão nova cor aos temas e tornam o espetáculo ainda mais caloroso e festivo. Duração: 60 minutos Faixa Etária: M/3 A programação de Natal",
-      "url": "https://www.agenda-porto.pt/evento/2312-soul-drivers/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
     },
     {
       "name": "Criança de Ferro, de Louis Clichy",
@@ -1678,7 +1505,7 @@
       "end": "2027-01-27",
       "date": "6–27 Jan",
       "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-intermedio-jan/",
+      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-jan/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -2042,6 +1869,24 @@
       "date": "9 Jan",
       "desc": "“Vamos todos imitar um urso a coçar as costas numa árvore?” — Sim, Vamos! “Sim, Vamos! Outra Vez!” é uma oficina regular de teatro para crianças e adolescentes, orientada por Marta Costa, onde o corpo, a voz, o jogo e a imaginação se cruzam para criar personagens, histórias e cenas. Através de jogos e exercícios teatrais, os participantes são convidados a experimentar, criar e aprender, desenvolvendo a expressão, a criatividade, a escuta e a relação com o grupo. A oficina dá continuidade ao trab",
       "url": "https://www.agenda-porto.pt/evento/sim-vamos-outra-vez-jan27/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "Sim, Vamos outra vez!",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Bamu Zunta Mon",
+      "type": "Família",
+      "start": "2027-01-09",
+      "end": "2027-07-10",
+      "date": "9 Jan – 10 Jul",
+      "desc": "“Vamos todos imitar um urso a coçar as costas numa árvore?” — Sim, Vamos! “Sim, Vamos! Outra Vez!” é uma oficina regular de teatro para crianças e adolescentes, orientada por Marta Costa, onde o corpo, a voz, o jogo e a imaginação se cruzam para criar personagens, histórias e cenas. Através de jogos e exercícios teatrais, os participantes são convidados a experimentar, criar e aprender, desenvolvendo a expressão, a criatividade, a escuta e a relação com o grupo. A oficina dá continuidade ao trab",
+      "url": "https://www.agenda-porto.pt/evento/sim-vamos-outra-vez-2027/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 3,
       "quality_level": "RECOMENDADO",
@@ -3042,6 +2887,305 @@
       "quality_reasons": [
         "teatro"
       ]
+    },
+    {
+      "name": "BARDA",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Capela Carlos Alberto",
+      "type": "Música",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Barda (Francisco Babo + Leonor Parda) é um duo que explora processos de ação / reação sonoros. Onde faltam as palavras emergem rangeres, planagens e leves dormências, intermitências conduzidas com dedo leve e pé de chumbo. No âmbito da exposição Bosque da Noite , Barda apresenta, na capela dos Jardins do Palácio de Cristal, uma expansão de Labirintite , peça sonora desenvolvida para a inauguração da exposição, que explora a dimensão deambulatória da noite. Entre recorrências melódicas, ruído e i",
+      "url": "https://www.agenda-porto.pt/evento/concerto-de-barda/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Circulo da Voz",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "“O Círculo da Voz” é um laboratório de improvisação e criatividade vocal que foi fundado em 2017 pelo cantor Manuel Linhares. Estas sessões pretendem entender a voz enquanto possibilidade de expressão artística e individual, mas também enquanto manifestação e construção de um espaço comum, através do circlesinging e outros exercícios de canto e improvisação em grupo. São aprofundadas técnicas contemporâneas para trabalhar a voz em grupo, que não as tradicionais formas corais, baseando-se integra",
+      "url": "https://www.agenda-porto.pt/evento/cdm-circulo-da-voz-2301/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Falling Asleep Somewhere in Orion Arms",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Livraria Gato Vadio",
+      "type": "Música",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Não é um concerto para olhar. É um concerto para escutar por dentro. Mário Cales apresenta quatro composições originais, tocadas de forma contínua durante cerca de uma hora, sem interrupções: In the Realm of the Archons — Medicine Journey , The Last Dance of Saquasohuh , Where Sky Meets the (H)eart(h ) e Falling Asleep Somewhere in Orion Arms . Sentado em almofadas no chão, de olhos vendados, o público é convidado a uma viagem entre a matéria e o espírito. Uma breve apresentação abre o percurso",
+      "url": "https://www.agenda-porto.pt/evento/falling-asleep-somewhere-in-orion-arms/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Flea Market Porto",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Silo Auto",
+      "type": "Evento",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Feira de compra, venda e troca de segunda mão.",
+      "url": "https://www.agenda-porto.pt/evento/flea-market-porto-1796659147829/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Fluxos da Percepção",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MIRA Galerias",
+      "type": "Exposição",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Fluxos da Percepção apresenta a temporalidade nos processos percetivos da paisagem urbana, através do elemento água neste espaço que abre um novo momento de reflexão/confrontação e diálogos estabelecidos entre o observador e os percursos imagéticos, oriundos de deambulações pessoais nos tecidos das cidades. Questiona-se o elemento água como fragmento e tradutor da realidade, onde o seu fluxo abre um espaço próprio nas dinâmicas urbanas inscrevendo-se na dialética entre o natural e o cultural. At",
+      "url": "https://www.agenda-porto.pt/evento/inauguracao-fluxos-da-percepcao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Fluxos da Percepção",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MIRA Galerias",
+      "type": "Exposição",
+      "start": "2027-01-23",
+      "end": "2027-02-27",
+      "date": "23 Jan – 27 Fev",
+      "desc": "\"FLUXOS DA PERCEPÇÃO\" apresenta a temporalidade nos processos percetivos da paisagem urbana, através do elemento água neste espaço que abre um novo momento de reflexão/confrontação e diálogos estabelecidos entre o observador e os percursos imagéticos, oriundos de deambulações pessoais nos tecidos das cidades. Questiona-se o elemento água como fragmento e tradutor da realidade, onde o seu fluxo abre um espaço próprio nas dinâmicas urbanas inscrevendo-se na dialética entre o natural e o cultural.",
+      "url": "https://www.agenda-porto.pt/evento/mira-fluxos-da-percepcao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Houdini Day",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "FISGA Warehouse",
+      "type": "Exposição",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Pela primeira vez em Portugal, uma imersão dedicada à arte do pensamento procedural. ‍ Cronograma: Welcome Food & Drinks • Live Art in Houdini • Workshop Houdini Fundamentals • Realtime Art Direction & Lookdev • Closing Party DJ Pela primeira vez em Portugal, o SideFX Houdini ganha um evento à altura do seu impacto na indústria criativa. São 7 horas de imersão no Porto que unem Direção de Arte/Lookdev, experimentação em tempo real, gastronomia e música. Programa: ● Da Zona de Conforto ao Procedu",
+      "url": "https://www.agenda-porto.pt/evento/houdini-day/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Inaugurações Simultâneas de Bombarda",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Quarteirão de Miguel Bombarda",
+      "type": "Evento",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "No sábado, 23 de janeiro, o Quarteirão Cultural Miguel Bombarda recebe a primeira edição de 2027 das Inaugurações Simultâneas, uma iniciativa que volta a reunir galerias, espaços expositivos, lojas e espaços alternativos num programa conjunto dedicado à celebração da arte contemporânea e das práticas artísticas comunitárias. Pensada para refletir a identidade e as características próprias deste território, reconhecido como Quarteirão das Artes desde 2007, a iniciativa assume também este espaço c",
+      "url": "https://www.agenda-porto.pt/evento/inauguracoes-simultaneas-jan27/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Museu Pessoal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MIRA Galerias",
+      "type": "Exposição",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "\"Museu Pessoal\" é uma exposição individual de Pedro Gomes com curadoria de João Silvério, em colaboração com o MACE, Museu de Arte Contemporânea de Elvas. Esta exposição é o terceiro acto de uma trilogia, iniciada em Lisboa com o \"Museu das Microagressões\" e teve o seu segundo acto em Tavira com o \"Museu das Expectativas\". O artista apresentou museografias imaginadas enquanto espaços psicológicos que dialogam e questionam as subjetividades individuais dos espectadores. Será mostrada a obra de ví",
+      "url": "https://www.agenda-porto.pt/evento/inauguracao-museu-pessoal/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Museu Pessoal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "MIRA Galerias",
+      "type": "Exposição",
+      "start": "2027-01-23",
+      "end": "2027-02-27",
+      "date": "23 Jan – 27 Fev",
+      "desc": "\"Museu Pessoal\" é uma exposição individual de Pedro Gomes com curadoria de João Silvério, em colaboração com o MACE, Museu de Arte Contemporânea de Elvas. Esta exposição é o terceiro acto de uma trilogia, iniciada em Lisboa com o \"Museu das Microagressões\" e teve o seu segundo acto em Tavira com o \"Museu das Expectativas\". O artista apresentou museografias imaginadas enquanto espaços psicológicos que dialogam e questionam as subjetividades individuais dos espectadores. Será mostrada a obra de ví",
+      "url": "https://www.agenda-porto.pt/evento/mira-museu-pessoal/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Music in Twelve Parts, de Philip Glass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Música",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "MUSIC IN TWELVE PARTS (1971-74) Philip Glass 15:00 - Music in Twelve Parts: Parts 1, 2, 3 (60’) 16:15 - Music in Twelve Parts: Parts 4, 5, 6 (60’) 17:45- Music in Twelve Parts: Parts 7, 8, 9 (60’) 19:00 - -Music in Twelve Parts: Parts 10, 11, 12 (60’) \" Music in Twelve Parts seria, muito provavelmente, classificada como uma obra minimalista. Representou um avanço decisivo para mim e contém muitas das ideias estruturais e harmónicas que viriam a ser desenvolvidas e aprofundadas nas minhas obras p",
+      "url": "https://www.agenda-porto.pt/evento/2301-music-in-twelve-parts-philip-glass-james-mcvinnie-ensemble/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "O Corpo Membro a Membro",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Clube de Desenho",
+      "type": "Exposição",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "No sábado, 23 de janeiro, dia de encerramento da exposição A feliz invenção das mulheres velhas , contaremos com a oficina de desenho O corpo membro a membro , orientada pela artista Isabel Baraona. A partir da origem do desenho contada por Plínio, o Velho, e de dois breves excertos de Jean-Luc Nancy sobre o corpo, cada participante traça a sua silhueta em folhas espalhadas no chão, com a ajuda de outra pessoa, e desenha a partir dela. «O desenho, tão antigo como a memória, nasceu de um gesto de",
+      "url": "https://www.agenda-porto.pt/evento/o-corpo-membro-a-membro/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Resistência",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Coliseu Porto Ageas",
+      "type": "Música",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "O Concerto de Ano Novo da Resistência tornou-se, nos últimos anos, um momento de celebração. Uma celebração da música portuguesa, da história deste super grupo e da relação única com o público, construída nota a nota. Em 2027, a Resistência volta ao Coliseu Porto Ageas e ao Coliseu dos Recreios, mantendo as emblemáticas salas como palco onde a música atravessa décadas e a festa se faz em conjunto, sem pressa e sem distância. A Resistência segue caminho, mais de três décadas após a sua estreia, c",
+      "url": "https://www.agenda-porto.pt/evento/coliseu-resistencia-1796644695809/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Sean Riley & The Slowriders",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "A banda conimbricense Sean Riley & The Slowriders celebra neste concerto duas décadas de música e cumplicidade, percorrendo os temas mais marcantes de uma carreira de relevo a nível nacional, assente em sonoridades folk, rock e blues cruzadas com uma escrita intimista e emocional. Do vigor dos primeiros anos, registado em álbuns como Farewell e Only Time Will Tell , à profundidade madura das composições mais recentes, permaneceram os principais traços de identidade: a simplicidade das canções, a",
+      "url": "https://www.agenda-porto.pt/evento/cdm-sean-riley-andamp-the-slowriders/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Tecelagem: dos fios fazemos tecidos",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Municipal Almeida Garrett",
+      "type": "Família",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Em família, os participantes terão a oportunidade de aprender sobre diversas técnicas de produção, produzindo objetos e manipulando diferentes materiais. Da tecelagem à cerâmica, passando pela encadernação e pela feltragem, em cada atividade será explorada uma técnica diferente. Nesta sessão, proporcionamos uma introdução prática à tecelagem, convidando as famílias a explorar o tear e as suas possibilidades criativas. Durante a sessão e com recursos a verdadeiros teares de quadros, aprenderemos",
+      "url": "https://www.agenda-porto.pt/evento/oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Vejo sempre mar em roda",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa dos Açores do Norte",
+      "type": "Teatro",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "«Vejo sempre mar em roda» nasce do encontro entre a poesia de Francisco Coelho Maduro Dias e a criação musical de Joana Moreira e Miguel Maduro-Dias, numa obra contínua que cruza música, literatura e teatro. A narrativa cénica parte de um gesto de transmissão familiar: seguindo a sugestão e o desafio da sua mulher, um pai dá a conhecer à filha de ambos um poema escrito pelo bisavô da menina. Musicado pelos seus pais, o poema é cantado, explicado e explorado através de uma narrativa que lhe dá um",
+      "url": "https://www.agenda-porto.pt/evento/vejo-sempre-mar-em-roda/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
+      "name": "Água e Cor",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Nesta oficina exploramos a água como principal ferramenta de criação, num processo mais sensorial e contemplativo. Utilizando aquarela ou tinta da China diluída, vais trabalhar com a técnica de molhado sobre molhado, deixando que a tinta se espalhe livremente sobre áreas preparadas com água. O foco está nas manchas, nas fusões inesperadas e na aceitação do acaso como parte do processo criativo, sem necessidade de controlar o resultado final. A oficina tem a duração de cerca de duas horas e não r",
+      "url": "https://www.agenda-porto.pt/evento/db-agua-e-cor-1797164691554/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     }
   ]
 }
