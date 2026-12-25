@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -3186,6 +3186,79 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Circlesinging e Improvisação Vocal",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "date": "24 Jan",
+      "desc": "Esta formação propõe uma abordagem aprofundada ao canto improvisado, funcionando em simultâneo como um momento de capacitação em Circlesinging e em Improvisação Vocal. É especialmente direcionada a músicos e educadores que desejem expandir as suas ferramentas técnicas e explorar novas fronteiras de criatividade vocal. Ao longo do programa, serão realizados exercícios práticos inspirados na reconhecida tradição que Bobby McFerrin designou por Circlesinging, no inovador método Vocal River da canto",
+      "url": "https://www.agenda-porto.pt/evento/cdm-circlesinging-e-improvisacao-vocal/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Djeek",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "date": "24 Jan",
+      "desc": "Fundado por músicos que se reuniram em Lisboa para exprimir liricamente o encontro entre as raízes e as influências das suas terras de origem e o pulsar do presente, DJEEK propõe uma linguagem musical própria em que o afro-jazz ganha novas formas. Unidos pela criatividade, pela fé e pelo bolingo , todos os elementos do coletivo aportam traços de cultura, ritmo, sensibilidade e liberdade criativa para a riqueza da expressão comum. Depois de colaborar nos projetos individuais de cada um, em gravaç",
+      "url": "https://www.agenda-porto.pt/evento/cdm-djeek/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Johny + Planetesimal + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "date": "24 Jan",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/johny-planetesimal-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Visita guiada ao Parque",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Parque de Serralves",
+      "type": "Família",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "date": "24 Jan",
+      "desc": "Uma oportunidade única para conhecer e contemplar o património natural e paisagístico de alguns espaços singulares do Parque, tais como: Roseiral; Parterres; Arboreto séc. XIX; Lago; Mata; Prado; Charcos; Jardim das Aromáticas; Jardim Maria Nordman; Horta; Estufa.",
+      "url": "https://www.agenda-porto.pt/evento/2401-visita-guiada-ao-parque/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 6,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "experiência especial",
+        "descoberta turística"
+      ]
     }
   ]
 }
