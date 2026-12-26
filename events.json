@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -309,38 +309,6 @@
       "date": "21–30 Dez",
       "desc": "O programa Férias em Serralves regressa durante a pausa letiva de Natal, convidando crianças dos 4 aos 12 anos a viver duas semanas de descoberta, criatividade e aventura nos diferentes espaços da Fundação. Entre o Museu de Arte Contemporânea, a Casa de Serralves, a Casa do Cinema Manoel de Oliveira e o Parque, as crianças são desafiadas a explorar o universo da Arte e do Ambiente, através de oficinas temáticas que despertam a curiosidade e estimulam a imaginação. Ao longo do programa, são propo",
       "url": "https://www.agenda-porto.pt/evento/2112-ferias-de-natal-em-serralves/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Criança de Ferro, de Louis Clichy",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Cinema Trindade",
-      "type": "Família",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "date": "25 Dez",
-      "desc": "Beauce, anos 80. Christophe, de 11 anos, quer ser tão forte e robusto como o seu pai, um agricultor de poucas palavras, mas está sempre a inclinar-se e a cair. Preso a um colete ortopédico de ferro, descobre a música, o primeiro amor e a sua própria maneira de se manter de pé.",
-      "url": "https://www.agenda-porto.pt/evento/crianca-de-ferro/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Technoheads",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Era uma vez no Porto",
-      "type": "Família",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "date": "25 Dez",
-      "desc": "A 2ndmoment invade de novo a bela cidade Invicta para celebrar esta data natalícia junto dos seus seguidores. Após a ceia, todos os caminhos vão dar ao club mais icónico do Porto para a reunião natalícia onde iremos ter um cartaz e elenco de luxo, que traz \"prendinhas\" sonoras para acariciar os tímpanos dos presentes. Tragam a barriguinha cheia e vontade de dançar, o resto deixem connosco! Alinhamento: Sandro M Flavia Oliver B2B Mannara Alex Stuka K.R.V.Z. Banzo Jessyn + Special Guests & Open De",
-      "url": "https://www.agenda-porto.pt/evento/technoheads-christmas-edition/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -3259,6 +3227,40 @@
         "experiência especial",
         "descoberta turística"
       ]
+    },
+    {
+      "name": "Criança de Ferro, de Louis Clichy",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Família",
+      "start": "2027-01-25",
+      "end": "2027-01-25",
+      "date": "25 Jan",
+      "desc": "A Cerimónia de Abertura assinala o início de mais uma edição do festival, reunindo convidados e público para celebrar o cinema. Um primeiro encontro que dá o mote para uma semana de filmes, descobertas e partilhas. Criança de Ferro/Iron Boy +8 | 90’ Louis Clichy França, Bélgica, anim., 2026 História passada num cenário rural, o filme convida-nos a entrar numa atmosfera de contemplação, onde a natureza e os seus elementos assumem um lugar especial. Filme com diálogos em francês e com legendas em",
+      "url": "https://www.agenda-porto.pt/evento/indiejunior-crianca-de-ferro/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Impressão em Cerâmica",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-25",
+      "end": "2027-01-25",
+      "date": "25 Jan",
+      "desc": "Nesta oficina, exploramos a relação entre desenho e cerâmica, trazendo o teu traço diretamente para o barro. Ao longo da sessão, vais criar a tua própria peça e experimentar diferentes formas de marcar, imprimir e transferir desenhos para a superfície, explorando como imagem, textura e forma se combinam. Em vez de técnicas de pintura mais tradicionais, o foco está na impressão e na incorporação do desenho diretamente no material. Podes trabalhar a partir de desenhos próprios ou simplesmente expe",
+      "url": "https://www.agenda-porto.pt/evento/db-impressao-em-ceramica-1796911896994/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     }
   ]
 }
