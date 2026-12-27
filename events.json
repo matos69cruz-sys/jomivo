@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -181,54 +181,6 @@
       ]
     },
     {
-      "name": "Mercado da Alegria (Batalha)",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça da Batalha",
-      "type": "Evento",
-      "start": "2026-12-02",
-      "end": "2026-12-26",
-      "date": "2–26 Dez",
-      "desc": "O Mercado da Alegria é um mercado urbano com atividades de venda dinamizadas por um grupo de artesãos. Neste espaço, são comercializados produtos de vestuário, bijuteria, acessórios de moda, e ainda, produtos alimentares frescos e produtos gastronómicos regionais.",
-      "url": "https://www.agenda-porto.pt/evento/mercado-da-alegria-batalha-dez26/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Feira da Vandoma",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça Vandoma",
-      "type": "Evento",
-      "start": "2026-12-05",
-      "end": "2026-12-26",
-      "date": "5–26 Dez",
-      "desc": "Criada nos anos 70 por jovens estudantes que vendiam livros e roupas usadas, a Feira da Vandoma é ponto de encontro para quem procura pechinchas e objetos usados: roupas, louças, mobiliário e artigos decorativos, discos, livros, ferramentas, aparelhos elétricos eletrónicos e utensílios domésticos. Acontece todos os sábados.",
-      "url": "https://www.agenda-porto.pt/evento/feira-vandoma-dez26/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Rapidinhas de Dezembro",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Ó! Cerâmica",
-      "type": "Família",
-      "start": "2026-12-05",
-      "end": "2026-12-26",
-      "date": "5–26 Dez",
-      "desc": "-As Rapidinhas são workshops com a duração de 3 horas nos quais cada participante irá construir uma(s) peça(s) do início ao fim. -Estes workshops estão divididos por temáticas e todos os participantes irão elaborar o mesmo tipo de peças. Ou seja, numa Rapidinha de Canecas só será possível elaborar uma caneca. -O número de peças realizado por Rapidinha depende do tipo de workshop. -Todos os materiais necessários estão incluídos e não é necessário trazer qualquer tipo de material adicional -O preç",
-      "url": "https://www.agenda-porto.pt/evento/rapidinhas-de-dezembro/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "Mercado da Alegria (Passeio Alegre)",
       "area": "Porto",
       "city": "Porto",
@@ -281,24 +233,6 @@
       ]
     },
     {
-      "name": "Spiritus Natalis",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Igreja dos Clérigos",
-      "type": "Música",
-      "start": "2026-12-18",
-      "end": "2026-12-26",
-      "date": "18–26 Dez",
-      "desc": "O Natal é tempo de casa cheia, de conversas que se cruzam à mesa e de histórias partilhadas entre diferentes gerações. Mas, no meio de toda esta azáfama, há espaço para abrandar e apreciar a tranquilidade de uma experiência vivida sem pressas. Os concertos Spiritus Natalis são um convite a isso mesmo e regressam à Igreja dos Clérigos, pelo terceiro ano consecutivo, afirmando-se como uma experiência musical que começa a fazer parte da tradição natalícia do monumento e da cidade do Porto. Recomend",
-      "url": "https://www.agenda-porto.pt/evento/clerigos-spiritus-natalis/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
       "name": "Férias de Natal em Serralves",
       "area": "Porto",
       "city": "Porto",
@@ -309,126 +243,6 @@
       "date": "21–30 Dez",
       "desc": "O programa Férias em Serralves regressa durante a pausa letiva de Natal, convidando crianças dos 4 aos 12 anos a viver duas semanas de descoberta, criatividade e aventura nos diferentes espaços da Fundação. Entre o Museu de Arte Contemporânea, a Casa de Serralves, a Casa do Cinema Manoel de Oliveira e o Parque, as crianças são desafiadas a explorar o universo da Arte e do Ambiente, através de oficinas temáticas que despertam a curiosidade e estimulam a imaginação. Ao longo do programa, são propo",
       "url": "https://www.agenda-porto.pt/evento/2112-ferias-de-natal-em-serralves/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Budda Power Blues",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Casa da Música",
-      "type": "Música",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "Os Budda Power Blues regressam à Casa da Música, no Porto, para um concerto muito especial: a apresentação de “Alright”, o novo álbum de inéditos da banda, gravado ao vivo precisamente neste palco em Dezembro de 2025. Um ano depois, as canções voltam ao lugar onde nasceram para uma noite que é, simultaneamente, apresentação de um novo disco e celebração de uma carreira construída ao longo de mais de duas décadas. Com uma identidade profundamente ligada ao blues, ao rock e à música de raízes, os",
-      "url": "https://www.agenda-porto.pt/evento/cdm-budda-power-blues-1793095494571/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Buddy, Um Elfo Fora do Sítio",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "E se um elfo, criado no mundo mágico do Pai Natal, descobrisse que não pertencia ali e em busca da sua verdadeira família, aterrasse em Nova Iorque, onde o espírito natalício parece ter desaparecido? Buddy é diferente, acredita na magia, espalha alegria por onde passa e está determinado a encontrar o seu lugar no mundo. Pelo caminho, vai provocar algumas confusões, desafiar rotinas e mostrar a todos que o Natal é muito mais do que prendas, trabalho e correrias. Entre música, dança, gargalhadas e",
-      "url": "https://www.agenda-porto.pt/evento/2612-buddy-um-elfo-fora-do-sitio/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Charanga Sem Dó",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Vários locais",
-      "type": "Família",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "Com origem na Zona Oeste, no final de 2022, a Charanga sem Dó é formada por cinco músicos que se encontram na música e na vontade de levar animação por onde passam. Este Natal, preparam-se para uma missão muito especial: levar a magia da quadra a todos os cantos, ao som da Charanga dos Soldadinhos! Com muita energia, melodias natalícias e uma boa dose de irreverência, estes soldadinhos prometem marchar ao ritmo da diversão, conquistar sorrisos e espalhar o verdadeiro espírito de Natal por onde p",
-      "url": "https://www.agenda-porto.pt/evento/2612-charanga-sem-do/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "ElectroMania",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "Festa",
-      "url": "https://www.agenda-porto.pt/evento/261226-electromania/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Marionetas de Sombra",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "As crianças recortam silhuetas natalícias em cartão — Pai Natal, renas, bonecos de neve e pinheiros — e constroem as suas marionetas de sombra, que ganham vida num ecrã iluminado por trás. Cada criança leva a sua marioneta para casa. A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito prep",
-      "url": "https://www.agenda-porto.pt/evento/2612-marionetas-da-sombra/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Mulled Wine & Boardgames",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Look Sharp Café",
-      "type": "Evento",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "A edição especial de Festas e acolhedora do nosso original Social Boardgames do Porto. O que esperar: - Uma grande variedade de jogos de tabuleiro clássicos e modernos - Um ambiente de café acolhedor com uma excelente seleção de comidas e bebidas - Mesas dedicadas tanto para jogar como para refeições - Uma oportunidade para conhecer novas pessoas e fazer amigos no Porto! Junta-te a esta sessão descontraída de fim de semana com happy hour em todos os cocktails entre as 17h00 e as 19h00, mesmo ant",
-      "url": "https://www.agenda-porto.pt/evento/mulled-wine-andamp-boardgames-2612/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "O Comboio Mágico",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "Na véspera de Natal, a pequena estação da aldeia espera o lendário Comboio das Dez — um comboio que, dizem, só aparece quando os corações acreditam de verdade. Enquanto a neve cai, cruzam-se quatro vidas: uma Florista que espalha perfumes de inverno, um Revisor que esqueceu a alegria das partidas, uma Criança que sonha com destinos de neve e estrelas, e um Passageiro à procura de algo que deixou para trás. Mas os relógios avançam… e o comboio não chega. Será que alguém, nesta noite, ousa escutar",
-      "url": "https://www.agenda-porto.pt/evento/2612-a-aldeia-do-comboio-magico/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -449,59 +263,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Sem Sol, de Chris Marker",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Térmita",
-      "type": "Evento",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "Os Livros Bicho Ruim apresentam o seu primeiro livro: Sem Sol , a obra-prima de Chris Marker. Com uma conversa entre o escritor, realizador e fotógrafo Eduardo Brito e a tradutora e editora Cristina Fernandes.",
-      "url": "https://www.agenda-porto.pt/evento/termita-sem-sol/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Traz os Monstros + Luís Contrário",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "RCA - Radioclube Agramonte / Espaço Agra",
-      "type": "Música",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "5.º aniversário do Estúdio Cedofeita",
-      "url": "https://www.agenda-porto.pt/evento/rca-5o-aniversario-estudio-cedofeita/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "UHF",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Casa da Música",
-      "type": "Música",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "date": "26 Dez",
-      "desc": "Em 1979, na sequência da edição do EP Jorge Morreu , o saudoso radialista António Sérgio classificou o universo sonoro dos UHF como underground português. Detetou ali uma nova linguagem musical e literária saída da periferia da margem esquerda do Tejo. Dura de realidade e crua de meios. 47 anos transcorridos sobre essa estreia discográfica, a “locomotiva de Almada”, como alguns então lhe chamaram, traz à Casa da Música, onde se apresenta pelo nono ano consecutivo, o concerto UNDERGROUND-UHF. É u",
-      "url": "https://www.agenda-porto.pt/evento/cdm-uhf-1793622750311/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
     },
     {
       "name": "Feira das Velharias",
@@ -1473,7 +1234,7 @@
       "end": "2027-01-27",
       "date": "6–27 Jan",
       "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-jan/",
+      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-intermedio-jan/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -3261,6 +3022,56 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Cerâmica Livre",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-26",
+      "end": "2027-01-30",
+      "date": "26–30 Jan",
+      "desc": "Nesta oficina, o ponto de partida és tu. Durante 3 horas, podes explorar o barro livremente, sem projeto pré-definido, desenvolvendo as tuas próprias ideias ao teu ritmo, com o nosso acompanhamento. Vais poder experimentar diferentes formas, volumes e abordagens, seja através de peças mais funcionais ou mais intuitivas. Há também espaço para trabalhar a superfície com engobes, explorando cor, textura e gesto. É um tempo para testar, arriscar e descobrir o que acontece quando dás espaço ao proces",
+      "url": "https://www.agenda-porto.pt/evento/db-ceramica-livre/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Horta do Agra: AMAPs em movimento",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Espaço Agra",
+      "type": "Evento",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "date": "26 Jan",
+      "desc": "\"Há 1 ano assistimos, aqui no Espaço Agra, ao documentário “Agroecologia em Movimento”. Este documentário fala sobre as AMAPs (Associações para Manutenção de Agricultura de Proximidade) e de como estas nos ajudam a produzir e consumir de forma mais justa, ecológica e humana. Foi ao assistir este documentário que surgiu a AMAP no Espaço Agra :) Passado exatamente 1 ano, o Agra convida todos os interessados e envolvidos nas AMAPS que existem na cidade do Porto a juntarem-se no dia 26 de Janeiro às",
+      "url": "https://www.agenda-porto.pt/evento/horta-do-agra-2601/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Música de Fernando Lopes-Graça",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Clube Fenianos Portuenses",
+      "type": "Música",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "date": "26 Jan",
+      "desc": "Concerto didático comemorativo do 120.º aniversário do nascimento de Fernando Lopes-Graça, com a participação de António de Sousa, amigo e colega do compositor, em colaboração com o Clube Fenianos Portuenses. Ao piano - Alexander Kuklin",
+      "url": "https://www.agenda-porto.pt/evento/musica-de-fernando-lopes-graca/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     }
   ]
 }
