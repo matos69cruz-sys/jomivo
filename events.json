@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -217,41 +217,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Feira dos 28",
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "venue": "",
-      "type": "Festas & Cultura",
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "date": "28 Dez",
-      "desc": "A Feira dos 28 reúne itens de feirantes. Vestuário, calçado, materiais de construção e para a agricultura, utensílios domésticos e produtos ...",
-      "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/feira-dos-28-47",
-      "source": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "O meu Pai é de Plasticina",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "date": "28 Dez",
-      "desc": "Inspirado pelo livro \"My father is made of rubber”, este espetáculo leva o público a descobrir o ioga e a dança que estão presentes no nosso dia-a-dia. A palavra funde-se com o movimento e com as diferentes paisagens sonoras e leva o público a ser parte ativa de uma história que vai crescendo de intensidade, composição musical e coreográfica, terminando com o convite para cantar e dançar um baile muito especial. Um espetáculo participativo de música | dança | palavra para nos manter a todos em f",
-      "url": "https://www.agenda-porto.pt/evento/2812-o-meu-pai-e-de-plasticina/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
       "name": "AH AH AH",
       "area": "Porto",
       "city": "Porto",
@@ -268,6 +233,24 @@
       "quality_reasons": [
         "experiência especial",
         "espetáculo familiar"
+      ]
+    },
+    {
+      "name": "MAR",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Big Bad Bank Bar",
+      "type": "Música",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "date": "29 Dez",
+      "desc": "Cantora, compositora e produtora, MAR cruza a pop, o R&B e o hip-hop numa identidade musical sem filtros. Com o lançamento de CUÍCA , o seu primeiro álbum a solo, afirma-se com uma sonoridade própria, autêntica e emocional.",
+      "url": "https://www.agenda-porto.pt/evento/mar/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -656,16 +639,18 @@
       "area": "Porto",
       "city": "Porto",
       "venue": "Casa da Música",
-      "type": "Família",
+      "type": "Música",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "date": "2–3 Jan",
       "desc": "O ano começa com o tradicional concerto de boas-vindas em ritmos de dança. Com a obra de Johann Strauss II em destaque, num programa que inclui também peças de bailado de Offenbach e Delibes, a Orquestra Sinfónica propõe um percurso por diferentes formas musicais, para uma noite diversificada e exuberante em que revisita alguns dos repertórios mais festivos da música europeia. A direção é de Mojca Lavrenčič, maestra eslovena que conquistou amplo destaque mundial ao ganhar o Concurso Internaciona",
       "url": "https://www.agenda-porto.pt/evento/cdm-concerto-ano-novo-1797242176807/",
       "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     },
     {
       "name": "Feira da Vandoma",
@@ -823,6 +808,24 @@
       ]
     },
     {
+      "name": "Desenho da Figura Humana",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Svet Space",
+      "type": "Exposição",
+      "start": "2027-01-03",
+      "end": "2027-01-20",
+      "date": "3–20 Jan",
+      "desc": "Junte-se a nós para sessões descontraídas de desenho da figura humana, com poses rápidas (1–10 min), diferentes modelos e um ambiente acolhedor e focado. Aberto a todos os níveis — desde iniciantes curiosos a artistas experientes. Orientação e feedback do nosso curador. Café de especialidade para tornar a sua manhã de domingo ainda melhor. Sem necessidade de inscrição. Traga os seus materiais de desenho favoritos!",
+      "url": "https://www.agenda-porto.pt/evento/desenho-da-figura-humana-1798466901610/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Mercado da Alegria (Passeio Alegre)",
       "area": "Porto",
       "city": "Porto",
@@ -871,7 +874,7 @@
       "quality_reasons": []
     },
     {
-      "name": "Da cidade ao urbano",
+      "name": "Da Cidade ao Urbano",
       "area": "Porto",
       "city": "Porto",
       "venue": "Biblioteca Municipal Almeida Garrett",
@@ -946,7 +949,7 @@
       "end": "2027-01-27",
       "date": "6–27 Jan",
       "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-intermedio-jan/",
+      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-jan/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -1388,6 +1391,22 @@
       ]
     },
     {
+      "name": "Viagem Face a Mim",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "YANTRA — Centro Holístico",
+      "type": "Evento",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Aventura-te nesta viagem de autoconhecimento, que explicará como a origem de situações que vivemos hoje pode estar no passado. Entre os temas a abordar estão: • Os traumas generacionais podem condicionar a nossa atitude no presente? • Como podemos identificar as lealdades familiares? • Como avançar no nosso caminho de melhoria pessoal através da psicogenealogia? Após as celebrações natalícias e os compromissos, podemos iniciar o ano a cuidar de nós próprios. Inscreve-te! Vagas limitadas: 12 pess",
+      "url": "https://www.agenda-porto.pt/evento/viagem-face-a-mim/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
       "name": "Visita Guiada",
       "area": "Porto",
       "city": "Porto",
@@ -1503,6 +1522,22 @@
       "date": "10–24 Jan",
       "desc": "Som de Lá e de Cá é um convite à escuta atenta e à descoberta. Através de sons que se revelam um a um, os participantes percorrem paisagens sonoras que evocam memórias, lugares e diferentes formas de habitar o mundo. Dos 3 meses aos 6 anos.",
       "url": "https://www.agenda-porto.pt/evento/cdm-som-de-la-e-de-ca/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Uma Casa a Muitas Mãos",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Família",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "date": "10 Jan",
+      "desc": "E se numa casa pudesse caber todos os nossos desejos? Um convite às famílias para imaginar, partilhar e dar forma a um espaço comum, onde diferentes vontades se cruzam, as ideias se transformam e a criatividade ganha forma através da construção coletiva. Ninguém faz uma casa sozinho: desde o primeiro desenho até as últimas etapas de construção, são muitas as pessoas que contribuem com as suas ideias e o seu trabalho. A Casa de Serralves ilustra bem essa colaboração, pois foi a partir do encontro",
+      "url": "https://www.agenda-porto.pt/evento/1001-oficina-de-familias-uma-casa-a-muitas-maos/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
@@ -2889,6 +2924,40 @@
         "música",
         "experiência especial"
       ]
+    },
+    {
+      "name": "Ana Lua Caiano",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "date": "28 Jan",
+      "desc": "É um disco de letras afiadas e de protesto a um mundo cada vez mais inquietante aquele que Ana Lua Caiano apresenta neste concerto. O reconhecido ecletismo da cantora e compositora portuguesa – tanto em termos de instrumentos como de técnicas e sonoridades – continua a expandir-se: teclas, piano, sopros e harmonias vocais têm agora mais destaque numa engrenagem que prossegue viva e em aceleração. Drum machines, gravações de campo e elementos tradicionais reinterpretados contribuem para criar um",
+      "url": "https://www.agenda-porto.pt/evento/cdm-ana-lua-caiano/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "EntreCenas",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "SomuZart",
+      "type": "Evento",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "date": "28 Jan",
+      "desc": "com Nuno Tavares e Hugo Rodrigues, psicólogos e psicodramatistas Grupo de psicodrama, onde a ação, a espontaneidade e a dramatização abrem caminhos à expressão emocional, ao autoconhecimento e à descoberta de novas formas de estar e de se relacionar com os outros.",
+      "url": "https://www.agenda-porto.pt/evento/entrecenas/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     }
   ]
 }
