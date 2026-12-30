@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -217,75 +217,6 @@
       "quality_reasons": []
     },
     {
-      "name": "AH AH AH",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "date": "29 Dez",
-      "desc": "Curiosidade, riso, surpresa, descobertas... Um espetáculo para sonhar acordado com os mais novos na descoberta de pequenos momentos mágicos. Com instrumentos tão diversos como o berimbau, violoncelo, efeitos sonoros animalescos, clarinete ou udu, dança e música levam o público numa viagem inesperada. Uma proposta que funde música e dança, sonoridades tradicionais e criação contemporânea para o público infantil e familiar. AH! AH! AH! – uma coleção de pequenos momentos mágicos criado a partir de",
-      "url": "https://www.agenda-porto.pt/evento/2912-ah-ah-ah/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "experiência especial",
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "MAR",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Big Bad Bank Bar",
-      "type": "Música",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "date": "29 Dez",
-      "desc": "Cantora, compositora e produtora, MAR cruza a pop, o R&B e o hip-hop numa identidade musical sem filtros. Com o lançamento de CUÍCA , o seu primeiro álbum a solo, afirma-se com uma sonoridade própria, autêntica e emocional.",
-      "url": "https://www.agenda-porto.pt/evento/mar/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Polegarzinha",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "date": "29 Dez",
-      "desc": "Baseado no conto de Hans Christian Andersen, \"Polegarzinha\" conta a história de uma menina do tamanho de um polegar, que acredita que se seguir o seu coração, o seu sonho irá concretizar-se. Entre gafanhotos, sapos e andorinhas, é no Reino fantástico das Fadas que vai encontrar o seu Príncipe. Duração: 20 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um es",
-      "url": "https://www.agenda-porto.pt/evento/2912-polegarzinha/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Ranchos pela Cidade",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Evento",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "date": "29 Dez",
-      "desc": "No dia 29 de dezembro,o Rancho Folclórico de Lordelo do Ouro junta-se à programação de Natal da cidade do Porto.",
-      "url": "https://www.agenda-porto.pt/evento/2912-ranchos-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
       "name": "A Lemonade Stand-up Comedy",
       "area": "Porto",
       "city": "Porto",
@@ -437,6 +368,24 @@
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
         "experiência especial"
+      ]
+    },
+    {
+      "name": "Midnight Ball",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "date": "31 Dez",
+      "desc": "Na última noite do ano, a Casa da Música transforma-se em pista de dança. Quatro áreas de música e vários DJs acompanham a passagem para 2027 num dos edifícios mais emblemáticos do Porto, das 23:00 às 06:00. Há edifícios que se reconhecem ao longe. Na última noite do ano, um dos mais emblemáticos do Porto abre as portas para ser vivido por dentro, de uma forma diferente: como pista de dança. O Midnight Ball regressa à Casa da Música para a sua terceira edição. Quatro áreas de música, entregues a",
+      "url": "https://www.agenda-porto.pt/evento/cdm-midnight-ball/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -738,6 +687,24 @@
       ]
     },
     {
+      "name": "MUSENESS",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Wish You Were Here",
+      "type": "Música",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "date": "2 Jan",
+      "desc": "MUSENESS ao vivo no Wish You Were Here, num tributo aos Muse. Reservas: 913 902 004.",
+      "url": "https://www.agenda-porto.pt/evento/museness/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Ranchos pela Cidade",
       "area": "Porto",
       "city": "Porto",
@@ -949,7 +916,7 @@
       "end": "2027-01-27",
       "date": "6–27 Jan",
       "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-jan/",
+      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-intermedio-jan/",
       "source": "https://www.agenda-porto.pt/",
       "quality_score": 2,
       "quality_level": "INTERESSANTE",
@@ -1075,6 +1042,25 @@
       "quality_reasons": []
     },
     {
+      "name": "Concerto de Reis Solidário",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "KW Alfa Porto",
+      "type": "Música",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "date": "7 Jan",
+      "desc": "O Concerto Solidário de Reis é uma iniciativa promovida pela KW Alfa Porto, no âmbito da KW Portugal Cares, que reúne música, talento e solidariedade numa noite especial. O evento conta com a atuação do Ensemble MinneSang e do Wallow Choir, proporcionando diferentes experiências musicais, desde a música instrumental e vocal ao Gospel. Mais do que um espetáculo, é um momento de união e partilha, em que todos os participantes contribuem para uma causa maior: apoiar a missão da KW Portugal Cares, a",
+      "url": "https://www.agenda-porto.pt/evento/concerto-de-reis-solidario/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
       "name": "Os Antípodas, de Annie Baker",
       "area": "Porto",
       "city": "Porto",
@@ -1090,6 +1076,42 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "teatro"
+      ]
+    },
+    {
+      "name": "Ensaio Aberto",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "date": "8 Jan",
+      "desc": "Antes do concerto, há um momento onde a música ganha forma. Nos Ensaios Abertos, escolas e grupos podem assistir gratuitamente ao trabalho dos agrupamentos residentes da Casa da Música, acompanhando de perto músicos e maestros enquanto preparam um programa. Uma oportunidade única para descobrir como nasce uma interpretação e viver a música a partir do seu interior.",
+      "url": "https://www.agenda-porto.pt/evento/cdm-ensaio-aberto/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Karingana",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "date": "8 Jan",
+      "desc": "Mais do que um concerto convencional, propõe um encontro participativo: o público é convidado a experimentar ritmos e movimentos e a descobrir o papel da música e da dança na transmissão cultural.",
+      "url": "https://www.agenda-porto.pt/evento/cdm-karingana/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -1161,6 +1183,24 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "name": "Band’Uke: Orquestra de Ukuleles",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Bamu Zunta Mon",
+      "type": "Música",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "A Band’Uke – Orquestra de Ukuleles é uma oficina de aprendizagem contínua, orientada pela música e formadora Patrícia Lestre, aberta a todas as idades e níveis de experiência. O ukulele é o ponto de partida para aprender, experimentar, criar e fazer música em conjunto. Através da escuta, da prática coletiva e da partilha, cada participante desenvolve um percurso musical progressivo, ao seu ritmo. Mais do que uma oficina de música, é um espaço de encontro, criatividade e comunidade. Não é necessá",
+      "url": "https://www.agenda-porto.pt/evento/bmz-banduke/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     },
     {
       "name": "Clube dos Poetas Mortos, de Tom Schulman",
@@ -1444,6 +1484,24 @@
       ]
     },
     {
+      "name": "Yuri da Cunha",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Reconhecido pela energia contagiante e pela presença magnética em palco, que lhe valeram o título de “The Show Man”, Yuri da Cunha é uma das vozes mais marcantes da atual música angolana.",
+      "url": "https://www.agenda-porto.pt/evento/cdm-yuri-da-cunha/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "From Idea to Project",
       "area": "Porto",
       "city": "Porto",
@@ -1657,6 +1715,24 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "teatro"
+      ]
+    },
+    {
+      "name": "Paul Lay Trio",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "date": "13 Jan",
+      "desc": "O pianista francês Paul Lay revisita o universo musical de Ludwig van Beethoven a partir da linguagem do jazz contemporâneo, cruzando a tradição clássica europeia com a liberdade da improvisação.",
+      "url": "https://www.agenda-porto.pt/evento/cdm-paul-lay-trio/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -2611,6 +2687,24 @@
       ]
     },
     {
+      "name": "Porto Blues Social Dance",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Bamu Zunta Mon",
+      "type": "Dança",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date": "23 Jan",
+      "desc": "Porto Blues Social Dance é um encontro mensal dedicado à música e à dança Blues, inspirado no espírito dos Juke Joints, espaços de convívio, expressão cultural e partilha das comunidades afro-americanas. Mais do que uma pista de dança, pretende ser um espaço de encontro, onde a música, a improvisação, a expressão individual e a conexão entre pessoas ganham vida através da dança. Uma oportunidade para descobrir e vivenciar a cultura Blues, conhecer as suas raízes e celebrar a sua diversidade musi",
+      "url": "https://www.agenda-porto.pt/evento/bmz-porto-blues-social-dance/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
+      ]
+    },
+    {
       "name": "Resistência",
       "area": "Porto",
       "city": "Porto",
@@ -2889,24 +2983,6 @@
       "quality_reasons": []
     },
     {
-      "name": "Imitation of Life",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Serralves",
-      "type": "Exposição",
-      "start": "2027-01-27",
-      "end": "2027-09-30",
-      "date": "27 Jan – 30 Set",
-      "desc": "Em Imitation of Life , Serralves apresenta no Porto uma exposição antológica dedicada a Vasco Araújo, uma figura central da cena artística portuguesa, reconhecido pela sua prática interdisciplinar, que abrange a fotografia, a escultura, a instalação, a performance, a música e o cinema. A sua obra, que estabelece um diálogo rigoroso com o cinema, a ópera, a literatura e a narrativa, transcende os domínios da história, da história cultural e das políticas de identidade. Concebida como uma experiên",
-      "url": "https://www.agenda-porto.pt/evento/vasco-araujo-imitation-of-life/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
       "name": "Joep Beving",
       "area": "Porto",
       "city": "Porto",
@@ -2924,6 +3000,22 @@
         "música",
         "experiência especial"
       ]
+    },
+    {
+      "name": "School of Startups: Pitch Day",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Porto Business School",
+      "type": "Evento",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "date": "27 Jan",
+      "desc": "​O Pitch Day assinala a etapa final da School of Startups. É o momento para dar a conhecer novos projetos, novas ideias e as melhores inovações que resultaram da 14.ª edição do programa de aceleração da UPTEC. A School of Startups já apoiou quase 800 empreendedores e mais de 290 projetos de negócio, que deram origem a 80 novas empresas. Reserva já o teu lugar!",
+      "url": "https://www.agenda-porto.pt/evento/school-of-startups-pitch-day-1798565023317/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
     },
     {
       "name": "Ana Lua Caiano",
@@ -2958,6 +3050,170 @@
       "quality_score": 0,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
+    },
+    {
+      "area": "Braga",
+      "city": "Braga",
+      "name": "Mátria",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "url": "https://theatrocirco.com/event/matria-teatro-nacional-sao-carlos/",
+      "source": "https://theatrocirco.com/programa/",
+      "type": "Ópera",
+      "venue": "Theatro Circo",
+      "desc": "",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "A Mão do Toureiro",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "A Piscina — Associação Cultural",
+      "type": "Teatro",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "date": "29 Jan",
+      "desc": "A Mão do Toureiro é um projeto em desenvolvimento no domínio da performance que pretende explorar a ideia de homonacionalismo no contexto da Tauromaquia/Tourada em Portugal. O projecto investiga a presença do homoerotismo dentro da estética tauromáquica e como esta estetização da violência se tornou uma ferramenta de propaganda dentro do Estado Novo. O projeto parte de uma perspectiva anti-touradas e procura usar ferramentas históricas e estéticas para sustentar esta posição.",
+      "url": "https://www.agenda-porto.pt/evento/a-mao-do-toureiro/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
+      "name": "As Quatro Estações de Vivaldi",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Música",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "date": "29 Jan",
+      "desc": "As Quatro Estações de Vivaldi estão entre as obras barrocas mais populares de sempre. Cada um dos quatro concertos para violino e orquestra baseia-se num poema evocativo de uma estação do ano, numa lógica programática pouco comum à época. Quase três séculos depois, Max Richter decidiu ouvir Vivaldi de forma diferente e, dessa escuta, resultaram descobertas que verteu na obra The Four Seasons Recomposed . O diálogo entre os materiais original e novo traduz-se em sonoridades inesperadas, num conce",
+      "url": "https://www.agenda-porto.pt/evento/cdm-as-quatro-estacoes-de-vivaldi/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Diogo Batáguas",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Super Bock Arena — Pavilhão Rosa Mota",
+      "type": "Teatro",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "date": "29–30 Jan",
+      "desc": "Com maior ou menor dificuldade, o Diogo acredita sempre que tudo vai correr mais ou menos bem. Optimista Céptico é o seu 4.º solo de stand-up. Nele, antecipa, esperançoso, um futuro para as crianças e bichos que tem lá em casa, repleto de desafios inesperados, mas menos agreste do que o dos seus antepassados. Por outro lado, existe sempre a possibilidade de ir tudo pelo cano abaixo nos próximos anos. Porém, lá está, também pode ser que não. Enfim, tem a absoluta certeza de que, tudo indica, se c",
+      "url": "https://www.agenda-porto.pt/evento/sba-optimista-ceptico/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "teatro"
+      ]
+    },
+    {
+      "name": "Gabriel Ferrandini",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TMP — Campo Alegre",
+      "type": "Música",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "date": "29 Jan",
+      "desc": "Figura central no mosaico musical português que atravessa fronteiras, Gabriel Ferrandini tem vindo a construir, há quase 20 anos, um percurso de constante descoberta e inquietação, movido por uma visão pessoal profundamente ligada aos legados do jazz, da improvisação, da composição contemporânea e da eletroacústica, e às suas interseções ainda por nomear. Em Romance, o seu novo disco, Ferrandini expande o universo que tem vindo a desenvolver a solo, cruzando a inspiração nos madrigais de Gesuald",
+      "url": "https://www.agenda-porto.pt/evento/gabriel-ferrandini/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Maraud",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TMP — Campo Alegre",
+      "type": "Teatro",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "date": "29–30 Jan",
+      "desc": "Maraud é um espetáculo multidisciplinar de dança que explora possíveis caminhos para o futuro da humanidade, através do movimento e da investigação do absurdo. Inspirado pela releitura do termo feita pelos A Tribe Called Quest — que “saqueiam ouvintes” em vez de territórios —, o espetáculo transforma o palco num campo intersecional, onde várias personagens tomam forma. A performance mistura acaso, filosofia existencialista e o universo da internet como arquivo vivo do absurdo atual. Os intérpret",
+      "url": "https://www.agenda-porto.pt/evento/maraud/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Ricardo Ribeiro",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Coliseu Porto Ageas",
+      "type": "Música",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "date": "29 Jan",
+      "desc": "Em janeiro de 2027, Ricardo Ribeiro leva ao Coliseu Porto Ageas, a 29 de janeiro, o seu novo álbum, A Alma Só Está Bem Onde Não Cabe , num espetáculo que marca o encontro entre a tradição mais pura e o futuro do fado. A voz “uma vez ouvida, jamais esquecida” de Ricardo Ribeiro é um dos nomes incontornáveis do Fado contemporâneo. Começou a cantar aos 9 anos de idade e passou por várias casas de Fado, algumas nas quais ainda faz presença mensalmente. Em 2023, editou Terra Que Vale O Céu , álbum qu",
+      "url": "https://www.agenda-porto.pt/evento/coliseu-ricardo-ribeiro/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Silence",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "TMP — Rivoli",
+      "type": "Teatro",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "date": "29–30 Jan",
+      "desc": "Silence nasce do encontro artístico entre Mathilde Monnier e Lucie Antunes e explora a relação entre som, ritmo e movimento. Criado como um concerto coreográfico com sete intérpretes de dança e três intérpretes musicais ao vivo, o espetáculo cruza a composição musical de Antunes, marcada pela repetição e por ritmos hipnóticos, com a coreografia de Monnier, na qual os corpos respondem à pulsação sonora. Entre o silêncio e o som, a lentidão meditativa e o frenesim rítmico, a criação explora a tran",
+      "url": "https://www.agenda-porto.pt/evento/tmp-silence/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "teatro",
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "U.D.O",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Hard Club",
+      "type": "Música",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "date": "29 Jan",
+      "desc": "As lendas alemãs do heavy metal U.D.O. regressam à estrada no início de 2027 com a poderosa Triple Anniversary Tour 2027 , celebrando três grandes marcos: o 75º aniversário de Udo Dirkschneider, os 40 anos de U.D.O. e o lançamento do 20º álbum de estúdio da banda, previsto para o início de 2027 pela Reigning Phoenix Music. Após o sucesso do álbum Touchdown (2023), os U.D.O. continuam a sua trajetória imparável com um novo disco atualmente em produção. Embora os detalhes ainda não tenham sido rev",
+      "url": "https://www.agenda-porto.pt/evento/hard-club-udo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
     }
   ]
 }
