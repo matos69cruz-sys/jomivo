@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "name": "Experience Trindade x Fado",
@@ -57,24 +57,6 @@
       ]
     },
     {
-      "name": "Group Show",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Galeria Fernando Santos",
-      "type": "Exposição",
-      "start": "2026-09-19",
-      "end": "2026-12-30",
-      "date": "19 Set – 30 Dez",
-      "desc": "Pedro Calapez, Avelino Sá, Felicidad Moreno, Francisco Leiro, Gerardo Burmester, Gís Mari, Ilídio Candja Candja, João Louro, José Loureiro, Jorge Galindo, Manuel Rosa, Markus Lupertz, Pedro Cabrita Reis, Pedro Valdez Cardoso, Rubén Rodrigo, Rui Calçada Bastos, Rui Sanchez, Santiago Ydánez, Saint Clair Cemin",
-      "url": "https://www.agenda-porto.pt/evento/group-show-1794311922423/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
       "name": "O Natal na Árvore Para Miúdos e Graúdos",
       "area": "Porto",
       "city": "Porto",
@@ -111,24 +93,6 @@
       ]
     },
     {
-      "name": "Fláchebach, de Diogo Gama",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Teodoro W.",
-      "type": "Exposição",
-      "start": "2026-11-20",
-      "end": "2026-12-30",
-      "date": "20 Nov – 30 Dez",
-      "desc": "Teodoro W. apresenta Fláchebach , de Diogo Gama, patente de 20 de novembro a 30 de dezembro. Por ocasião da inauguração de Fláchebach , será lançada uma nova publicação que reúne uma série de respostas à proposta de Diogo Gama.",
-      "url": "https://www.agenda-porto.pt/evento/flachebach/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
       "name": "Komplett Kafka, de Nicolas Mahler",
       "area": "Porto",
       "city": "Porto",
@@ -145,178 +109,6 @@
       "quality_reasons": [
         "exposição"
       ]
-    },
-    {
-      "name": "Balfolk",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Orfeão do Porto",
-      "type": "Dança",
-      "start": "2026-12-02",
-      "end": "2026-12-30",
-      "date": "2–30 Dez",
-      "desc": "Gostas de dançar? Já conheces o Balfolk? O Balfolk nasceu nos anos 70 de um movimento revivalista francês, que pretendeu adaptar as suas danças tradicionais para que fossem dançadas e tocadas por toda a gente e não apenas por grupos folclóricos. O movimento foi crescendo, acabando por atravessar as fronteiras francesas. Hoje em dia, as músicas são mais actuais misturando desde o jazz ao contemporâneo, ancorando-se em ritmos e modos musicais tradicionais. O Balfolk encontra-se em diversos países",
-      "url": "https://www.agenda-porto.pt/evento/balfolk-nivel-aberto-dez/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "dança"
-      ]
-    },
-    {
-      "name": "Exposição Coletiva",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Galeria CATAPULTA",
-      "type": "Exposição",
-      "start": "2026-12-12",
-      "end": "2026-12-30",
-      "date": "12–30 Dez",
-      "desc": "Com o lema - Create. Launch. Repeat. - ilustramos o que nos motiva: promover a criatividade, visibilidade e diversidade de artistas emergentes, abraçando novas ideias, lançando e potenciando a pluralidade artística. Neste contexto lançamos o desafio a alunos de Artes da Faculdade de Belas da Universidade Porto pelo 2º ano consecutivo. Fica o convite para a tarde de 12 Dezembro (16h-19h) onde apresentaremos as pinturas/esculturas/desenhos dos destemidos alunos, mostra patente até 30 Dezembro. Alu",
-      "url": "https://www.agenda-porto.pt/evento/exposicao-colectiva-alunos-artes-fbaup-2026/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Utopia de Ano Novo",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Escola de Arte Utopia",
-      "type": "Família",
-      "start": "2026-12-16",
-      "end": "2026-12-30",
-      "date": "16–30 Dez",
-      "desc": "Nesta oficina de Férias de Natal, as crianças são convidadas a imaginar um mundo melhor — e a dar-lhe vida através do teatro. Entre jogos de improvisação, desafios criativos e experiências sensoriais, vão criar um universo novinho em folha: personagens inesquecíveis, cenários de papelão e paisagens sonoras. A atividade acontece na Escola de Arte Utopia (um espaço onde cada parede é arte) e culmina num pequeno ato teatral aberto às famílias no dia 30 de dezembro! INFORMAÇÕES GERAIS Público-alvo:",
-      "url": "https://www.agenda-porto.pt/evento/utopia-de-ano-novo/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "espetáculo familiar"
-      ]
-    },
-    {
-      "name": "Férias de Natal em Serralves",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Serralves",
-      "type": "Família",
-      "start": "2026-12-21",
-      "end": "2026-12-30",
-      "date": "21–30 Dez",
-      "desc": "O programa Férias em Serralves regressa durante a pausa letiva de Natal, convidando crianças dos 4 aos 12 anos a viver duas semanas de descoberta, criatividade e aventura nos diferentes espaços da Fundação. Entre o Museu de Arte Contemporânea, a Casa de Serralves, a Casa do Cinema Manoel de Oliveira e o Parque, as crianças são desafiadas a explorar o universo da Arte e do Ambiente, através de oficinas temáticas que despertam a curiosidade e estimulam a imaginação. Ao longo do programa, são propo",
-      "url": "https://www.agenda-porto.pt/evento/2112-ferias-de-natal-em-serralves/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "A Lemonade Stand-up Comedy",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "A Fábrica da Picaria",
-      "type": "Teatro",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "date": "30 Dez",
-      "desc": "No dia 30, junta-te a nós para uma noite de stand-up comedy em inglês, com comediantes prontos a partilhar as suas melhores e talvez piores piadas, histórias e observações absurdas sobre a vida. Traz os amigos, pede uma bebida e prepara-te para rir. Porque a vida pode não ser uma piada, mas pelo menos podemos rir dela.",
-      "url": "https://www.agenda-porto.pt/evento/a-lemonade-stand-up-comedy-3012/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "teatro"
-      ]
-    },
-    {
-      "name": "Dr. Fauna — Lengalengas e Brincadeiras",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Família",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "date": "30 Dez",
-      "desc": "É um projecto de música (e não só!) de Paulo Coelho DE Castro (o do “Do Lixo se Faz Música”), que se destina aos mais pequenos com um “piscar de olhos” aos pais porque com eles ainda é mais divertido! Assenta num concerto recheado de canções com lengalengas e originais de temas diversos, onde se apela à criatividade e à interacção em família, explorando brinquedos e instrumentos inventados, despertando talentos e muitos, muitos sorrisos… Duração: 60 minutos Faixa Etária: Famílias (concerto para",
-      "url": "https://www.agenda-porto.pt/evento/3012-dr-fauna-lengalengas-e-brincadeiras/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 1,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Frenesim",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Largo Amor de Perdição",
-      "type": "Música",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "date": "30 Dez",
-      "desc": "Cantar para criar uma nova forma de estar. Cantar em grupo é um pretexto de relação, num exercício contínuo de escuta e intervenção. Num tempo em que a palavra falha como meio de diálogo, cantar num coro é também um ato de resistência, uma ferramenta onde o exercício democrático se torna matéria criativa. Neste concerto, dedicamo-nos a trazer referências musicais e culturais que nos estruturam como sociedade, que nos abriram olhos e que nos abrem caminho para um novo ano e potencial futuro de ol",
-      "url": "https://www.agenda-porto.pt/evento/3012-frenesim/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Hora de Ponta",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Fonoteca Municipal do Porto",
-      "type": "Evento",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "date": "30 Dez",
-      "desc": "Dos grandes nomes que fundaram o género às pérolas mais valiosas da coleção da Fonoteca, na última Hora de Ponta celebra-se a forma como os ritmos sincopados mudaram o curso da música norte-americana e não só. Hora de Ponta é uma atividade semanal da Fonoteca Municipal do Porto. Todas as quartas-feiras, entre as 18h00 e 19h00, o público é convidado a visitar este espaço, para a escuta conjunta de uma seleção de discos com base num determinado tema.",
-      "url": "https://www.agenda-porto.pt/evento/hora-ponta-3012/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "Há Fado no Mercado",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Mercado do Bolhão",
-      "type": "Música",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "date": "30 Dez",
-      "desc": "Há Fado no Mercado é uma iniciativa que leva a música portuguesa aos restaurantes do Bolhão. Esta atuação está a cargo do fadista João Robalinho. Programação: 20h00 l Culto ao Bacalhau 21h00 l Casa Vegetariana",
-      "url": "https://www.agenda-porto.pt/evento/ha-fado-no-mercado-3012/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Ranchos pela Cidade",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Praça de Mouzinho de Albuquerque",
-      "type": "Evento",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "date": "30 Dez",
-      "desc": "No dia 30 de dezembro, o Rancho Orfeão do Porto junta-se à programação de Natal da cidade do Porto.",
-      "url": "https://www.agenda-porto.pt/evento/3012-ranchos-pela-cidade/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
     },
     {
       "name": "Passagem de Ano",
@@ -1359,24 +1151,6 @@
       "quality_score": 1,
       "quality_level": "POR AVALIAR",
       "quality_reasons": []
-    },
-    {
-      "name": "Sim, Vamos outra vez!",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Bamu Zunta Mon",
-      "type": "Família",
-      "start": "2027-01-09",
-      "end": "2027-01-09",
-      "date": "9 Jan",
-      "desc": "“Vamos todos imitar um urso a coçar as costas numa árvore?” — Sim, Vamos! “Sim, Vamos! Outra Vez!” é uma oficina regular de teatro para crianças e adolescentes, orientada por Marta Costa, onde o corpo, a voz, o jogo e a imaginação se cruzam para criar personagens, histórias e cenas. Através de jogos e exercícios teatrais, os participantes são convidados a experimentar, criar e aprender, desenvolvendo a expressão, a criatividade, a escuta e a relação com o grupo. A oficina dá continuidade ao trab",
-      "url": "https://www.agenda-porto.pt/evento/sim-vamos-outra-vez-jan27/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "espetáculo familiar"
-      ]
     },
     {
       "name": "Sim, Vamos outra vez!",
@@ -2983,6 +2757,24 @@
       "quality_reasons": []
     },
     {
+      "name": "Imitation of Life",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Exposição",
+      "start": "2027-01-27",
+      "end": "2027-09-30",
+      "date": "27 Jan – 30 Set",
+      "desc": "Em Imitation of Life , Serralves apresenta no Porto uma exposição antológica dedicada a Vasco Araújo, uma figura central da cena artística portuguesa, reconhecido pela sua prática interdisciplinar, que abrange a fotografia, a escultura, a instalação, a performance, a música e o cinema. A sua obra, que estabelece um diálogo rigoroso com o cinema, a ópera, a literatura e a narrativa, transcende os domínios da história, da história cultural e das políticas de identidade. Concebida como uma experiên",
+      "url": "https://www.agenda-porto.pt/evento/vasco-araujo-imitation-of-life/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
       "name": "Joep Beving",
       "area": "Porto",
       "city": "Porto",
@@ -3213,6 +3005,263 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "area": "Braga",
+      "city": "Braga",
+      "name": "Estudo do Meio · Bia Maria",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "url": "https://theatrocirco.com/event/square-estudo-do-meio-bia-maria/",
+      "source": "https://theatrocirco.com/programa/",
+      "type": "Música",
+      "venue": "Theatro Circo",
+      "desc": "",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "A Missão do Marquês",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Popular de Pedro Ivo",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "As famílias são convidadas a descobrir a cidade a um ritmo tranquilo, num percurso que estimula a imaginação e a curiosidade. Ao longo do passeio, jogos de palavras e pequenos desafios criativos promovem a participação ativa e o diálogo entre diferentes gerações, transformando o espaço urbano num lugar de encontro, partilha e descoberta. Quem foi este Marquês? O que mudou no Porto? Que histórias se escondem neste jardim? E será que os livros nos podem ajudar a encontrar as respostas? Ao longo de",
+      "url": "https://www.agenda-porto.pt/evento/passeios-literarios-em-familia-a-missao-do-marques/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Acrílico Livre",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "doBarro",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "Nesta oficina vais experimentar a pintura acrílica de forma livre e acessível, mesmo que nunca tenhas pintado antes. Começamos com um esboço simples e uma introdução leve à cor e aos contrastes, apenas como apoio ao processo criativo. A partir daí, cada participante desenvolve a sua pintura em camadas, explorando gesto, composição e mistura de cores ao seu ritmo, sem pressão por resultado. O foco está na experimentação e na construção de uma imagem pessoal. A sessão decorre ao longo de cerca de",
+      "url": "https://www.agenda-porto.pt/evento/db-acrilico-livre-1797164744717/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Beat Street, de Stan Lathan",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "O Meu Primeiro Filme é uma rubrica muito querida do IndieJúnior Porto, que convida uma personalidade do grande Porto a partilhar o filme que marcou a sua vida, numa sessão especial que cruza cinema, memórias e histórias pessoais. Na edição deste ano a escolha é de Mundo Segundo. O filme Beat Street foi uma descoberta que aproximou o MC, produtor musical e ex-b-boy do hip-hop, abrindo caminho a uma paixão que o acompanha até hoje. Beat Street +10 | 105’ Stan Lathan EUA, fic., 1984 Depois da proje",
+      "url": "https://www.agenda-porto.pt/evento/indiejunior-o-meu-primeiro-filme/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Cinema de Colo",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Coliseu Porto Ageas",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "date": "30–31 Jan",
+      "desc": "O Cinema de Colo é talvez o lugar mais ternurento do IndieJúnior: um primeiro encontro com a magia do cinema, pensado especialmente para os mais pequeninos e para quem os acompanha. Um espaço de descoberta e partilha, onde o cinema começa com muito mimo e sem pressas. A cenografia foi especialmente criada por Mariana Natário em 2026, aluna da ESMAE, para estimular os sentidos e revelar toda a magia do cinema. Uma sessão onde a música, a imaginação e a experimentação dão vida a universos inespera",
+      "url": "https://www.agenda-porto.pt/evento/indiejunior-cinema-de-colo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Curtas da Letónia",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "date": "30–31 Jan",
+      "desc": "A edição do IndieJúnior Porto 2027, convidamos o público a descobrir a Letónia através de um foco dedicado ao seu cinema de animação, que reúne a longa-metragem Nascida na Selva, de Edmunds Jansons (sábado, 30 jan., 18H15), e uma sessão de seis curtas-metragens (A Vida de um Cogumelo; Ver o Mar; De Cabeça para Baixo; Guarda de Honra; O Quiosque e O Coro em Tournée). Uma viagem por diferentes universos visuais, técnicas e narrativas, que revela a criatividade e a riqueza da produção cinematográfi",
+      "url": "https://www.agenda-porto.pt/evento/indiejunior-porto-curtas-da-letonia/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Entretelas, de Incompatíveis",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria Geraldes da Silva",
+      "type": "Exposição",
+      "start": "2027-01-30",
+      "end": "2027-02-17",
+      "date": "30 Jan – 17 Fev",
+      "desc": "Exposição de pintura do grupo INCOMPATÍVEIS formado pelos artistas plásticos Cláudia Cudell, Paula Boaventura, Sérgio Oliveira, Sílvia Portugal, Vitalia Karelina.",
+      "url": "https://www.agenda-porto.pt/evento/entretelas-de-incompativeis/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Frio e Aconchego: Histórias de Inverno",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Biblioteca Municipal Almeida Garrett",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "Clube de leitura mensal pensado para crianças dos 2 aos 6 anos e os seus pais ou acompanhantes, onde os livros são o ponto de partida para descobrir, imaginar, brincar e criar juntos. Todos os meses teremos um novo tema e uma nova história para explorar através da leitura, da música, do movimento, da conversa e de pequenas atividades criativas. Porque ler com uma criança é muito mais do que virar páginas: é criar memórias, despertar a imaginação e descobrir o mundo lado a lado. No primeiro encon",
+      "url": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno-1796892447423/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Não me traísse o corpo, de ANOTIO",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria PLATO",
+      "type": "Exposição",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "“Quando dei por mim, já as minhas mãos me traíam, já as minhas pernas me negavam autoridade. Quando reparei, todo o meu corpo se partia e retorcia. Ali estava. Estático. Demolido.”",
+      "url": "https://www.agenda-porto.pt/evento/plato-nao-me-traisse-o-corpo-inauguracao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Não me traísse o corpo, de ANOTIO",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria PLATO",
+      "type": "Exposição",
+      "start": "2027-01-30",
+      "end": "2027-02-27",
+      "date": "30 Jan – 27 Fev",
+      "desc": "“Quando dei por mim, já as minhas mãos me traíam, já as minhas pernas me negavam autoridade. Quando reparei, todo o meu corpo se partia e retorcia. Ali estava. Estático. Demolido.”",
+      "url": "https://www.agenda-porto.pt/evento/plato-nao-me-traisse-o-corpo/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "O Carnaval dos Animais",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Família",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "Leões, tartarugas, cisnes e muitos outros animais desfilam pela imaginação de Camille Saint-Saëns numa das obras mais divertidas da música clássica. Neste concerto, a Orquestra Sinfónica do Porto Casa da Música junta-se ao músico e escritor Mário João Alves, que interpreta um texto original criado especialmente para esta viagem onde música e palavra dão nova vida a um extraordinário bestiário sonoro. Orquestra Sinfónica do Porto Casa da Música Rita Castro Blanco direção musical Rodrigo Teixeira",
+      "url": "https://www.agenda-porto.pt/evento/cdm-o-carnaval-dos-animais/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Patchwork",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Riera Alta",
+      "type": "Exposição",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "Lara Valcárcel, fundadora do projeto El Encanto de Antaño, vem à Riera Alta para uma sessão presencial de patchwork . De manhã, um candeeiro com uma aldeia desenhada em tecido à volta do abajur; de tarde, um quadro de parede com abecedário bordado, uma casinha, uma ovelha e uma boneca de pano. Materiais incluídos, para todos os níveis.",
+      "url": "https://www.agenda-porto.pt/evento/patchwork-riera/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": -2,
+      "quality_level": "ROTINA",
+      "quality_reasons": [
+        "exposição",
+        "atividade prática"
+      ]
+    },
+    {
+      "name": "Showroom, de Abel Mota",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria PLATO",
+      "type": "Exposição",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "Há coisas que se mostram, outras que se escondem à vista de todos. Entre a montra e o palco, o familiar e o estranho, Showroom abre as portas a um universo onde as imagens parecem guardar segredos e as figuras habitam um território incerto entre o real e o imaginado.",
+      "url": "https://www.agenda-porto.pt/evento/plato-showroom-inauguracao/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Showroom, de Abel Mota",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Galeria PLATO",
+      "type": "Exposição",
+      "start": "2027-01-30",
+      "end": "2027-02-27",
+      "date": "30 Jan – 27 Fev",
+      "desc": "Há coisas que se mostram, outras que se escondem à vista de todos. Entre a montra e o palco, o familiar e o estranho, Showroom abre as portas a um universo onde as imagens parecem guardar segredos e as figuras habitam um território incerto entre o real e o imaginado.",
+      "url": "https://www.agenda-porto.pt/evento/plato-showroom/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
+      ]
+    },
+    {
+      "name": "Tiago Nacarato",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Coliseu Porto Ageas",
+      "type": "Música",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date": "30 Jan",
+      "desc": "Tiago Nacarato assinala os seus 10 de carreira com um espetáculo de consagração que coloca o foco no seu espólio musical. Este regresso aos palcos propõe uma viagem pelas canções mais emblemáticas que definiram o seu percurso, cruzando os clássicos que o público já conhece com a apresentação do seu terceiro e mais recente álbum de originais. Ao longo destes últimos anos, Tiago Nacarato afirmou-se como um dos cantautores mais singulares da sua geração. Mais do que a celebração de um novo disco, e",
+      "url": "https://www.agenda-porto.pt/evento/coliseu-tiago-nacarato/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
       ]
     }
   ]
