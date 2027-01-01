@@ -1,294 +1,6 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
-    {
-      "name": "Experience Trindade x Fado",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Experience Trindade",
-      "type": "Música",
-      "start": "2026-03-12",
-      "end": "2026-12-31",
-      "date": "12 Mar – 31 Dez",
-      "desc": "Fado & Heritage: The Ultimate Porto Experience As sessões de Fado estão de volta à Experience Trindade! Explore o circuito Full Experience – o percurso museológico completo da Ordem da Trindade – e assista a momentos únicos de Fado ao vivo, onde arte e tradição se encontram, criando experiências singulares entre a música e a memória do lugar. Bilhetes disponíveis na bilheteira física ou online. O bilhete inclui: visita completa à Experience Trindade, espetáculo de Fado (aprox. 1h) e um copo de v",
-      "url": "https://www.agenda-porto.pt/evento/experience-trindade-x-fado/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Água, Mar, Pessoas",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "ICBAS - Instituto de Ciências Biomédicas Abel Salazar",
-      "type": "Exposição",
-      "start": "2026-07-22",
-      "end": "2026-12-31",
-      "date": "22 Jul – 31 Dez",
-      "desc": "A Biblioteca ICBAS/FFUP inaugura, no próximo dia 22 de julho, às 11h30, a exposição Água, Mar, Pessoas , patente na Sala de Leitura da Biblioteca. Organizada no âmbito da Licenciatura em Ciências do Meio Aquático do ICBAS, a exposição resulta de uma iniciativa do Prof. Doutor Adriano A. Bordalo e Sá, contando com a participação de Pedro Elói e Matilde Gonçalves. Através de um conjunto de imagens e conteúdos que estabelecem uma ligação entre a água, o mar e as pessoas, a exposição convida a comun",
-      "url": "https://www.agenda-porto.pt/evento/agua-mar-pessoas/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Ateliê António Carneiro",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Ateliê António Carneiro",
-      "type": "Exposição",
-      "start": "2026-09-16",
-      "end": "2026-12-31",
-      "date": "16 Set – 31 Dez",
-      "desc": "A exposição de longa duração do Ateliê António Carneiro reúne uma seleção significativa da coleção municipal dedicada ao artista, permitindo revisitar diferentes momentos do seu percurso e compreender a singularidade da sua obra no contexto da arte portuguesa da transição do século XIX para o século XX. Retratos da família, autorretratos, paisagens, e o núcleo dedicado a «Camões lendo os Lusíadas aos Frades de São Domingos» permitem acompanhar dife rentes momentos de um percurso marcado pela int",
-      "url": "https://www.agenda-porto.pt/evento/atelie-antonio-carneiro-exposicao-longa-duracao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "O Natal na Árvore Para Miúdos e Graúdos",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Cooperativa Árvore",
-      "type": "Exposição",
-      "start": "2026-10-31",
-      "end": "2026-12-31",
-      "date": "31 Out – 31 Dez",
-      "desc": "A Cooperativa Árvore apresenta, na Sala 1, O Natal na Árvore Para Miúdos e Graúdos , uma seleção de obras de arte que celebram a criatividade, a partilha e o espírito natalício. Através da arte, promove o encontro entre diferentes gerações, reunindo diversos olhares, sensibilidades e expressões artísticas. A inauguração realiza-se no dia no dia 31 de outubro, às 16h00. Uma oportunidade para descobrir obras originais, valorizar a criação artística e celebrar a magia do Natal num ambiente de inclu",
-      "url": "https://www.agenda-porto.pt/evento/o-natal-na-arvore-para-miudos-e-graudos/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Pratos Para Que Vos Quero",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Cooperativa Árvore",
-      "type": "Exposição",
-      "start": "2026-10-31",
-      "end": "2026-12-31",
-      "date": "31 Out – 31 Dez",
-      "desc": "O projeto Pratos Para Que Vos Quero , já na sua 7.ª edição, reúne este ano artistas na criação de peças originais em cerâmica, celebrando a diversidade e o talento artístico nacional. Cada objeto nasce de um processo criativo onde tradição, experimentação e expressão individual se cruzam, dando origem a peças únicas. Esta iniciativa valoriza a cerâmica enquanto forma de expressão artística, revelando novas interpretações e possibilidades em torno de um objeto do quotidiano. Lista de artistas: Ad",
-      "url": "https://www.agenda-porto.pt/evento/pratos-para-que-vos-quero-1793092357850/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Komplett Kafka, de Nicolas Mahler",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Biblioteca Municipal Almeida Garrett",
-      "type": "Exposição",
-      "start": "2026-11-20",
-      "end": "2026-12-31",
-      "date": "20 Nov – 31 Dez",
-      "desc": "Komplett Kafka é uma exposição do ilustrador austríaco Nicolas Mahler, criada por ocasião do centenário da morte de Franz Kafka, em 2024. Com o seu traço minimalista e o seu humor característico, Mahler aproxima-se da vida e da obra de Kafka, combinando citações, episódios biográficos e referências aos seus textos. As ilustrações oferecem um olhar divertido e perspicaz sobre vários aspetos da biografia de um dos autores mais importantes da literatura de expressão alemã. FRANZ KAFKA Nasceu em pra",
-      "url": "https://www.agenda-porto.pt/evento/mostra-komplett-kafka-nicolas-mahler/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "exposição"
-      ]
-    },
-    {
-      "name": "Passagem de Ano",
-      "area": "Braga",
-      "city": "Braga",
-      "venue": "",
-      "type": "Festas & Cultura",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "Braga despede-se de 2026 em festa, com a Passagem de Ano na emblemática Avenida Central com Áurea e Djs convidados.",
-      "url": "https://visitbraga.travel/event/1338-passagem-de-ano",
-      "source": "https://visitbraga.travel/agenda-braga/",
-      "quality_score": 0,
-      "quality_level": "POR AVALIAR",
-      "quality_reasons": []
-    },
-    {
-      "name": "David Fonseca com Cláudia Pascoal",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Evento",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "A Avenida dos Aliados volta a ser o ponto de encontro de milhares de pessoas para celebrar a chegada de 2027. A festa inclui oito horas de música, fogo de artifício, multimédia e drones, com entrada livre. Para assinalar a despedida de 2026 e dar as boas-vindas a 2027, a cidade do Porto preparou um programa de oito horas de música, entre as 20 horas e as 4 horas da manhã. O cartaz reúne diferentes sonoridades e tem como ponto alto a passagem para o novo ano, assinalada com um espetáculo de fogo",
-      "url": "https://www.agenda-porto.pt/evento/passagem-ano-2627-david-fonseca-claudia-pascoal/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Insert Coin",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Evento",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "A Avenida dos Aliados volta a ser o ponto de encontro de milhares de pessoas para celebrar a chegada de 2027. A festa inclui oito horas de música, fogo de artifício, multimédia e drones, com entrada livre. Para assinalar a despedida de 2026 e dar as boas-vindas a 2027, a cidade do Porto preparou um programa de oito horas de música, entre as 20 horas e as 4 horas da manhã. O cartaz reúne diferentes sonoridades e tem como ponto alto a passagem para o novo ano, assinalada com um espetáculo de fogo",
-      "url": "https://www.agenda-porto.pt/evento/passagem-ano-2627-insert-coin/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Midnight Ball",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Casa da Música",
-      "type": "Música",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "Na última noite do ano, a Casa da Música transforma-se em pista de dança. Quatro áreas de música e vários DJs acompanham a passagem para 2027 num dos edifícios mais emblemáticos do Porto, das 23:00 às 06:00. Há edifícios que se reconhecem ao longe. Na última noite do ano, um dos mais emblemáticos do Porto abre as portas para ser vivido por dentro, de uma forma diferente: como pista de dança. O Midnight Ball regressa à Casa da Música para a sua terceira edição. Quatro áreas de música, entregues a",
-      "url": "https://www.agenda-porto.pt/evento/cdm-midnight-ball/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Os Quatro e Meia",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Evento",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "A Avenida dos Aliados volta a ser o ponto de encontro de milhares de pessoas para celebrar a chegada de 2027. A festa inclui oito horas de música, fogo de artifício, multimédia e drones, com entrada livre. Para assinalar a despedida de 2026 e dar as boas-vindas a 2027, a cidade do Porto preparou um programa de oito horas de música, entre as 20 horas e as 4 horas da manhã. O cartaz reúne diferentes sonoridades e tem como ponto alto a passagem para o novo ano, assinalada com um espetáculo de fogo",
-      "url": "https://www.agenda-porto.pt/evento/passagem-ano-2627-os-quatro-e-meia/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "PDA das Fylhas do Dragão",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Passos Manuel",
-      "type": "Música",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "10, 9, 8, 7, 6, 5, 4, 3, 2, 1.... Fylhas do Dragão! 2026 foi bravo, né? Tantas festas, tantos DJ, tanta emoção. Está na hora de celebrarmos o que foi e recebermos o que vem aí ! Partiu aglomerar? Depois do estrondo que foi o ano passado, o Passos Manuel tinha de repetir. decor by: Andy James Dress code: noite branca, fogos de artifício, garrafas de champagne chiques, rolha de garrafa saltando, abominável homem das neves. Surpreende-nos! Estamos a vender uma única wave de bilhetes através da Shot",
-      "url": "https://www.agenda-porto.pt/evento/pda-das-fylhas-do-dragao/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Porto Réveillon e The Grand Finale",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Edifício da Alfândega",
-      "type": "Música",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "A 31 de dezembro, o Porto Réveillon regressa à Alfândega do Porto para a sua 14.ª edição. Este ano, a celebração ganha uma nova assinatura com a estreia do THE GRAND FINALE by Casa Yala. À margem do Douro, a passagem de ano vive-se em três pistas de dança, cada uma com uma identidade musical própria, reunindo diferentes gerações e experiências numa noite única. AS TRÊS PISTAS: Piso 2 · Sala do Arquivo • Gabba Events Uma viagem pelas sonoridades internacionais, com um alinhamento especial que con",
-      "url": "https://www.agenda-porto.pt/evento/porto-reveillon-e-the-grand-finale/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 5,
-      "quality_level": "PREMIUM",
-      "quality_reasons": [
-        "música",
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "Reveillon Dançante",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Maus Hábitos",
-      "type": "Música",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "O Belíssimo Réveillon Dançante volta aos Maus Hábitos para o último baile do ano, com duas pistas de dança e o regresso de Filipe Batista para um super show de voz e teclados. Na pista principal, Miguel, TUGALIFE e Pimbaú completam o cartaz com os seus DJ sets . Na Pista BR Dançante, a música fica a cargo de Princeso da Tuga, Preto Fantasma e Patisol. Vemo-nos na pista para entrar em 2027.",
-      "url": "https://www.agenda-porto.pt/evento/261231-reveillon/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Supertronik Bootleg",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Evento",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "A Avenida dos Aliados volta a ser o ponto de encontro de milhares de pessoas para celebrar a chegada de 2027. A festa inclui oito horas de música, fogo de artifício, multimédia e drones, com entrada livre. Para assinalar a despedida de 2026 e dar as boas-vindas a 2027, a cidade do Porto preparou um programa de oito horas de música, entre as 20 horas e as 4 horas da manhã. O cartaz reúne diferentes sonoridades e tem como ponto alto a passagem para o novo ano, assinalada com um espetáculo de fogo",
-      "url": "https://www.agenda-porto.pt/evento/passagem-ano-2627-supertronik-bootleg/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
-      ]
-    },
-    {
-      "name": "XL Garcia — Passagem de Ano",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Era uma vez no Porto",
-      "type": "Música",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "date": "31 Dez",
-      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
-      "url": "https://www.agenda-porto.pt/evento/xl-garcia-passagem-de-ano/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
     {
       "name": "Concerto de Ano Novo",
       "area": "Aveiro",
@@ -342,6 +54,24 @@
       ]
     },
     {
+      "name": "Happy New Year at the Ópera | Orquestra do Distrito de Braga",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Música",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "date": "1 Jan",
+      "desc": "Concerto de Ano Novo com a Suite Minhota, de Manuel Faria, e uma viagem pelo universo da ópera, com a soprano Célia Teixeira.",
+      "url": "https://visitbraga.travel/event/1349-happy-new-year-at-the-opera-orquestra-do-distrito-de-braga",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Banda Sinfónica Portuguesa",
       "area": "Porto",
       "city": "Porto",
@@ -357,6 +87,42 @@
       "quality_level": "INTERESSANTE",
       "quality_reasons": [
         "experiência especial"
+      ]
+    },
+    {
+      "name": "Entre a Honra e a Memória | Bracara Trio",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Música",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "date": "2 Jan",
+      "desc": "Beethoven e Shostakovich em duas obras para trio com piano, num concerto do Bracara Trio sobre amizade, gratidão e memória.",
+      "url": "https://visitbraga.travel/event/1348-entre-a-honra-e-a-memoria-bracara-trio",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
+      "name": "Strauss & Friends Orquestra Filarmónica de Braga",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Música",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "date": "2 Jan",
+      "desc": "Um concerto de Ano Novo ao estilo de Viena pela Orquestra Filarmónica de Braga.",
+      "url": "https://visitbraga.travel/event/1347-strauss-friends-orquestra-filarmonica-de-braga",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     },
     {
@@ -871,6 +637,24 @@
       ]
     },
     {
+      "name": "Da Bruma à Luz - Canções de Inverno | Cantus Ensemble",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Música",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "date": "8 Jan",
+      "desc": "Concerto de inverno que reúne repertório erudito e canções tradicionais, acompanhado pela poesia portuguesa e pela voz do Cantus Ensemble.",
+      "url": "https://visitbraga.travel/event/1350-da-bruma-a-luz-cancoes-de-inverno-cantus-ensemble",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Ensaio Aberto",
       "area": "Porto",
       "city": "Porto",
@@ -922,6 +706,41 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "name": "O CORPO EM MIM | CARLA GASPAR",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Festas & Cultura",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Exposição fotográfica que explora a relação entre o corpo humano, a geometria e a Natureza, numa experiência visual tridimensional.",
+      "url": "https://visitbraga.travel/event/1352-o-corpo-em-mim-carla-gaspar",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 0,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "Pedro Abrunhosa Tour",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Música",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "date": "9 Jan",
+      "desc": "Pedro Abrunhosa regressa aos palcos com a Tour “INVERBO”, uma digressão que coloca a palavra e a poesia no centro da música.",
+      "url": "https://visitbraga.travel/event/1343-pedro-abrunhosa-tour",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 5,
+      "quality_level": "PREMIUM",
+      "quality_reasons": [
+        "música",
+        "experiência especial"
       ]
     },
     {
@@ -2810,6 +2629,24 @@
       "quality_reasons": []
     },
     {
+      "name": "A BELA ADORMECIDA | Tchaikovsky National Ball",
+      "area": "Braga",
+      "city": "Braga",
+      "venue": "",
+      "type": "Música",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "date": "28 Jan",
+      "desc": "A história da princesa Aurora, condenada a um sono de cem anos por um feitiço, ganha vida ao som da inesquecível música de Tchaikovsky.",
+      "url": "https://visitbraga.travel/event/1356-a-bela-adormecida-tchaikovsky-national-ball",
+      "source": "https://visitbraga.travel/agenda-braga/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
+      ]
+    },
+    {
       "name": "Ana Lua Caiano",
       "area": "Porto",
       "city": "Porto",
@@ -3262,6 +3099,76 @@
       "quality_reasons": [
         "música",
         "experiência especial"
+      ]
+    },
+    {
+      "name": "Cineconcerto FRRR-VUUUUM",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Batalha Centro de Cinema",
+      "type": "Família",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "date": "31 Jan",
+      "desc": "A encerrar o festival IndieJúnior Porto, o Cineconcerto FRRR-VUUUUM propõe uma viagem por quatro filmes de arquivo do Quebeque, Canadá, acompanhados ao vivo pela viola d’arco de José Valente. Exibição dos filmes: Em Pouca Terra - Pouca Terra ; Todas as Crianças ; Jantar a Dois e Era uma Vez uma Cadeira .",
+      "url": "https://www.agenda-porto.pt/evento/indiejunior-cineconcerto-frrr-vuuuum/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "experiência especial"
+      ]
+    },
+    {
+      "name": "Haiku",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Casa da Música",
+      "type": "Família",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "date": "31 Jan",
+      "desc": "Um haiku não explica. Apenas aponta. Uma rã salta para a água. Uma folha atravessa o vento. Uma nuvem passa. A lua aparece entre os ramos. E, de repente, alguma coisa acontece. Nesta oficina, crianças e famílias são convidadas a entrar em pequenos acontecimentos e habitá-los através do som, da voz, do movimento e da escuta.",
+      "url": "https://www.agenda-porto.pt/evento/cdm-haiku/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 1,
+      "quality_level": "POR AVALIAR",
+      "quality_reasons": []
+    },
+    {
+      "name": "It's Lindy Hop Time!",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Espaço Agra",
+      "type": "Dança",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "date": "31 Jan",
+      "desc": "O Lindy Hop é uma dança afro-americana que nasceu nas comunidades negras do Harlem, em Nova Iorque, no final dos anos 20. Neste workshop de iniciação vais aprender os passos base e descobrir como dançar a dois ao som da música swing. Depois da aula, podes pôr tudo em prática no nosso social de Swing & Blues, a partir das 17h30. Não precisas de ter experiência, nem de vir com par! Vem experimentar e aprender do zero! Ah! Traz roupa e calçado confortáveis e uma garrafa de água! Conta com uma tarde",
+      "url": "https://www.agenda-porto.pt/evento/itand39s-lindy-hop-time/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "dança"
+      ]
+    },
+    {
+      "name": "ZDM + Proper. Banger + Bonus Bass",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Era uma vez no Porto",
+      "type": "Música",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "date": "31 Jan",
+      "desc": "Pista, energia e trabalho em equipa, a levantar a cidade.",
+      "url": "https://www.agenda-porto.pt/evento/zdm-proper-banger-bonus-bass/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 3,
+      "quality_level": "RECOMENDADO",
+      "quality_reasons": [
+        "música"
       ]
     }
   ]
