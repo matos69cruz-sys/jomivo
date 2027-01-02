@@ -1,0 +1,22 @@
+# JOMIVO
+
+> JOMIVO é um guia local bilingue de Portugal, com foco no Porto, Vila Nova de Gaia e Norte de Portugal, que reúne recomendações locais e permite pedir disponibilidade para transfers e transporte privado.
+
+O guia apresenta gastronomia, locais a descobrir, experiências, natureza, eventos, Escolhas do Zé e parceiros locais. O projeto também inclui planeamento de viagens por Portugal continental. Os conteúdos e opções de navegação podem variar. Idiomas: português de Portugal e inglês.
+
+## Transfers e transporte privado
+
+- [Transfers do Aeroporto do Porto e transporte privado](https://jomivo.pt/transfers/): como pedir disponibilidade, dados necessários, sugestões de percursos e perguntas frequentes.
+- [Porto Airport transfers and private transport](https://jomivo.pt/en/transfers/): English-language information and instructions.
+
+Para pedir um transfer, indica origem, destino, data, hora, número de passageiros e bagagem, quando aplicável. O pedido não constitui uma reserva confirmada. O preço, a disponibilidade, a capacidade da viatura e as condições devem ser confirmados com o prestador responsável.
+
+## Guia local e planeamento
+
+- [JOMIVO — página oficial](https://jomivo.pt/): navegação em português e inglês, restaurantes, experiências, atrações, natureza, eventos, recomendações pessoais e pedidos de transporte.
+
+Confirma informações sujeitas a alterações (horários, preços, eventos, disponibilidade) no site ou com a entidade responsável. As recomendações não garantem disponibilidade.
+
+## English summary
+
+JOMIVO is a bilingual local travel guide focused on Porto, Vila Nova de Gaia and Northern Portugal, featuring restaurants, attractions, experiences, nature, events, personal recommendations and private transport requests. Transfers from Porto Airport (OPO) and other journeys can be requested, subject to confirmation of availability and conditions by the responsible provider.
