@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "name": "Concerto de Ano Novo",
@@ -17,76 +17,6 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
-      ]
-    },
-    {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "Concerto de Ano Novo Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Música",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "area": "Aveiro",
-      "city": "Aveiro",
-      "name": "Um Corpo que Dança Os Filmes das Nossas Terças/ Ciclo temático A Dança que nos Move",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "url": "https://www.teatroaveirense.pt/pt/evento/o-corpo-que-danca/",
-      "source": "https://www.teatroaveirense.pt/pt/programacao/",
-      "type": "Música",
-      "venue": "Teatro Aveirense",
-      "desc": "",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Happy New Year at the Ópera | Orquestra do Distrito de Braga",
-      "area": "Braga",
-      "city": "Braga",
-      "venue": "",
-      "type": "Música",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "date": "1 Jan",
-      "desc": "Concerto de Ano Novo com a Suite Minhota, de Manuel Faria, e uma viagem pelo universo da ópera, com a soprano Célia Teixeira.",
-      "url": "https://visitbraga.travel/event/1349-happy-new-year-at-the-opera-orquestra-do-distrito-de-braga",
-      "source": "https://visitbraga.travel/agenda-braga/",
-      "quality_score": 3,
-      "quality_level": "RECOMENDADO",
-      "quality_reasons": [
-        "música"
-      ]
-    },
-    {
-      "name": "Banda Sinfónica Portuguesa",
-      "area": "Porto",
-      "city": "Porto",
-      "venue": "Avenida dos Aliados",
-      "type": "Evento",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "date": "1 Jan",
-      "desc": "Aliados recebem concertos de Calema e da Banda Sinfónica Portuguesa As celebrações não terminam na noite de 31 de dezembro. A programação prolonga-se pelos dias 1 e 2 de janeiro, com mais dois espetáculos de entrada livre. Na tarde do primeiro dia do ano, às 16 horas, a Banda Sinfónica Portuguesa apresenta o já habitual Concerto de Ano Novo. A atuação propõe uma viagem musical à volta do mundo, com alguns dos clássicos associados a esta época festiva e sonoridades que dão as boas-vindas a 2027.",
-      "url": "https://www.agenda-porto.pt/evento/concerto-ano-novo-2027/",
-      "source": "https://www.agenda-porto.pt/",
-      "quality_score": 2,
-      "quality_level": "INTERESSANTE",
-      "quality_reasons": [
-        "experiência especial"
       ]
     },
     {
@@ -3169,6 +3099,24 @@
       "quality_level": "RECOMENDADO",
       "quality_reasons": [
         "música"
+      ]
+    },
+    {
+      "name": "Francis Kéré",
+      "area": "Porto",
+      "city": "Porto",
+      "venue": "Serralves",
+      "type": "Exposição",
+      "start": "2027-02-01",
+      "end": "2027-08-31",
+      "date": "1 Fev – 31 Ago",
+      "desc": "Francis Kéré é um arquiteto do Burquina Faso, cujo pai era o chefe da aldeia de Gando; isto permitiu-lhe estudar na capital e, mais tarde, realizar um estágio na Alemanha, onde se matriculou na Universidade Técnica de Berlim e onde fundou o seu gabinete em 2004: Kéré Architecture. Já em 1998, tinha criado o que hoje é conhecido como a Fundação Kéré, com o objetivo de financiar a construção de uma escola primária na sua aldeia, combinando métodos de construção tradicionais com os conhecimentos es",
+      "url": "https://www.agenda-porto.pt/evento/francis-kere-exposicao-arquitetura/",
+      "source": "https://www.agenda-porto.pt/",
+      "quality_score": 2,
+      "quality_level": "INTERESSANTE",
+      "quality_reasons": [
+        "exposição"
       ]
     }
   ]
